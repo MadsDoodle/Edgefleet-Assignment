@@ -12,10 +12,6 @@ The figures measure different tasks and splits. Leg-bye is not supported by the 
 
 ## Demo
 
-## Demo
-
-[![Watch the annotated cricket video](docs/assets/demo_four.jpg)](outputs/demo/four/annotated.mp4)
-
 | Normal · 92.8% | Wide · 66.9% |
 | :---: | :---: |
 | [![Normal delivery](docs/assets/demo_normal.jpg)](outputs/demo/normal/annotated.mp4) | [![Wide delivery](docs/assets/demo_wide.jpg)](outputs/demo/wide/annotated.mp4) |
