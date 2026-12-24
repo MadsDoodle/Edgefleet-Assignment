@@ -1,0 +1,151 @@
+{
+  "detector_test": {
+    "split": "test",
+    "mAP50": 0.9797289610663735,
+    "mAP50-95": 0.8424793052207725,
+    "per_class_mAP50-95": {
+      "batter": 0.8470267657873869,
+      "wicketkeeper": 0.8061201664057931,
+      "umpire": 0.8763907598874573,
+      "other": 0.8403795288024531
+    },
+    "precision": 0.9690004911909453,
+    "recall": 0.9435320590623509
+  },
+  "phase2_diagnostics": {
+    "videos_evaluated": 40,
+    "videos_failed": 0,
+    "total_frames": 2803,
+    "total_detections": 11273,
+    "total_tracks": 275,
+    "total_camera_cuts": 3,
+    "detection_coverage": 0.9554049232964681,
+    "mean_detection_confidence": 0.8668460924332476,
+    "mean_role_confidence": 0.8494792867914486,
+    "mean_track_duration_s": 1.1112062904521023,
+    "track_continuity": 0.9833391486392185,
+    "framewise_role_flips": 38,
+    "shotwise_role_flips": 0,
+    "framewise_batter_flips": 4,
+    "shotwise_batter_flips": 0,
+    "framewise_cap_violation_frames": 5,
+    "shotwise_cap_violation_frames": 3
+  },
+  "phase3_dataset": {
+    "target_clips": 400,
+    "public_candidate_clips": 526,
+    "additional_candidates": 0,
+    "pending_manual_reviews": 0,
+    "selected_clips": 400,
+    "prepared_clips": 400,
+    "frames": 28727,
+    "group_count": 98,
+    "group_disjoint": true,
+    "actual_match_ids_confirmed_for_all": false,
+    "all_classes_each_split": false,
+    "ready_for_phase4": false,
+    "target_shortfall": 0,
+    "class_shortfalls": {
+      "normal": 0,
+      "wide": 47,
+      "legbye": 47,
+      "four": 0,
+      "six": 0
+    }
+  },
+  "phase3_four_class": {
+    "experiment": "four_class_video_baseline",
+    "classes": [
+      "normal",
+      "wide",
+      "four",
+      "six"
+    ],
+    "total_clips": 397,
+    "reserved_legbye_clips": 3,
+    "ready_for_phase4": true
+  },
+  "phase4b": {
+    "experiment": "phase4b_generalization",
+    "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+    "selected_strategy": "source_group",
+    "development_clips": 209,
+    "reviewed_development": 0,
+    "unreviewed_development": 209,
+    "dropped_development": 0,
+    "corrected_development": 0,
+    "fixed_test_clips": 188,
+    "forced_external_clips": 130,
+    "baseline_accuracy": 0.48404255319148937,
+    "phase4b_accuracy": 0.48936170212765956,
+    "baseline_macro_f1": 0.46738061033476996,
+    "phase4b_macro_f1": 0.5116660489251297,
+    "baseline_external_accuracy": 0.33076923076923076,
+    "phase4b_external_accuracy": 0.33076923076923076,
+    "checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/weights/activity_classifier.pt",
+    "baseline_checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/weights/activity_classifier.pt",
+    "evaluation": "reused benchmark; not a new untouched test",
+    "limitations": [
+      "four classes only",
+      "match IDs may be proxies",
+      "unreviewed labels may persist",
+      "no new cross-source data collected",
+      "test benchmark previously inspected"
+    ]
+  },
+  "phase4c": {
+    "experiment": "phase4c_activity_ablation",
+    "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+    "classes": [
+      "normal",
+      "wide",
+      "four",
+      "six"
+    ],
+    "clips": 397,
+    "cv_folds": 5,
+    "test_clips": 188,
+    "external_test_clips": 130,
+    "new_trained_variants": [
+      "scene_only",
+      "scene_pose"
+    ],
+    "gated_model_reused": true,
+    "legbye_recall_available": false,
+    "ablation_table": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_table.csv",
+    "ablation_markdown": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_table.md",
+    "checkpoints": {
+      "scene_only": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/weights/scene_only/activity_classifier.pt",
+      "scene_pose": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/weights/scene_pose/activity_classifier.pt",
+      "gated_closeups": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/weights/activity_classifier.pt"
+    },
+    "limitations": [
+      "four classes instead of five",
+      "benchmark previously inspected",
+      "proxy match groups where not verified",
+      "source/class confounding",
+      "concat vs gated model recipe differs; not an isolated crop-only causal test"
+    ]
+  },
+  "phase6b_render": {
+    "attempted": 52,
+    "completed": 52,
+    "expected": 52,
+    "failures": 0,
+    "complete": true,
+    "feature_mode": "cached",
+    "total_frames": 24270,
+    "total_detections": 24288,
+    "frame_weighted_detection_coverage": 0.3557478368355995,
+    "total_striker_non_striker_flips": 0,
+    "recorded_processing_seconds": 631.42609464
+  },
+  "phase6b_selective": {
+    "threshold": 0.7,
+    "total": 52,
+    "accepted": 29,
+    "coverage": 0.5576923076923077,
+    "accuracy_on_accepted": 0.8620689655172413
+  },
+  "provenance": "Notebook output snapshots. Raw run files will be populated by Drive export."
+}

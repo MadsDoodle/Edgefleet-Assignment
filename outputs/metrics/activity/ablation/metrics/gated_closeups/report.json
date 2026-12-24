@@ -1,0 +1,315 @@
+{
+  "cv": {
+    "n": 397,
+    "accuracy": 0.7052896725440806,
+    "macro_f1": 0.7259943910982275,
+    "per_class": {
+      "normal": {
+        "precision": 0.9024390243902439,
+        "recall": 0.46835443037974683,
+        "f1-score": 0.6166666666666667,
+        "support": 158.0
+      },
+      "wide": {
+        "precision": 0.8780487804878049,
+        "recall": 0.8372093023255814,
+        "f1-score": 0.8571428571428571,
+        "support": 43.0
+      },
+      "four": {
+        "precision": 0.6494252873563219,
+        "recall": 0.8692307692307693,
+        "f1-score": 0.743421052631579,
+        "support": 130.0
+      },
+      "six": {
+        "precision": 0.57,
+        "recall": 0.8636363636363636,
+        "f1-score": 0.6867469879518072,
+        "support": 66.0
+      },
+      "accuracy": 0.7052896725440806,
+      "macro avg": {
+        "precision": 0.7499782730585927,
+        "recall": 0.7596077163931153,
+        "f1-score": 0.7259943910982275,
+        "support": 397.0
+      },
+      "weighted avg": {
+        "precision": 0.7616794729747002,
+        "recall": 0.7052896725440806,
+        "f1-score": 0.695870312940556,
+        "support": 397.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        74,
+        3,
+        54,
+        27
+      ],
+      [
+        2,
+        36,
+        1,
+        4
+      ],
+      [
+        4,
+        1,
+        113,
+        12
+      ],
+      [
+        2,
+        1,
+        6,
+        57
+      ]
+    ]
+  },
+  "test": {
+    "n": 188,
+    "accuracy": 0.48404255319148937,
+    "macro_f1": 0.46738061033476996,
+    "per_class": {
+      "normal": {
+        "precision": 0.9333333333333333,
+        "recall": 0.27184466019417475,
+        "f1-score": 0.42105263157894735,
+        "support": 103.0
+      },
+      "wide": {
+        "precision": 0.5714285714285714,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.4,
+        "support": 13.0
+      },
+      "four": {
+        "precision": 0.4235294117647059,
+        "recall": 0.8,
+        "f1-score": 0.5538461538461539,
+        "support": 45.0
+      },
+      "six": {
+        "precision": 0.3484848484848485,
+        "recall": 0.8518518518518519,
+        "f1-score": 0.4946236559139785,
+        "support": 27.0
+      },
+      "accuracy": 0.48404255319148937,
+      "macro avg": {
+        "precision": 0.5691940412528648,
+        "recall": 0.5578472049345835,
+        "f1-score": 0.46738061033476996,
+        "support": 188.0
+      },
+      "weighted avg": {
+        "precision": 0.7022862723425928,
+        "recall": 0.48404255319148937,
+        "f1-score": 0.46194859939035066,
+        "support": 188.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        28,
+        3,
+        42,
+        30
+      ],
+      [
+        2,
+        4,
+        3,
+        4
+      ],
+      [
+        0,
+        0,
+        36,
+        9
+      ],
+      [
+        0,
+        0,
+        4,
+        23
+      ]
+    ]
+  },
+  "external_test": {
+    "n": 130,
+    "accuracy": 0.33076923076923076,
+    "macro_f1": 0.3077074596517982,
+    "per_class": {
+      "normal": {
+        "precision": 0.9333333333333333,
+        "recall": 0.2828282828282828,
+        "f1-score": 0.43410852713178294,
+        "support": 99.0
+      },
+      "wide": {
+        "precision": 0.5714285714285714,
+        "recall": 0.3076923076923077,
+        "f1-score": 0.4,
+        "support": 13.0
+      },
+      "four": {
+        "precision": 0.125,
+        "recall": 0.46153846153846156,
+        "f1-score": 0.19672131147540983,
+        "support": 13.0
+      },
+      "six": {
+        "precision": 0.1111111111111111,
+        "recall": 1.0,
+        "f1-score": 0.2,
+        "support": 5.0
+      },
+      "accuracy": 0.33076923076923076,
+      "macro avg": {
+        "precision": 0.435218253968254,
+        "recall": 0.513014763014763,
+        "f1-score": 0.3077074596517982,
+        "support": 130.0
+      },
+      "weighted avg": {
+        "precision": 0.7846855921855923,
+        "recall": 0.33076923076923076,
+        "f1-score": 0.3979547787325141,
+        "support": 130.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        28,
+        3,
+        39,
+        29
+      ],
+      [
+        2,
+        4,
+        3,
+        4
+      ],
+      [
+        0,
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        5
+      ]
+    ]
+  },
+  "non_forced_test": {
+    "n": 58,
+    "accuracy": 0.8275862068965517,
+    "macro_f1": 0.42669362992922144,
+    "per_class": {
+      "normal": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 4.0
+      },
+      "wide": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "four": {
+        "precision": 0.8108108108108109,
+        "recall": 0.9375,
+        "f1-score": 0.8695652173913043,
+        "support": 32.0
+      },
+      "six": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8181818181818182,
+        "f1-score": 0.8372093023255814,
+        "support": 22.0
+      },
+      "accuracy": 0.8275862068965517,
+      "macro avg": {
+        "precision": 0.416988416988417,
+        "recall": 0.4389204545454546,
+        "f1-score": 0.42669362992922144,
+        "support": 58.0
+      },
+      "weighted avg": {
+        "precision": 0.7724670483291173,
+        "recall": 0.8275862068965517,
+        "f1-score": 0.7973222690980092,
+        "support": 58.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        30,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        18
+      ]
+    ]
+  },
+  "fold_scores": [
+    {
+      "fold": 0,
+      "n": 188,
+      "accuracy": 0.4946808510638298,
+      "macro_f1": 0.5073778833107192
+    },
+    {
+      "fold": 1,
+      "n": 48,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.7969367588932806
+    },
+    {
+      "fold": 2,
+      "n": 50,
+      "accuracy": 0.94,
+      "macro_f1": 0.8702681992337165
+    },
+    {
+      "fold": 3,
+      "n": 55,
+      "accuracy": 0.8909090909090909,
+      "macro_f1": 0.8707936507936508
+    },
+    {
+      "fold": 4,
+      "n": 56,
+      "accuracy": 0.9107142857142857,
+      "macro_f1": 0.9014857881136952
+    }
+  ],
+  "checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/weights/activity_classifier.pt"
+}

@@ -1,0 +1,5 @@
+variant,pooled_cv_accuracy,pooled_cv_macro_f1,heldout_accuracy
+duration_only,0.443324937,0.2478,0.276595745
+scene_only,0.690176322,0.715651153,0.515957447
+scene_pose,0.712846348,0.733407884,0.505319149
+gated_closeups,0.705289673,0.725994391,0.484042553

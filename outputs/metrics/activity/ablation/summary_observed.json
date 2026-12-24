@@ -1,0 +1,34 @@
+{
+  "experiment": "phase4c_activity_ablation",
+  "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+  "classes": [
+    "normal",
+    "wide",
+    "four",
+    "six"
+  ],
+  "clips": 397,
+  "cv_folds": 5,
+  "test_clips": 188,
+  "external_test_clips": 130,
+  "new_trained_variants": [
+    "scene_only",
+    "scene_pose"
+  ],
+  "gated_model_reused": true,
+  "legbye_recall_available": false,
+  "ablation_table": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_table.csv",
+  "ablation_markdown": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_table.md",
+  "checkpoints": {
+    "scene_only": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/weights/scene_only/activity_classifier.pt",
+    "scene_pose": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/weights/scene_pose/activity_classifier.pt",
+    "gated_closeups": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/weights/activity_classifier.pt"
+  },
+  "limitations": [
+    "four classes instead of five",
+    "benchmark previously inspected",
+    "proxy match groups where not verified",
+    "source/class confounding",
+    "concat vs gated model recipe differs; not an isolated crop-only causal test"
+  ]
+}

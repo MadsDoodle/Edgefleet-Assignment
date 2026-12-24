@@ -1,0 +1,5 @@
+Model,CV accuracy,CV macro-F1,Leg-bye recall,Test accuracy
+Clip length only (shortcut check),0.4433249370277078,0.24781872281986725,N/A — four-class,0.2765957446808511
+Scene only,0.690176322418136,0.7156511528395577,N/A — four-class,0.5159574468085106
+Scene + pose,0.7128463476070529,0.7334078842179774,N/A — four-class,0.5053191489361702
+Scene + pose + gated close-ups,0.7052896725440806,0.7259943910982275,N/A — four-class,0.48404255319148937

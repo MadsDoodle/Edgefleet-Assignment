@@ -1,0 +1,13 @@
+ultralytics==8.4.235
+lap
+transformers
+safetensors
+huggingface_hub
+tqdm
+pandas
+numpy
+opencv-python
+pyyaml
+requests
+scikit-learn
+matplotlib

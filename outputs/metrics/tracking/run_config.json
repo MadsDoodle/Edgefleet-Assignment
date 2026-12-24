@@ -1,0 +1,9 @@
+{
+  "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+  "checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/weights/detector_round1.pt",
+  "checkpoint_sha256": "133a411d0beb1a604079919a1b6962a36a3ea0bc1d507da093dfcb0b3cbe55d6",
+  "ultralytics": "8.4.235",
+  "gpu": "Tesla T4",
+  "imgsz": 960,
+  "det_conf": 0.25
+}

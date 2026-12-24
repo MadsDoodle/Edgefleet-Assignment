@@ -1,0 +1,10 @@
+kaggle:
+  repo: shujaanazhar/cricket-videos-of-legal-wide-lbw-and-no-balls
+  version: 3
+cricbench:
+  repo: cricverse/CricBench
+  revision: 5495843ece90a5ddac42b6f4462a84c07e8cc78b
+delivery:
+  repo: taha1418/Cricket_Delivery_Videos
+  revision: 08bf48089f8a7fe10e697269a341249f5dc0c5d5
+targets: {normal: 110, wide: 90, legbye: 50, four: 85, six: 65}

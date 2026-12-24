@@ -1,0 +1,3452 @@
+{
+  "summary": {
+    "video": "kg_919e9808bbe4f0.mp4",
+    "fps": 25.0,
+    "frames": 45,
+    "width": 1280,
+    "height": 720,
+    "camera_cuts": 0,
+    "cut_frames": [],
+    "detections": 214,
+    "unique_tracks": 5,
+    "detection_coverage": 1.0,
+    "roles": {
+      "umpire": 45,
+      "other": 45,
+      "non_striker": 45,
+      "wicketkeeper": 34,
+      "striker": 45
+    },
+    "framewise_end_flips": 0,
+    "shotwise_end_flips": 0,
+    "activity": "wide",
+    "activity_confidence": 0.9166989326477051,
+    "probabilities": {
+      "normal": 0.019182391464710236,
+      "wide": 0.9166989326477051,
+      "four": 0.03996269777417183,
+      "six": 0.0241559986025095
+    },
+    "sampled_indices": [],
+    "scope": "whole_delivery_clip",
+    "supported_classes": [
+      "normal",
+      "wide",
+      "four",
+      "six"
+    ],
+    "unsupported_classes": [
+      "legbye"
+    ],
+    "activity_feature_mode": "cached",
+    "views": 1,
+    "below_confidence_threshold": false,
+    "clip_id": "kg_919e9808bbe4f0",
+    "dataset_label": "wide",
+    "source": "kg",
+    "elapsed_s": 2.2614000940000096
+  },
+  "frames": [
+    {
+      "frame_id": 0,
+      "timestamp_s": 0.0,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.93,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9303891062736511,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.67,
+            450.02,
+            725.52,
+            630.54
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.922,
+          "detector_class": "other",
+          "detection_confidence": 0.922295093536377,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            576.98,
+            434.35,
+            655.73,
+            629.17
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.922,
+          "detector_class": "batter",
+          "detection_confidence": 0.9220111966133118,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            795.59,
+            410.71,
+            869.93,
+            566.76
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.906,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.9064981341362,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            628.67,
+            151.83,
+            691.28,
+            252.74
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.904,
+          "detector_class": "batter",
+          "detection_confidence": 0.9039834141731262,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            682.46,
+            218.48,
+            741.21,
+            340.79
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 1,
+      "timestamp_s": 0.04,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.931,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9305854439735413,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.66,
+            450.05,
+            725.5,
+            630.54
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.922,
+          "detector_class": "other",
+          "detection_confidence": 0.9224314093589783,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            576.99,
+            434.36,
+            655.73,
+            629.16
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.923,
+          "detector_class": "batter",
+          "detection_confidence": 0.9231192469596863,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            795.57,
+            410.84,
+            869.92,
+            566.91
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.906,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.9064942598342896,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            628.68,
+            151.82,
+            691.29,
+            252.73
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.904,
+          "detector_class": "batter",
+          "detection_confidence": 0.9035412669181824,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            682.45,
+            218.57,
+            741.15,
+            340.78
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "timestamp_s": 0.08,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.931,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9314444065093994,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.76,
+            450.49,
+            725.47,
+            630.63
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.922,
+          "detector_class": "other",
+          "detection_confidence": 0.9215552806854248,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            580.92,
+            439.03,
+            657.73,
+            628.94
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.927,
+          "detector_class": "batter",
+          "detection_confidence": 0.9269558191299438,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            795.16,
+            411.08,
+            869.68,
+            567.5
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.909,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.9085708260536194,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            630.14,
+            154.27,
+            691.31,
+            252.78
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.905,
+          "detector_class": "batter",
+          "detection_confidence": 0.9046757817268372,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            682.08,
+            218.55,
+            740.82,
+            340.77
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "timestamp_s": 0.12,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.924,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9241976141929626,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            661.05,
+            451.18,
+            725.56,
+            630.73
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9250547289848328,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            586.13,
+            444.43,
+            660.87,
+            628.9
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.93,
+          "detector_class": "batter",
+          "detection_confidence": 0.9297665953636169,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            794.62,
+            411.25,
+            869.27,
+            567.88
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.907,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.9072057604789734,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            631.39,
+            156.8,
+            691.02,
+            252.65
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.905,
+          "detector_class": "batter",
+          "detection_confidence": 0.9045363664627075,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            682.2,
+            218.41,
+            741.03,
+            340.79
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "timestamp_s": 0.16,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.924,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9241155385971069,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            661.39,
+            451.37,
+            725.8,
+            630.75
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.928,
+          "detector_class": "other",
+          "detection_confidence": 0.9277916550636292,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            588.51,
+            446.26,
+            662.74,
+            629.29
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9279885292053223,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.99,
+            411.06,
+            868.88,
+            568.11
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.906,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.9061160087585449,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.51,
+            159.6,
+            690.52,
+            252.52
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.91,
+          "detector_class": "batter",
+          "detection_confidence": 0.909766435623169,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            681.65,
+            218.31,
+            740.58,
+            340.76
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "timestamp_s": 0.2,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9265875220298767,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            661.35,
+            451.36,
+            725.69,
+            630.64
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9246960878372192,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            588.31,
+            440.29,
+            664.8,
+            629.27
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9281945824623108,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.52,
+            411.16,
+            868.44,
+            568.1
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.888,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8881822824478149,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            633.63,
+            162.76,
+            689.98,
+            252.56
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.9208242893218994,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            681.24,
+            218.33,
+            740.23,
+            340.66
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 6,
+      "timestamp_s": 0.24,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.93,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9295834898948669,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            661.06,
+            452.19,
+            725.08,
+            630.51
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.933,
+          "detector_class": "other",
+          "detection_confidence": 0.9333067536354065,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            587.52,
+            427.71,
+            667.53,
+            626.52
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.93,
+          "detector_class": "batter",
+          "detection_confidence": 0.9296774864196777,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            792.88,
+            411.64,
+            867.6,
+            567.89
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.893,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8927101492881775,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            634.95,
+            167.2,
+            689.26,
+            252.98
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.92143714427948,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            680.22,
+            218.24,
+            739.45,
+            340.52
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 7,
+      "timestamp_s": 0.28,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.93,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9300945401191711,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.77,
+            452.8,
+            724.71,
+            630.83
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.928,
+          "detector_class": "other",
+          "detection_confidence": 0.9282287955284119,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            588.71,
+            420.12,
+            666.65,
+            614.46
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.929,
+          "detector_class": "batter",
+          "detection_confidence": 0.9290885925292969,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            792.37,
+            412.01,
+            867.14,
+            568.06
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.873,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8725975751876831,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            635.81,
+            170.52,
+            688.93,
+            253.42
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.915,
+          "detector_class": "batter",
+          "detection_confidence": 0.9147323369979858,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            679.1,
+            217.17,
+            739.06,
+            340.53
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 8,
+      "timestamp_s": 0.32,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.933,
+          "detector_class": "umpire",
+          "detection_confidence": 0.932783842086792,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.6,
+            452.93,
+            724.48,
+            630.79
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.929,
+          "detector_class": "other",
+          "detection_confidence": 0.929163932800293,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            590.33,
+            414.45,
+            665.72,
+            602.98
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9279996156692505,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            791.96,
+            412.51,
+            866.8,
+            568.33
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.893,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8931322693824768,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            636.65,
+            173.83,
+            688.62,
+            253.74
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.916,
+          "detector_class": "batter",
+          "detection_confidence": 0.9155270457267761,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            678.24,
+            216.48,
+            738.73,
+            340.44
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 9,
+      "timestamp_s": 0.36,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.933,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9325574636459351,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.5,
+            452.69,
+            724.31,
+            630.32
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.928,
+          "detector_class": "other",
+          "detection_confidence": 0.9283114075660706,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            591.82,
+            410.09,
+            663.9,
+            590.61
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.93,
+          "detector_class": "batter",
+          "detection_confidence": 0.9300457239151001,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            791.82,
+            413.03,
+            866.52,
+            568.22
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.876,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8759482502937317,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            636.37,
+            176.71,
+            687.05,
+            253.49
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.913,
+          "detector_class": "batter",
+          "detection_confidence": 0.9133678674697876,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.48,
+            216.03,
+            738.47,
+            340.46
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 10,
+      "timestamp_s": 0.4,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.933,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9333518743515015,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.35,
+            452.49,
+            724.38,
+            630.85
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.926,
+          "detector_class": "other",
+          "detection_confidence": 0.9258325695991516,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            590.39,
+            406.44,
+            663.13,
+            590.24
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.932,
+          "detector_class": "batter",
+          "detection_confidence": 0.932108461856842,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            791.82,
+            413.22,
+            866.62,
+            568.42
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.876,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8763653039932251,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            637.56,
+            179.37,
+            687.27,
+            253.14
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.914,
+          "detector_class": "batter",
+          "detection_confidence": 0.9139503240585327,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            676.82,
+            215.68,
+            738.24,
+            340.37
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 11,
+      "timestamp_s": 0.44,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.933,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9326230883598328,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.22,
+            451.89,
+            724.62,
+            631.44
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.923,
+          "detector_class": "other",
+          "detection_confidence": 0.9230218529701233,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            586.98,
+            399.74,
+            663.62,
+            597.51
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.933,
+          "detector_class": "batter",
+          "detection_confidence": 0.9326183199882507,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            792.28,
+            413.45,
+            866.93,
+            568.41
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.89,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8898815512657166,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            639.01,
+            182.69,
+            686.24,
+            250.81
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.92,
+          "detector_class": "batter",
+          "detection_confidence": 0.9196450710296631,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.47,
+            215.73,
+            738.93,
+            340.45
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 12,
+      "timestamp_s": 0.48,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.928,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9284124970436096,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.27,
+            451.49,
+            724.82,
+            631.54
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.913,
+          "detector_class": "other",
+          "detection_confidence": 0.9132527112960815,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            585.33,
+            394.32,
+            662.74,
+            599.09
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9282786250114441,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            792.67,
+            413.55,
+            867.22,
+            568.58
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.889,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8887887001037598,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            639.51,
+            185.0,
+            686.21,
+            250.47
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.918,
+          "detector_class": "batter",
+          "detection_confidence": 0.9182560443878174,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.83,
+            215.86,
+            739.19,
+            340.4
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 13,
+      "timestamp_s": 0.52,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9269139170646667,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.28,
+            451.19,
+            724.87,
+            631.52
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.911,
+          "detector_class": "other",
+          "detection_confidence": 0.9114029407501221,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            584.36,
+            391.62,
+            660.97,
+            599.9
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.927,
+          "detector_class": "batter",
+          "detection_confidence": 0.9273524880409241,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.17,
+            413.65,
+            867.4,
+            568.33
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.883,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8833450675010681,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            639.22,
+            186.54,
+            686.58,
+            251.26
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.917,
+          "detector_class": "batter",
+          "detection_confidence": 0.9172555208206177,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.81,
+            215.87,
+            739.21,
+            340.41
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 14,
+      "timestamp_s": 0.56,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9269693493843079,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.26,
+            451.09,
+            724.84,
+            631.52
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.911,
+          "detector_class": "other",
+          "detection_confidence": 0.9113624095916748,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            584.56,
+            390.74,
+            659.64,
+            600.27
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.927,
+          "detector_class": "batter",
+          "detection_confidence": 0.9270392656326294,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.41,
+            413.62,
+            867.44,
+            568.17
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.884,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8840345144271851,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            638.68,
+            186.96,
+            687.09,
+            251.58
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.918,
+          "detector_class": "batter",
+          "detection_confidence": 0.9176546931266785,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.77,
+            215.87,
+            739.21,
+            340.46
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 15,
+      "timestamp_s": 0.6,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.936,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9364292621612549,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.46,
+            451.67,
+            724.78,
+            631.64
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.924,
+          "detector_class": "other",
+          "detection_confidence": 0.9241156578063965,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            588.94,
+            400.2,
+            659.93,
+            599.7
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9280403852462769,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.4,
+            413.41,
+            867.71,
+            568.91
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.88,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8804966807365417,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            637.71,
+            188.56,
+            686.67,
+            252.68
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.92,
+          "detector_class": "batter",
+          "detection_confidence": 0.9200368523597717,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            678.13,
+            216.03,
+            739.4,
+            340.46
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 16,
+      "timestamp_s": 0.64,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.923,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9228602647781372,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.49,
+            451.48,
+            724.83,
+            631.65
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.913,
+          "detector_class": "other",
+          "detection_confidence": 0.9132140278816223,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            588.39,
+            414.98,
+            653.51,
+            599.53
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.925,
+          "detector_class": "batter",
+          "detection_confidence": 0.9249863624572754,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.54,
+            413.35,
+            867.46,
+            568.28
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.883,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8834389448165894,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            636.42,
+            189.33,
+            686.98,
+            254.58
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.923,
+          "detector_class": "batter",
+          "detection_confidence": 0.9226745367050171,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            678.67,
+            216.71,
+            739.46,
+            340.61
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 17,
+      "timestamp_s": 0.68,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.925,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9251923561096191,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.54,
+            451.37,
+            724.92,
+            631.69
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.92,
+          "detector_class": "other",
+          "detection_confidence": 0.9196790456771851,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            587.45,
+            421.29,
+            650.0,
+            598.89
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9276647567749023,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            794.1,
+            413.37,
+            867.63,
+            567.44
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.885,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8846768140792847,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            635.64,
+            189.52,
+            687.31,
+            255.35
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.927,
+          "detector_class": "batter",
+          "detection_confidence": 0.926506757736206,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            679.08,
+            217.22,
+            739.42,
+            340.73
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 18,
+      "timestamp_s": 0.72,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9268942475318909,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.51,
+            451.2,
+            724.97,
+            631.74
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9251245856285095,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            586.72,
+            425.6,
+            647.46,
+            596.7
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.924,
+          "detector_class": "batter",
+          "detection_confidence": 0.9244972467422485,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            795.67,
+            413.44,
+            869.01,
+            566.39
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.883,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8830700516700745,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            635.11,
+            189.66,
+            687.65,
+            255.74
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.925,
+          "detector_class": "batter",
+          "detection_confidence": 0.9249426126480103,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            679.17,
+            217.41,
+            739.18,
+            340.8
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 19,
+      "timestamp_s": 0.76,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9265286922454834,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.48,
+            450.98,
+            724.87,
+            631.39
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9246613383293152,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            582.02,
+            405.08,
+            648.23,
+            592.09
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.923,
+          "detector_class": "batter",
+          "detection_confidence": 0.9232620000839233,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            797.48,
+            413.45,
+            871.2,
+            565.83
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.881,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8814340829849243,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            634.5,
+            189.39,
+            687.96,
+            255.89
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.9209144711494446,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            679.18,
+            217.89,
+            738.78,
+            340.92
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 20,
+      "timestamp_s": 0.8,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9268109798431396,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.46,
+            450.92,
+            724.8,
+            631.26
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9247230887413025,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            580.43,
+            397.97,
+            648.43,
+            590.53
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.923,
+          "detector_class": "batter",
+          "detection_confidence": 0.9229455590248108,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            798.03,
+            413.46,
+            872.22,
+            565.58
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.882,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8817353844642639,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            634.02,
+            189.25,
+            688.21,
+            255.95
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.920730710029602,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            679.23,
+            218.07,
+            738.56,
+            340.98
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 21,
+      "timestamp_s": 0.84,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.925,
+          "detector_class": "umpire",
+          "detection_confidence": 0.925384521484375,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.45,
+            450.82,
+            724.73,
+            630.96
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.929,
+          "detector_class": "other",
+          "detection_confidence": 0.9289885759353638,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            578.73,
+            419.86,
+            639.7,
+            584.13
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.925,
+          "detector_class": "batter",
+          "detection_confidence": 0.9245315790176392,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            801.87,
+            413.12,
+            877.45,
+            565.92
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.88,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8804783821105957,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            633.09,
+            187.84,
+            688.59,
+            255.71
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.918,
+          "detector_class": "batter",
+          "detection_confidence": 0.9177432060241699,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.58,
+            218.52,
+            736.48,
+            340.16
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 22,
+      "timestamp_s": 0.88,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.926,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9255943894386292,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.47,
+            450.87,
+            724.73,
+            630.9
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.93,
+          "detector_class": "other",
+          "detection_confidence": 0.9302802681922913,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            579.46,
+            427.63,
+            638.02,
+            579.52
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.925,
+          "detector_class": "batter",
+          "detection_confidence": 0.9254462718963623,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            804.31,
+            413.13,
+            880.67,
+            565.13
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.871,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8709497451782227,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.55,
+            187.14,
+            688.71,
+            255.45
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.913,
+          "detector_class": "batter",
+          "detection_confidence": 0.913305938243866,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            676.68,
+            218.78,
+            735.29,
+            339.42
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 23,
+      "timestamp_s": 0.92,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.924,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9241819977760315,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.51,
+            450.95,
+            724.78,
+            630.81
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.928,
+          "detector_class": "other",
+          "detection_confidence": 0.9275854825973511,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            580.64,
+            428.26,
+            639.6,
+            577.53
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.926,
+          "detector_class": "batter",
+          "detection_confidence": 0.9262813925743103,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            806.03,
+            412.14,
+            883.73,
+            564.66
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.847,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8472835421562195,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.6,
+            186.63,
+            689.3,
+            255.1
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.914,
+          "detector_class": "batter",
+          "detection_confidence": 0.9137473106384277,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            676.0,
+            219.03,
+            734.4,
+            338.79
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 24,
+      "timestamp_s": 0.96,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.924,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9239364862442017,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.41,
+            451.07,
+            724.7,
+            630.79
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.926,
+          "detector_class": "other",
+          "detection_confidence": 0.9264367818832397,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            580.07,
+            427.61,
+            640.4,
+            577.4
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.920616090297699,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            807.31,
+            410.72,
+            886.24,
+            563.5
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.83,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8295496106147766,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.65,
+            186.0,
+            689.94,
+            254.67
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.915,
+          "detector_class": "batter",
+          "detection_confidence": 0.914735734462738,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            675.0,
+            219.07,
+            733.86,
+            339.31
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 25,
+      "timestamp_s": 1.0,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.926,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9257488250732422,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.33,
+            451.05,
+            724.66,
+            630.69
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.927,
+          "detector_class": "other",
+          "detection_confidence": 0.9268065690994263,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            579.21,
+            429.12,
+            640.04,
+            577.31
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.9206199645996094,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            808.23,
+            408.81,
+            888.64,
+            562.63
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.848,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8478713035583496,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.06,
+            184.97,
+            689.75,
+            253.81
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.914,
+          "detector_class": "batter",
+          "detection_confidence": 0.9144909381866455,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            674.64,
+            220.66,
+            733.55,
+            340.44
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 26,
+      "timestamp_s": 1.04,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9266651272773743,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.27,
+            451.19,
+            724.58,
+            630.62
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9251170754432678,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            575.97,
+            428.45,
+            637.63,
+            575.47
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.924,
+          "detector_class": "batter",
+          "detection_confidence": 0.9236037731170654,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            809.52,
+            405.15,
+            891.7,
+            561.04
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.854,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8544489145278931,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.21,
+            183.73,
+            690.55,
+            252.82
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.91,
+          "detector_class": "batter",
+          "detection_confidence": 0.9103067517280579,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            673.2,
+            221.97,
+            732.36,
+            341.28
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 27,
+      "timestamp_s": 1.08,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9267473816871643,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.25,
+            451.32,
+            724.55,
+            630.58
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9251158237457275,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            574.4,
+            428.17,
+            637.17,
+            575.05
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.924,
+          "detector_class": "batter",
+          "detection_confidence": 0.9240564703941345,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            809.81,
+            403.79,
+            892.94,
+            560.25
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.855,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.855272114276886,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            632.14,
+            183.25,
+            690.97,
+            252.45
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.91,
+          "detector_class": "batter",
+          "detection_confidence": 0.9100779294967651,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            672.56,
+            222.45,
+            732.07,
+            341.58
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 28,
+      "timestamp_s": 1.12,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.927,
+          "detector_class": "umpire",
+          "detection_confidence": 0.926741898059845,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.21,
+            451.35,
+            724.54,
+            630.56
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.926,
+          "detector_class": "other",
+          "detection_confidence": 0.9258049130439758,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            573.49,
+            428.06,
+            637.39,
+            575.14
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.924,
+          "detector_class": "batter",
+          "detection_confidence": 0.9237610697746277,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            809.66,
+            403.33,
+            893.53,
+            560.09
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.855,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.855384886264801,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            631.82,
+            183.03,
+            691.25,
+            252.4
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.909,
+          "detector_class": "batter",
+          "detection_confidence": 0.9092071652412415,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            672.17,
+            222.47,
+            732.1,
+            341.68
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 29,
+      "timestamp_s": 1.16,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.926,
+          "detector_class": "umpire",
+          "detection_confidence": 0.92633056640625,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.33,
+            451.4,
+            724.67,
+            630.47
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.923,
+          "detector_class": "other",
+          "detection_confidence": 0.9232344627380371,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            572.12,
+            425.03,
+            635.71,
+            568.29
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.916,
+          "detector_class": "batter",
+          "detection_confidence": 0.9162375330924988,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            809.16,
+            401.03,
+            893.89,
+            559.07
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.838,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8378910422325134,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            630.81,
+            181.06,
+            691.61,
+            251.73
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.903,
+          "detector_class": "batter",
+          "detection_confidence": 0.9028594493865967,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            672.31,
+            223.34,
+            732.36,
+            343.03
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 30,
+      "timestamp_s": 1.2,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.925,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9247081279754639,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.27,
+            451.43,
+            724.73,
+            630.67
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.917,
+          "detector_class": "other",
+          "detection_confidence": 0.9170167446136475,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            571.12,
+            421.78,
+            634.73,
+            561.6
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.925,
+          "detector_class": "batter",
+          "detection_confidence": 0.9246050715446472,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            807.34,
+            397.75,
+            893.16,
+            558.73
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.832,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8322345614433289,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            630.55,
+            179.13,
+            692.73,
+            250.77
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.907,
+          "detector_class": "batter",
+          "detection_confidence": 0.9070240259170532,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            671.25,
+            224.2,
+            731.27,
+            343.77
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 31,
+      "timestamp_s": 1.24,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.926,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9263767004013062,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.12,
+            451.57,
+            724.66,
+            630.8
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.926,
+          "detector_class": "other",
+          "detection_confidence": 0.926193118095398,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            569.16,
+            416.75,
+            634.53,
+            557.01
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.923,
+          "detector_class": "batter",
+          "detection_confidence": 0.9232624173164368,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            805.13,
+            396.07,
+            890.4,
+            558.2
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.806,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.8061546087265015,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            634.28,
+            175.04,
+            704.33,
+            252.45
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.897,
+          "detector_class": "batter",
+          "detection_confidence": 0.8971680998802185,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            672.52,
+            230.23,
+            729.61,
+            343.81
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 32,
+      "timestamp_s": 1.28,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.925,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9245624542236328,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.14,
+            451.65,
+            724.73,
+            630.91
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.91,
+          "detector_class": "other",
+          "detection_confidence": 0.909985363483429,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            567.42,
+            412.46,
+            635.4,
+            555.01
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.92,
+          "detector_class": "batter",
+          "detection_confidence": 0.9202992916107178,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            803.28,
+            395.64,
+            887.05,
+            557.86
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.702,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.7021707892417908,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            634.79,
+            172.25,
+            710.66,
+            253.4
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.873,
+          "detector_class": "batter",
+          "detection_confidence": 0.8726434707641602,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            673.93,
+            224.65,
+            732.31,
+            343.38
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 33,
+      "timestamp_s": 1.32,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.925,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9245081543922424,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.12,
+            451.66,
+            724.75,
+            630.97
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.911,
+          "detector_class": "other",
+          "detection_confidence": 0.9106015563011169,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            566.31,
+            410.85,
+            636.19,
+            554.41
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.9207048416137695,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            803.01,
+            395.62,
+            885.32,
+            557.73
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "wicketkeeper",
+          "role_confidence": 0.71,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.7102306485176086,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            634.37,
+            171.27,
+            713.27,
+            253.18
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.871,
+          "detector_class": "batter",
+          "detection_confidence": 0.8713600039482117,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            674.69,
+            222.52,
+            732.85,
+            343.24
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 34,
+      "timestamp_s": 1.36,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.933,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9325690865516663,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.87,
+            451.75,
+            724.61,
+            631.15
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.887,
+          "detector_class": "other",
+          "detection_confidence": 0.88680499792099,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            570.28,
+            405.68,
+            642.93,
+            547.71
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.914,
+          "detector_class": "batter",
+          "detection_confidence": 0.9140933156013489,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            800.79,
+            397.32,
+            879.79,
+            557.42
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.884,
+          "detector_class": "batter",
+          "detection_confidence": 0.8843085765838623,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            664.19,
+            186.68,
+            737.58,
+            343.93
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 35,
+      "timestamp_s": 1.4,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.919,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9194613099098206,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            660.34,
+            451.94,
+            724.94,
+            631.12
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.894,
+          "detector_class": "other",
+          "detection_confidence": 0.8942675590515137,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            571.67,
+            400.72,
+            648.82,
+            544.11
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.9,
+          "detector_class": "batter",
+          "detection_confidence": 0.900047779083252,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            799.91,
+            398.02,
+            876.31,
+            557.07
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.861,
+          "detector_class": "batter",
+          "detection_confidence": 0.8606550097465515,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            655.93,
+            172.08,
+            736.14,
+            344.82
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 36,
+      "timestamp_s": 1.44,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.922,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9216203689575195,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.78,
+            451.76,
+            724.5,
+            631.22
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.875,
+          "detector_class": "other",
+          "detection_confidence": 0.8750648498535156,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            567.77,
+            396.16,
+            650.02,
+            542.27
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.905,
+          "detector_class": "batter",
+          "detection_confidence": 0.9050439596176147,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            799.44,
+            398.7,
+            872.6,
+            554.47
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.852,
+          "detector_class": "batter",
+          "detection_confidence": 0.851932942867279,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            651.85,
+            162.49,
+            737.77,
+            345.37
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 37,
+      "timestamp_s": 1.48,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.921,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9207102656364441,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.63,
+            451.51,
+            724.38,
+            631.14
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.788,
+          "detector_class": "other",
+          "detection_confidence": 0.7881014943122864,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            569.55,
+            393.99,
+            659.03,
+            542.86
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.912,
+          "detector_class": "batter",
+          "detection_confidence": 0.9115316867828369,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            798.07,
+            397.57,
+            869.68,
+            552.55
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.788,
+          "detector_class": "batter",
+          "detection_confidence": 0.7882989048957825,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            669.57,
+            161.08,
+            756.04,
+            345.6
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 38,
+      "timestamp_s": 1.52,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.921,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9211105108261108,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.54,
+            451.02,
+            724.41,
+            631.11
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.823,
+          "detector_class": "other",
+          "detection_confidence": 0.8228150606155396,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            565.73,
+            393.94,
+            660.26,
+            542.76
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.915,
+          "detector_class": "batter",
+          "detection_confidence": 0.9151732325553894,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            795.87,
+            396.16,
+            866.46,
+            550.29
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.782,
+          "detector_class": "batter",
+          "detection_confidence": 0.7815849781036377,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            673.56,
+            157.85,
+            762.94,
+            345.32
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 39,
+      "timestamp_s": 1.56,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.92,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9197142720222473,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.59,
+            451.09,
+            724.43,
+            631.19
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.842,
+          "detector_class": "other",
+          "detection_confidence": 0.84220951795578,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            558.78,
+            394.31,
+            655.33,
+            540.55
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.915,
+          "detector_class": "batter",
+          "detection_confidence": 0.9149694442749023,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            793.09,
+            394.9,
+            863.34,
+            548.39
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.921,
+          "detector_class": "batter",
+          "detection_confidence": 0.9214558601379395,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            681.38,
+            155.83,
+            771.98,
+            345.22
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 40,
+      "timestamp_s": 1.6,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.923,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9225338101387024,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.65,
+            451.45,
+            724.43,
+            631.34
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.879,
+          "detector_class": "other",
+          "detection_confidence": 0.8787428140640259,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            553.97,
+            391.8,
+            653.87,
+            539.32
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.918,
+          "detector_class": "batter",
+          "detection_confidence": 0.917883574962616,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            789.98,
+            393.48,
+            860.56,
+            546.86
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.912,
+          "detector_class": "batter",
+          "detection_confidence": 0.9119386672973633,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            675.2,
+            155.7,
+            766.77,
+            345.16
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 41,
+      "timestamp_s": 1.64,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.923,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9225080013275146,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.68,
+            451.68,
+            724.34,
+            631.26
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.851,
+          "detector_class": "other",
+          "detection_confidence": 0.8514441847801208,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            549.88,
+            387.61,
+            653.21,
+            539.08
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.911,
+          "detector_class": "batter",
+          "detection_confidence": 0.9113739132881165,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            788.0,
+            392.69,
+            858.67,
+            544.03
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.816,
+          "detector_class": "batter",
+          "detection_confidence": 0.8160406947135925,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            676.91,
+            157.89,
+            765.3,
+            344.97
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 42,
+      "timestamp_s": 1.68,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.922,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9222888350486755,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.6,
+            451.49,
+            724.3,
+            631.21
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9247035384178162,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            549.79,
+            379.49,
+            657.18,
+            538.61
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.935,
+          "detector_class": "batter",
+          "detection_confidence": 0.9351771473884583,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            788.22,
+            389.73,
+            859.01,
+            538.49
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.857,
+          "detector_class": "batter",
+          "detection_confidence": 0.8574737906455994,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            677.9,
+            159.35,
+            765.57,
+            345.23
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 43,
+      "timestamp_s": 1.72,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.922,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9221678972244263,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.57,
+            451.43,
+            724.29,
+            631.2
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.925,
+          "detector_class": "other",
+          "detection_confidence": 0.9245315194129944,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            550.1,
+            376.45,
+            658.38,
+            538.48
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.935,
+          "detector_class": "batter",
+          "detection_confidence": 0.9353160262107849,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            788.01,
+            388.64,
+            859.55,
+            536.46
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.859,
+          "detector_class": "batter",
+          "detection_confidence": 0.8585776090621948,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            678.32,
+            160.02,
+            765.59,
+            345.32
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 44,
+      "timestamp_s": 1.76,
+      "shot_id": 0,
+      "activity": "wide",
+      "activity_confidence": 0.9166989326477051,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "umpire",
+          "role_confidence": 0.921,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9211645722389221,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            659.49,
+            451.27,
+            724.18,
+            631.07
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "other",
+          "role_confidence": 0.917,
+          "detector_class": "other",
+          "detection_confidence": 0.9173113703727722,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            546.84,
+            371.23,
+            656.38,
+            538.41
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "non_striker",
+          "role_confidence": 0.926,
+          "detector_class": "batter",
+          "detection_confidence": 0.9259172081947327,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            788.02,
+            386.06,
+            861.6,
+            536.83
+          ]
+        },
+        {
+          "track_id": 5,
+          "role": "striker",
+          "role_confidence": 0.794,
+          "detector_class": "batter",
+          "detection_confidence": 0.7936969995498657,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            687.81,
+            195.03,
+            760.19,
+            344.7
+          ]
+        }
+      ]
+    }
+  ]
+}

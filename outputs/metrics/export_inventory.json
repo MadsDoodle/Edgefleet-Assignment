@@ -1,0 +1,2159 @@
+{
+  "copied": [
+    {
+      "destination": "weights/detector_round1.pt",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/weights/detector_round1.pt",
+      "bytes": 40587180,
+      "sha256": "133a411d0beb1a604079919a1b6962a36a3ea0bc1d507da093dfcb0b3cbe55d6"
+    },
+    {
+      "destination": "weights/activity_classifier.pt",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/weights/activity_classifier.pt",
+      "bytes": 12069848,
+      "sha256": "d111776bac70b1ab61299da7ad66415afe4491fc7b714b38b18d6f4e6ec9b932"
+    },
+    {
+      "destination": "weights/activity_baseline_phase4.pt",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/weights/activity_classifier.pt",
+      "bytes": 12069848,
+      "sha256": "499a99202d113f3f0f81b464249126aba27362f5ca98aaa174bb17dc92c886d9"
+    },
+    {
+      "destination": "configs/feature_config.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/feature_config.json",
+      "bytes": 32510,
+      "sha256": "f2effc0dfbde04bf324e338de3dda12bd6f151c7fbbb905384c68ba2dbbbc329"
+    },
+    {
+      "destination": "configs/source_manifest.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/reference_source/dd447f70ba68f49b2247576ea266b0a8116a7acb/source_manifest.json",
+      "bytes": 1212,
+      "sha256": "a226eb7cf0846ee7458a459baab4a9599770211a39eaaaf3aa7fb83420028884"
+    },
+    {
+      "destination": "outputs/metrics/detector/detector_roles_v1.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/detector_roles_v1.json",
+      "bytes": 324,
+      "sha256": "a4316258529b00946ed8247d3c080da0ec77158f4a1a1d1946be09c45cd3dee3"
+    },
+    {
+      "destination": "outputs/metrics/detector/environment.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/environment.json",
+      "bytes": 133,
+      "sha256": "a07d553af1f34f6899734b497284071d53febb2c703cea84603f861e60590f45"
+    },
+    {
+      "destination": "outputs/metrics/detector/source_versions.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/source_versions.json",
+      "bytes": 227,
+      "sha256": "90383ddab7be7d87917c2f69df21978063787c43a36f91b83d906ef2b39b35e8"
+    },
+    {
+      "destination": "outputs/metrics/detector/raw_image_counts.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/raw_image_counts.csv",
+      "bytes": 336,
+      "sha256": "4f99854710ba9e4648a05062b9367a0c2853413d2ebc23bd673ae29478437dc9"
+    },
+    {
+      "destination": "outputs/metrics/detector/class_mapping.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/class_mapping.csv",
+      "bytes": 1792,
+      "sha256": "b5a68e6299699de96311877692850437145dfce60da60f7913797a10f5b0cc3a"
+    },
+    {
+      "destination": "outputs/metrics/detector/merged_counts.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/merged_counts.csv",
+      "bytes": 126,
+      "sha256": "bca77cecece895323104a5794257fc172019912666b4d8113229eb028f51bf9e"
+    },
+    {
+      "destination": "outputs/metrics/detector/args.yaml",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/args.yaml",
+      "bytes": 1843,
+      "sha256": "a6e60ce7767604aef7652450e6f7a70af98338b796d2362c875208d2efb1a12e"
+    },
+    {
+      "destination": "outputs/metrics/detector/data.yaml",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/data.yaml",
+      "bytes": 152,
+      "sha256": "21be8f6e027b1ee95d0094c5cdc76f99341c8518278f5caed29aca902da24e10"
+    },
+    {
+      "destination": "outputs/metrics/detector/results.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/results.csv",
+      "bytes": 7535,
+      "sha256": "61b324990323277ce784e3c171fb5edefda76277a0abeefed16918776e9e3f15"
+    },
+    {
+      "destination": "outputs/metrics/detector/results.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/results.png",
+      "bytes": 259040,
+      "sha256": "40be290982ed5d1a13c07ea259dc5f6bfcb25738b31ebc925eed987db22258c3"
+    },
+    {
+      "destination": "outputs/metrics/detector/confusion_matrix.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/evaluation/confusion_matrix.png",
+      "bytes": 145721,
+      "sha256": "8abed845b69ef8dac7f57ca2488bbb2ac3c5ec4ec2bf4a15c5f6a4d62fa9c85c"
+    },
+    {
+      "destination": "outputs/metrics/detector/confusion_matrix_normalized.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/evaluation/confusion_matrix_normalized.png",
+      "bytes": 152890,
+      "sha256": "87ef249c93c8ebde53387b43d697755c53b111c08fdafa3cb11485226d32bc12"
+    },
+    {
+      "destination": "outputs/metrics/detector/BoxPR_curve.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/evaluation/BoxPR_curve.png",
+      "bytes": 114054,
+      "sha256": "5418de9b56d8014cb36b3da4853a6a3069af0a5f76da652a6a6e0385dbbc308e"
+    },
+    {
+      "destination": "outputs/metrics/detector/BoxP_curve.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/evaluation/BoxP_curve.png",
+      "bytes": 124697,
+      "sha256": "1145ccfa20477b4de9aef63d6e43cf3c6f09bafa7dd670d5815f1f65e9c2bde6"
+    },
+    {
+      "destination": "outputs/metrics/detector/BoxR_curve.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/evaluation/BoxR_curve.png",
+      "bytes": 152321,
+      "sha256": "41e01c8e693256dc46ca5fc980e66cdb5efd0550c9ff9355ab89b957a43d9208"
+    },
+    {
+      "destination": "outputs/metrics/detector/BoxF1_curve.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase1/export/evaluation/BoxF1_curve.png",
+      "bytes": 156172,
+      "sha256": "c33fc8f5a0270bf6bdfdf8daf30c943d2a907ce218851b54baea0e462d26a41c"
+    },
+    {
+      "destination": "outputs/metrics/tracking/run_config.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/run_config.json",
+      "bytes": 372,
+      "sha256": "93b596301ec3267cde684aff0ee57c260c57ce3c6a4b3a719726fa786e6a5788"
+    },
+    {
+      "destination": "outputs/metrics/tracking/phase2_aggregate_metrics.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/phase2_aggregate_metrics.json",
+      "bytes": 578,
+      "sha256": "7b299239de542cb13b03dbc026dba689e708860bea46ee513cd7a6ddfad3cd7e"
+    },
+    {
+      "destination": "outputs/metrics/tracking/phase2_quantitative_metrics.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/phase2_quantitative_metrics.csv",
+      "bytes": 7211,
+      "sha256": "1d7c541912756fa796c48eac37130bb004470ebeee5f8c60daa8bd1dd8139c1c"
+    },
+    {
+      "destination": "outputs/metrics/tracking/phase2_summary.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/phase2_summary.csv",
+      "bytes": 9815,
+      "sha256": "663f04f03f44da8fe014ab10469402bb6cb1341dd079ccf3499bb36dceafa367"
+    },
+    {
+      "destination": "outputs/metrics/tracking/role_stability_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/role_stability_comparison.csv",
+      "bytes": 137,
+      "sha256": "c2adba36034e7f1f965dce9e06e563eb9bb4b5178f6fc91134f210136c0a20bd"
+    },
+    {
+      "destination": "outputs/metrics/tracking/role_stability_comparison.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/role_stability_comparison.png",
+      "bytes": 72990,
+      "sha256": "f60eb25096daccf15a0d9be1286e5f3f1c9691c77ac79e5c72fa542e3a06a43c"
+    },
+    {
+      "destination": "outputs/metrics/tracking/clip_diagnostic_distributions.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/clip_diagnostic_distributions.png",
+      "bytes": 51164,
+      "sha256": "276376300766fd48a19e12b6bf03892cffde9de3cc857410e6bdc727a5e9b66e"
+    },
+    {
+      "destination": "outputs/metrics/tracking/video_selection_manifest.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/video_selection_manifest.csv",
+      "bytes": 10054,
+      "sha256": "04fa8a2ed5ee2f88f7db60fa8c944180a5fc9504ffcbbec097bba1f65cc6f74c"
+    },
+    {
+      "destination": "outputs/metrics/tracking/failed_videos.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase2/outputs_40/failed_videos.csv",
+      "bytes": 12,
+      "sha256": "f7af4ef9f1269785fc5ec8289b80ee4b1a08da8c8329bf3428a3f00a0e782d56"
+    },
+    {
+      "destination": "outputs/metrics/dataset/source_status.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/source_status.csv",
+      "bytes": 542,
+      "sha256": "5460450c0b9adb67ec9788c7797ffab53307d2a203f97dc59fbfb717e4d406a1"
+    },
+    {
+      "destination": "outputs/metrics/dataset/selected_clips.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/selected_clips.csv",
+      "bytes": 127820,
+      "sha256": "37f3eca22d4554f58166c571b707ae3bbc85f35a63146eefff26edf373279753"
+    },
+    {
+      "destination": "outputs/metrics/dataset/duplicates.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/duplicates.csv",
+      "bytes": 80,
+      "sha256": "f8f8d4700cf16e363b50cf2c5a44e66b6a4945a9bbd3cbebf2175f8576e788ef"
+    },
+    {
+      "destination": "outputs/metrics/dataset/rejected_sources.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/rejected_sources.csv",
+      "bytes": 6047,
+      "sha256": "9d6fd1436cc98283bbbec6ff2508e6da067d3e62a6ed173c51a4ef9782296df8"
+    },
+    {
+      "destination": "outputs/metrics/dataset/failed_cuts.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/failed_cuts.csv",
+      "bytes": 21,
+      "sha256": "3626e6a0d1a9ec18e0a37b81e650520bda8021b902645ce8897515765746df71"
+    },
+    {
+      "destination": "outputs/metrics/dataset/dataset_summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/dataset_summary.json",
+      "bytes": 479,
+      "sha256": "10b22971fba5d494db9b75000e7072ec19f5a55f60bca9ff5299e083816b14a6"
+    },
+    {
+      "destination": "outputs/metrics/dataset/phase4_baseline_summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/phase4_baseline_summary.json",
+      "bytes": 195,
+      "sha256": "4d907b5feb4cfd5c1e181545f2087b25bd4f0b306a01d6c69c6b6ac782240ba6"
+    },
+    {
+      "destination": "outputs/metrics/dataset/split_distribution.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/split_distribution.csv",
+      "bytes": 91,
+      "sha256": "5d51a960b5828e5259ec257e85338611a7a0d63f9bf82ed96d340b7ac1f41c7f"
+    },
+    {
+      "destination": "outputs/metrics/dataset/class_coverage.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/class_coverage.csv",
+      "bytes": 99,
+      "sha256": "bc8b55b381c8c8854267b35209c4059d133e1caf7b1e112b87a41af13adaa238"
+    },
+    {
+      "destination": "outputs/metrics/dataset/dataset_diagnostics.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/dataset_diagnostics.png",
+      "bytes": 49459,
+      "sha256": "775227eab880e58425617272d546e3b47150fbe77cb313569db339d74c04d1ef"
+    },
+    {
+      "destination": "data/selected_clips.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/selected_clips.csv",
+      "bytes": 127820,
+      "sha256": "37f3eca22d4554f58166c571b707ae3bbc85f35a63146eefff26edf373279753"
+    },
+    {
+      "destination": "data/manifest.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/data/manifest.csv",
+      "bytes": 36799,
+      "sha256": "50f07f29ab46bdd0fb37c5334ad59664a66b648fcd44009828fa2f029d382381"
+    },
+    {
+      "destination": "data/splits.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/data/splits.csv",
+      "bytes": 10057,
+      "sha256": "821e891b2bff230a955eeae1d7dfe1b59cf83c1727f20e1f1e09c6935de361f3"
+    },
+    {
+      "destination": "data/manifest_preview.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/data/manifest_preview.csv",
+      "bytes": 37091,
+      "sha256": "c5d09d10e8d76e137c813cff8f5adcba3b5986868c24a721bb36177c33f38183"
+    },
+    {
+      "destination": "data/splits_preview.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/data/splits_preview.csv",
+      "bytes": 10132,
+      "sha256": "4ae82efbff182311846fff667a0f6a2ba44acb84e9bed880ce86d87b401b4359"
+    },
+    {
+      "destination": "data/legbye_reserved.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/data/legbye_reserved.csv",
+      "bytes": 361,
+      "sha256": "f790548249ebda76b002808215a6d34be4da464bfd87f4cf7a3cf3055012e7b7"
+    },
+    {
+      "destination": "data/provenance.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase3/independent/data/provenance.csv",
+      "bytes": 106505,
+      "sha256": "d6fdece2eb07dc60890b596d0a220bfa7377b3878863f872cac6f45808fd83c2"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/phase4_summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/phase4_summary.json",
+      "bytes": 1262,
+      "sha256": "f731e0d36df75e3f258094237f682b79ceff7f70961807c66a5911e39ddc7e89"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/environment.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/environment.json",
+      "bytes": 207,
+      "sha256": "01465f5d04cdc2dc06cac754ebbbab9eb970733ca5244ca4c9573b195286e13a"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/feature_coverage.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/feature_coverage.csv",
+      "bytes": 13823,
+      "sha256": "cbe84ccf5f13e9044671d4b60072359bf05350a14ba5805ebed1224eb8a5d459"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/activity_cv_confusion.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/activity_cv_confusion.png",
+      "bytes": 33865,
+      "sha256": "5b3a477bf206ba2784cec188b7753e4200f4cd5aa7d3779d80f5ffeeaa504e5d"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/activity_diagnostics.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/activity_diagnostics.png",
+      "bytes": 42139,
+      "sha256": "2ab7144ae4e991d4f4abdda2cf379d340eb5083e7411b0a52cc709be660e8ec7"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/activity_metrics.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/activity_metrics.json",
+      "bytes": 5611,
+      "sha256": "611fc1fb07e5308fd60c5755d83c0fbf6a808a174d53129ca702bb6c9fae7ce8"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/activity_test_confusion.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/activity_test_confusion.png",
+      "bytes": 34248,
+      "sha256": "45a4dbff683e3a76af91bcb1d2ddc274b0003bb089d966d59ff9f0dcc3a1a834"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/cv_classification_report.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/cv_classification_report.csv",
+      "bytes": 525,
+      "sha256": "61cdb871a58313e5735a76cbcb3c5dc8d6d4dc65215bccb199c0be022afddbfd"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/cv_metrics.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/cv_metrics.json",
+      "bytes": 2280,
+      "sha256": "4063d877314df846ebc97adfdf5da15db38c7d7c61df04dd64528c44fcde8768"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/cv_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/cv_predictions.csv",
+      "bytes": 46147,
+      "sha256": "08a4cb60dd37783d2ebf0240b370ec097a789a7b1cefec315d4bf2c6c8f61cee"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/final_training_loss.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/final_training_loss.png",
+      "bytes": 70450,
+      "sha256": "9c1b28655e9e22c1f2b34d8b3f09eeb6579abc2db1134b25e5b7d5f88ac8dff8"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/fold_metrics.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/fold_metrics.csv",
+      "bytes": 260,
+      "sha256": "bdd2b8c0bdfec81ab91aa87440a3431d81debf010d618b0507f8e629bb1261a5"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/summary.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/summary.csv",
+      "bytes": 153,
+      "sha256": "1fcb482794aa5898e15087ddbea22725494150b3763a7572a2d2a0920495d017"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/test_classification_report.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/test_classification_report.csv",
+      "bytes": 518,
+      "sha256": "7279cdea7cd0c909f113abedd0de6749fd2336d366c7270f0d6b155210c1d276"
+    },
+    {
+      "destination": "outputs/metrics/activity/baseline/metrics/test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/metrics/test_predictions.csv",
+      "bytes": 21813,
+      "sha256": "19b359cc8fa6c25fb4870e10e10367dac42d12654740927e09a473ea36fbaae9"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/phase4b_summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/phase4b_summary.json",
+      "bytes": 1224,
+      "sha256": "a05b45250150e6197d34dfdf3eadfdf57b35bcecdcadd4c3fb85f6b1b47121c4"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/experiment.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/experiment.json",
+      "bytes": 31736,
+      "sha256": "0e37b824217ddd9a73dde07789624a9230cf81890f2659f3dd29c82391cb6cea"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/selected_strategy.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/selected_strategy.json",
+      "bytes": 523,
+      "sha256": "b48759773ad54308cd0749d7cbcaef17c55a428fd7bb56e10ab8600b67da72fc"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/development_manifest.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/development_manifest.csv",
+      "bytes": 32787,
+      "sha256": "419be8efec8cc190faa60875e323b8d47022bf270f8c6e245dc4d6a6978d6583"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/benchmark_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/benchmark_comparison.csv",
+      "bytes": 423,
+      "sha256": "fa16345b53ab157790197c699bb7129cc0c6762942a2932b9eea45ee9d25e44a"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/benchmark_diagnostics.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/benchmark_diagnostics.png",
+      "bytes": 53822,
+      "sha256": "be88bc77724e3f0f14adb72f6a4d3957a0058d6440775e7ec8fd77c26af63f6d"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/benchmark_reports.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/benchmark_reports.json",
+      "bytes": 8566,
+      "sha256": "fc10442ee3aceccc91f6fe2ad7618a9c427097496bb48ba78e044b2d8e2a5e5d"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_reference_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_reference_predictions.csv",
+      "bytes": 29429,
+      "sha256": "4da5e3d2d6bd21b114cc43a7aaca8b9a914dfe9c901f285b59da5065a3b1dd81"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_reference_report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_reference_report.json",
+      "bytes": 1287,
+      "sha256": "316cc44f2132ec0cef8ee8b439df9456c9f69b4f4b3821c8ba180bb342c41a7d"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_reference_source_scores.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_reference_source_scores.csv",
+      "bytes": 175,
+      "sha256": "1a82830e0212fbc3ea12821ddc380ef7c4d4f2e66b060189c69d907f10ca4af1"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_source_group_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_source_group_predictions.csv",
+      "bytes": 29441,
+      "sha256": "58a81e7ec5873effce121ec78254631cc8085d88cd30df0bff977fc7a3f90dab"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_source_group_report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_source_group_report.json",
+      "bytes": 1312,
+      "sha256": "648f987aaaeb0cd56985a9dd7c8e51ae3986093009074fc217ab22294dc7f526"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_source_group_source_scores.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_source_group_source_scores.csv",
+      "bytes": 205,
+      "sha256": "3251cbf00b6f9451369e0f172d47d0c9785c684aa9c819bfdf5383943f91093d"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_tempered_class_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_tempered_class_predictions.csv",
+      "bytes": 29407,
+      "sha256": "a27abb9c672da8f08162a2ea3030bf274959a77f27602b3db2a1769dd088287d"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_tempered_class_report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_tempered_class_report.json",
+      "bytes": 1269,
+      "sha256": "5a3a4cda70befdcf1fbc2104a02c851693417712c5f7600e4bc197926536d8bb"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/dev_tempered_class_source_scores.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/dev_tempered_class_source_scores.csv",
+      "bytes": 203,
+      "sha256": "17f070b297397054f4403a3f5027221ee437ed98200ba2b7b8ffe30082410d04"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/development_comparison.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/development_comparison.png",
+      "bytes": 41607,
+      "sha256": "6b8410fd338bb8f5e89dc38ad7a3e8e62f7d81b4ac82ed777f9e9ce315772318"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/development_fold_scores.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/development_fold_scores.csv",
+      "bytes": 718,
+      "sha256": "62c77dcfcf14960e631320340f809d61d1b0272f7fe9b00993ceba54668c7717"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/development_strategy_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/development_strategy_comparison.csv",
+      "bytes": 195,
+      "sha256": "26cefbee2fc23fa8364f01af0a8c17ff70e3ffb2db626e08c3ca31afd0abb1d9"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/final_losses.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/final_losses.png",
+      "bytes": 74110,
+      "sha256": "d25a5c3b39a4020003b433388dcecf605e05b2b8c80652026c737733f0a95b1f"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/paired_test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/paired_test_predictions.csv",
+      "bytes": 28717,
+      "sha256": "39b0a0916b4305b9092e91af6d5b77d8bb1a8fa65649b40ae67a57c0d87653f7"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/per_class_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/per_class_comparison.csv",
+      "bytes": 602,
+      "sha256": "931da84fb76075abc4e59d4b97b73e5e44cee9686b1ccce3801e8122577c4af3"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/test_confusion_comparison.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/test_confusion_comparison.png",
+      "bytes": 47196,
+      "sha256": "e435930071b33089f625b76265b3a5262ffd12454f9e3c0c007362047dc90f5f"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/test_predictions.csv",
+      "bytes": 25658,
+      "sha256": "e2f8e8ab5f37b67b42751b6256e3c6b0eadcbaff30eeda3fa65ad5b72bda9aa1"
+    },
+    {
+      "destination": "outputs/metrics/activity/generalization/metrics/test_source_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/metrics/test_source_comparison.csv",
+      "bytes": 513,
+      "sha256": "aa8b458a79a7a982e54dcfcc11d66b5283f8b64f8437c9d77cf8d4ed4715ab8d"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/ablation_results.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_results.json",
+      "bytes": 28126,
+      "sha256": "45ed943b965535f5f50d0bd40e48fe70a3f79759ed805bb4f0c9f334aed5ed49"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/ablation_scores.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_scores.png",
+      "bytes": 72828,
+      "sha256": "6bc864f60ee546c79af702e3447b8d06a22f74418d6158c01948b75d3755d451"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/ablation_table.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_table.csv",
+      "bytes": 453,
+      "sha256": "cc40d9c83c5b3d730282167741bfd2f20757ef054c384e6b32516ff317c438f8"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/ablation_table.md",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/ablation_table.md",
+      "bytes": 333,
+      "sha256": "e21c3c130ec44a73ca8863084b6a8a5f3c47c29c96e769116c5193f65c9b7d31"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/additional_test_metrics.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/additional_test_metrics.csv",
+      "bytes": 486,
+      "sha256": "d2f62bf5ad29af88b811bbb407b681a6eeae74f800fdd4ddc2d53f81e8ed93f5"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/duration_only/cv_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/duration_only/cv_predictions.csv",
+      "bytes": 24385,
+      "sha256": "755eaeca6be26813b18cf2e6457158952b06ebcc21fd08d74f4c6ec552fba14a"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/duration_only/report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/duration_only/report.json",
+      "bytes": 6024,
+      "sha256": "b4d5df5eb75a55f611233e7b31acac31d68b53a2a5c0e7a9e74ef03d352fbede"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/duration_only/test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/duration_only/test_predictions.csv",
+      "bytes": 11566,
+      "sha256": "46a7b24d8de29275f8b9c611a95f445bef16da6d3ba554144be25ca3695146f7"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/fold_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/fold_comparison.csv",
+      "bytes": 1273,
+      "sha256": "8064d3dbe6a24b9bb4ae513564740b79406a1ba7240092e14fb5420dab96723b"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/fold_comparison.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/fold_comparison.png",
+      "bytes": 41885,
+      "sha256": "92ca41d699daaa54f90b72be62b7d97bdd653e0b35eed65342821ea686f53fcc"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/gated_closeups/cv_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/gated_closeups/cv_predictions.csv",
+      "bytes": 46147,
+      "sha256": "08a4cb60dd37783d2ebf0240b370ec097a789a7b1cefec315d4bf2c6c8f61cee"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/gated_closeups/report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/gated_closeups/report.json",
+      "bytes": 6471,
+      "sha256": "33f9c4384c616a2a2af7dae4d931cde022ce3dd1d0d68b718bc5f2603c033389"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/gated_closeups/test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/gated_closeups/test_predictions.csv",
+      "bytes": 21813,
+      "sha256": "19b359cc8fa6c25fb4870e10e10367dac42d12654740927e09a473ea36fbaae9"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_only/cv_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_only/cv_predictions.csv",
+      "bytes": 46158,
+      "sha256": "7612aa903c2e2498937a95e029dfb854aac4ce67cab707a12251587ba3e63d6a"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_only/fold_metrics.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_only/fold_metrics.csv",
+      "bytes": 261,
+      "sha256": "c844630078666c6d62e123d475a48624fd2880aa845b1e96f463caa8729c489d"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_only/report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_only/report.json",
+      "bytes": 6535,
+      "sha256": "e58e550841679f250e633e48b6f8be540739b165cf0f97599585935c9fdd83b3"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_only/test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_only/test_predictions.csv",
+      "bytes": 21803,
+      "sha256": "d99745eacee3df973a2ff14e5153eca35f7fa8534b5bb4e5eab42fbfd2669e86"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_pose/cv_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_pose/cv_predictions.csv",
+      "bytes": 46146,
+      "sha256": "22bc5060b7aa577578dc8cbcc65608a7b589a8c042b8ac0ef39f1f653605542e"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_pose/fold_metrics.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_pose/fold_metrics.csv",
+      "bytes": 246,
+      "sha256": "88d07701254edc15dfca1b03acd49f3f32aebb4f0e690d52f61849d255fe96ba"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_pose/report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_pose/report.json",
+      "bytes": 6501,
+      "sha256": "19a4ced4732405ec988839aaf846535e957e521a91360f5c5375ac42d3b4cb13"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/scene_pose/test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/scene_pose/test_predictions.csv",
+      "bytes": 21841,
+      "sha256": "d1207e16779a27de75cad3a025580ecba17347c3072be75b3ce4a815cbca5573"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/test_confusion_matrices.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/test_confusion_matrices.png",
+      "bytes": 100004,
+      "sha256": "bbebf2c6d3f0603deb3cb35fb9c99fb2e2d1999fd3f6e336458e842bd63dd30e"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/test_per_class.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/test_per_class.csv",
+      "bytes": 1337,
+      "sha256": "b5ebd60f3665d5b9e53bfa2942f8fb57a3841ccf28c6dca6e73f5ae86199d213"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/test_per_class_f1.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/test_per_class_f1.png",
+      "bytes": 42205,
+      "sha256": "d98c359c305141421caa5337425cf4ff026080b683624a5d1bd2f5c55cc457ee"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/metrics/test_source_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/metrics/test_source_comparison.csv",
+      "bytes": 894,
+      "sha256": "5e402f98f4d510365edafa2e2e6fb1f88420fc69735fc80fd3af809f448f5632"
+    },
+    {
+      "destination": "outputs/metrics/activity/ablation/phase4c_summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/phase4c_summary.json",
+      "bytes": 1453,
+      "sha256": "e8f3dff6962a98face0cec34b0c72b4191f197a74b4853347c6b31a9c61acfa7"
+    },
+    {
+      "destination": "outputs/metrics/integration/clip_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/final_integration/outputs/phase4b/heldout_demo/clip_predictions.csv",
+      "bytes": 3447,
+      "sha256": "3a0bc48572230ea8ae4d1bc28edb61d06536221aaca6ca2aacfc68e62ff44350"
+    },
+    {
+      "destination": "outputs/metrics/integration/failed_videos.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/final_integration/outputs/phase4b/heldout_demo/failed_videos.csv",
+      "bytes": 12,
+      "sha256": "f7af4ef9f1269785fc5ec8289b80ee4b1a08da8c8329bf3428a3f00a0e782d56"
+    },
+    {
+      "destination": "outputs/metrics/integration/run_summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/final_integration/outputs/phase4b/heldout_demo/run_summary.json",
+      "bytes": 837,
+      "sha256": "fd9be701f947336b871622cf85e88a9679fbf56b30796f7a9509981648a79c6e"
+    },
+    {
+      "destination": "outputs/metrics/extended/balanced_selection.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/balanced_selection.csv",
+      "bytes": 11779,
+      "sha256": "0af6ee1f876f0b9a86b2f65e35aea086caf9a1f2d09a3ae12ef8c316c62a3fea"
+    },
+    {
+      "destination": "outputs/metrics/extended/locked_protocol.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/locked_protocol.json",
+      "bytes": 1415,
+      "sha256": "84f4cf029b70710676cfb262a82302f5c5b5699cdd77584ba09da869039d36d6"
+    },
+    {
+      "destination": "outputs/metrics/extended/development_view_comparison.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/development_view_comparison.csv",
+      "bytes": 374,
+      "sha256": "4b4e82094ee46b812db6631a9edaf81e640e0165767365b61db6ec640822aa4d"
+    },
+    {
+      "destination": "outputs/metrics/extended/development_oof_view_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/development_oof_view_predictions.csv",
+      "bytes": 67390,
+      "sha256": "22763b1ee312a51ac2add31cde0b728f8b7efad4533fab448383a00719e2ca41"
+    },
+    {
+      "destination": "outputs/metrics/extended/cached_test_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/cached_test_predictions.csv",
+      "bytes": 46397,
+      "sha256": "67dda836c4b77a5aca5be9545b08361d71993f2e113f2b770e916d94a519a3f9"
+    },
+    {
+      "destination": "outputs/metrics/extended/cached_evaluation.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/cached_evaluation.csv",
+      "bytes": 1223,
+      "sha256": "47685f0e3b75aa9bc6fbfa6fb6f1f1c33875bfedaeffaac8e4e06aa6fd57430c"
+    },
+    {
+      "destination": "outputs/metrics/extended/selective_metrics.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/selective_metrics.json",
+      "bytes": 135,
+      "sha256": "5fbff7df781131f1e354d04c1f0d9ff9805bdfd1638003e5a2f5a92ef4415c9f"
+    },
+    {
+      "destination": "outputs/metrics/extended/all_188_classification_report.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/all_188_classification_report.csv",
+      "bytes": 521,
+      "sha256": "a749ece4d4a2adee22852c2a1249d7085c9fc343d796df0c2bf8b2712bc71f78"
+    },
+    {
+      "destination": "outputs/metrics/extended/balanced_52_classification_report.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/balanced_52_classification_report.csv",
+      "bytes": 463,
+      "sha256": "52cbba259f36ed947a0abd73be328a3164e364b08d4dcd6e1478ad8e25092087"
+    },
+    {
+      "destination": "outputs/metrics/extended/all_188_confusion.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/all_188_confusion.png",
+      "bytes": 50427,
+      "sha256": "0287f9039d04a81b46cafc6f9a70210c5d9a1aaba292e1ea5289855595785a1c"
+    },
+    {
+      "destination": "outputs/metrics/extended/balanced_52_confusion.png",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/balanced_52_confusion.png",
+      "bytes": 49023,
+      "sha256": "95ca116d29bf6584e86a26073eff79d071bfde68802ea4c41f93e043f2089944"
+    },
+    {
+      "destination": "outputs/metrics/extended/blind_review.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/blind_review.csv",
+      "bytes": 7837,
+      "sha256": "9ad18e46e241cd451bb0552612a129197c472957c0658a95eb4fceae81f5a497"
+    },
+    {
+      "destination": "outputs/metrics/extended/render_cached_v1/clip_predictions.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/clip_predictions.csv",
+      "bytes": 33198,
+      "sha256": "18362e68d087fd45ebd0c3d10c82fed0d84f1f311b1f1bb36a1761d51e8213a7"
+    },
+    {
+      "destination": "outputs/metrics/extended/render_cached_v1/failed_videos.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/failed_videos.csv",
+      "bytes": 14,
+      "sha256": "57fd38a6fd4f72e4a76355c90b1359450cd5176670167cc513b0261203072ef1"
+    },
+    {
+      "destination": "outputs/metrics/extended/render_cached_v1/extended_report.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/extended_report.json",
+      "bytes": 1416,
+      "sha256": "27c034be8a73a559088353e8b2c4e2fab1bd3503a1a3b963e3caaf7dc08b3189"
+    },
+    {
+      "destination": "outputs/demo/normal/annotated.mp4",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/annotated.mp4",
+      "bytes": 224755,
+      "sha256": "c79e72aa17fe0d2a1d5359e0e0daaeeecb6b411311b1deb7c2b95e31ac422072"
+    },
+    {
+      "destination": "outputs/demo/normal/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/detections.csv",
+      "bytes": 16213,
+      "sha256": "533b3eb5f348a7541b9933df299c6833d24af89a9640fa4c35cabc0263a1df14"
+    },
+    {
+      "destination": "outputs/demo/normal/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/frames.csv",
+      "bytes": 4041,
+      "sha256": "d3e5329dac6821a32e8a95bf381d724f86b09911e8783e62ce25d4cdfd6daa98"
+    },
+    {
+      "destination": "outputs/demo/normal/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/annotations.json",
+      "bytes": 56885,
+      "sha256": "d3479f9814f3b9b7f3d99507132e2317db8c3ecedef70a605275f912046302d0"
+    },
+    {
+      "destination": "outputs/demo/normal/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/summary.json",
+      "bytes": 1002,
+      "sha256": "d75eabd0f6a610590d942bd0fdbb08cb42e0772cc430c742a9ae467a2780e689"
+    },
+    {
+      "destination": "outputs/demo/wide/annotated.mp4",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/annotated.mp4",
+      "bytes": 680799,
+      "sha256": "57883cb37fe18f1739e4af6c2a1b84ad114edb2d80832d296d62c1dfb4776f97"
+    },
+    {
+      "destination": "outputs/demo/wide/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/detections.csv",
+      "bytes": 40754,
+      "sha256": "6fdecd36fe0030f6bc60eea30fcc280fa96c3dc7484d53b4afb10c7477662d6f"
+    },
+    {
+      "destination": "outputs/demo/wide/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/frames.csv",
+      "bytes": 8309,
+      "sha256": "327abd35f0b12d7437a9409f0d95c1ea0210275d076798371a6f3b39eed803aa"
+    },
+    {
+      "destination": "outputs/demo/wide/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/annotations.json",
+      "bytes": 142364,
+      "sha256": "802e316dd54d2c9128a619d13d957dbee5d95d352a748be49024700a1496700e"
+    },
+    {
+      "destination": "outputs/demo/wide/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/summary.json",
+      "bytes": 998,
+      "sha256": "8244e474863f30d35d13bb581dfa4825ffd04f78ddb54ab308212ad5ec2e2e0b"
+    },
+    {
+      "destination": "outputs/demo/four/annotated.mp4",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/annotated.mp4",
+      "bytes": 952678,
+      "sha256": "784a7e6da34a431aaacba6cd390b2f9d07228b18cfe12de35401b864b7665381"
+    },
+    {
+      "destination": "outputs/demo/four/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/detections.csv",
+      "bytes": 41565,
+      "sha256": "401151eb77a6356057fc7ba1a14bbe41eaea5f986c82dc352c6429bc9b43542f"
+    },
+    {
+      "destination": "outputs/demo/four/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/frames.csv",
+      "bytes": 11354,
+      "sha256": "2c66f0c96dfbd44b6d735b1532a7e286481b7406e9fc5d5ee79b79a5ad27b002"
+    },
+    {
+      "destination": "outputs/demo/four/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/annotations.json",
+      "bytes": 152161,
+      "sha256": "76582497fc30d3d20b7b9e68cc3f01480be9330bdd1acda7860320102459f775"
+    },
+    {
+      "destination": "outputs/demo/four/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/summary.json",
+      "bytes": 1031,
+      "sha256": "712662e6f0bf6a4ae0ed5e2439500a64f818acbf21aaa301860407eb180d02f9"
+    },
+    {
+      "destination": "outputs/demo/six/annotated.mp4",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/annotated.mp4",
+      "bytes": 1455365,
+      "sha256": "79ac36bca3ce5942a6866ddc12d35fb8f9364e2bea4c35a06d0670a29013a836"
+    },
+    {
+      "destination": "outputs/demo/six/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/detections.csv",
+      "bytes": 20116,
+      "sha256": "d8edcd1402504ff0370957c4166285cca7a4e1a5b26414146638d31340f608f4"
+    },
+    {
+      "destination": "outputs/demo/six/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/frames.csv",
+      "bytes": 14223,
+      "sha256": "62b2caceb4536edfaf143c77f33df65a8e680edb82df74f96bcd1c88852a86bb"
+    },
+    {
+      "destination": "outputs/demo/six/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/annotations.json",
+      "bytes": 87140,
+      "sha256": "c77a0a71b9d0dbbd5e49e99c27ae04889b18f33a65ec76706aeaf8482f39697f"
+    },
+    {
+      "destination": "outputs/demo/six/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/summary.json",
+      "bytes": 1009,
+      "sha256": "1655ed121b2add1361cace79031f04293e6c6ab644b8adda867cff204936c78f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_8d0afc379dca8d/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/detections.csv",
+      "bytes": 16213,
+      "sha256": "533b3eb5f348a7541b9933df299c6833d24af89a9640fa4c35cabc0263a1df14"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_8d0afc379dca8d/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/frames.csv",
+      "bytes": 4041,
+      "sha256": "d3e5329dac6821a32e8a95bf381d724f86b09911e8783e62ce25d4cdfd6daa98"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_8d0afc379dca8d/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/annotations.json",
+      "bytes": 56885,
+      "sha256": "d3479f9814f3b9b7f3d99507132e2317db8c3ecedef70a605275f912046302d0"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_8d0afc379dca8d/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_8d0afc379dca8d/summary.json",
+      "bytes": 1002,
+      "sha256": "d75eabd0f6a610590d942bd0fdbb08cb42e0772cc430c742a9ae467a2780e689"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_b3dc5b3059e4f9/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/detections.csv",
+      "bytes": 40754,
+      "sha256": "6fdecd36fe0030f6bc60eea30fcc280fa96c3dc7484d53b4afb10c7477662d6f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_b3dc5b3059e4f9/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/frames.csv",
+      "bytes": 8309,
+      "sha256": "327abd35f0b12d7437a9409f0d95c1ea0210275d076798371a6f3b39eed803aa"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_b3dc5b3059e4f9/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/annotations.json",
+      "bytes": 142364,
+      "sha256": "802e316dd54d2c9128a619d13d957dbee5d95d352a748be49024700a1496700e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_b3dc5b3059e4f9/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_b3dc5b3059e4f9/summary.json",
+      "bytes": 998,
+      "sha256": "8244e474863f30d35d13bb581dfa4825ffd04f78ddb54ab308212ad5ec2e2e0b"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_52b5125425edc1/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/detections.csv",
+      "bytes": 41565,
+      "sha256": "401151eb77a6356057fc7ba1a14bbe41eaea5f986c82dc352c6429bc9b43542f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_52b5125425edc1/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/frames.csv",
+      "bytes": 11354,
+      "sha256": "2c66f0c96dfbd44b6d735b1532a7e286481b7406e9fc5d5ee79b79a5ad27b002"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_52b5125425edc1/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/annotations.json",
+      "bytes": 152161,
+      "sha256": "76582497fc30d3d20b7b9e68cc3f01480be9330bdd1acda7860320102459f775"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_52b5125425edc1/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_52b5125425edc1/summary.json",
+      "bytes": 1031,
+      "sha256": "712662e6f0bf6a4ae0ed5e2439500a64f818acbf21aaa301860407eb180d02f9"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_e38c719d84ba35/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/detections.csv",
+      "bytes": 20116,
+      "sha256": "d8edcd1402504ff0370957c4166285cca7a4e1a5b26414146638d31340f608f4"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_e38c719d84ba35/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/frames.csv",
+      "bytes": 14223,
+      "sha256": "62b2caceb4536edfaf143c77f33df65a8e680edb82df74f96bcd1c88852a86bb"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_e38c719d84ba35/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/annotations.json",
+      "bytes": 87140,
+      "sha256": "c77a0a71b9d0dbbd5e49e99c27ae04889b18f33a65ec76706aeaf8482f39697f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_e38c719d84ba35/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_e38c719d84ba35/summary.json",
+      "bytes": 1009,
+      "sha256": "1655ed121b2add1361cace79031f04293e6c6ab644b8adda867cff204936c78f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_17c9deaa66cd98/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_17c9deaa66cd98/detections.csv",
+      "bytes": 66434,
+      "sha256": "077b2947acbd2ee6993ac5113cfe42412ab1cfcae51a68b67018810dff020e94"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_17c9deaa66cd98/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_17c9deaa66cd98/frames.csv",
+      "bytes": 43706,
+      "sha256": "5114a2210f08bdcc538641eff5774205f9003f88496984f6d746ad7aa3b258fe"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_17c9deaa66cd98/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_17c9deaa66cd98/annotations.json",
+      "bytes": 279888,
+      "sha256": "680dd3f03b674f9fc79fbb36c18f659c282aa96e6ce6a8878b28d92e5cd29281"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_17c9deaa66cd98/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_17c9deaa66cd98/summary.json",
+      "bytes": 1046,
+      "sha256": "a9223b003727e1ecaf86975c9e75737fe5a9be998e56d5926f326492ad7aa960"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3c12716cb2bc50/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3c12716cb2bc50/detections.csv",
+      "bytes": 44961,
+      "sha256": "fbc4279d746112166804a9ebd57d0cb9d9ba6f0d97f6b2bc7373190c79192cf3"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3c12716cb2bc50/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3c12716cb2bc50/frames.csv",
+      "bytes": 9078,
+      "sha256": "97b8e9dbcb68b45f79e0bf7a3ea2d37755332c67dab35e6816a5a0d321f3fe9d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3c12716cb2bc50/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3c12716cb2bc50/annotations.json",
+      "bytes": 158216,
+      "sha256": "79e4aa35350b5062e0717f92e8e26cadda6eb70773f399beaed5cbb08f339e8d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3c12716cb2bc50/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3c12716cb2bc50/summary.json",
+      "bytes": 995,
+      "sha256": "040239ac2dc01ea4d2849361637cd2838ff3382468f3d89a0629dc60888ac271"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cc7458be785f28/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cc7458be785f28/detections.csv",
+      "bytes": 13503,
+      "sha256": "3e577e36ab76d594d99b1765a8fe01dd4b5f22b88bad469c6978417d7d510c5a"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cc7458be785f28/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cc7458be785f28/frames.csv",
+      "bytes": 17540,
+      "sha256": "91f34b82719d891c8270c128b827653b1e9b51728745b397204728752befcad4"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cc7458be785f28/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cc7458be785f28/annotations.json",
+      "bytes": 70372,
+      "sha256": "28b22e6c5b6784cb6afd96e72f1c36537ac6a44fa01fb85849b7ee50eab6aeb9"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cc7458be785f28/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cc7458be785f28/summary.json",
+      "bytes": 1016,
+      "sha256": "4dd5e80fd0ece02410db182d7c3576b341ead80ba574be48c9514746c0cdb3f1"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_9195e99b25050f/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_9195e99b25050f/detections.csv",
+      "bytes": 34191,
+      "sha256": "e8c8fe3b30264bc434b744f457d3f66df23af05f5df2de02f58453cc635228ad"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_9195e99b25050f/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_9195e99b25050f/frames.csv",
+      "bytes": 17540,
+      "sha256": "1e9def5a595035e15afc952b18f250f1bb57455780230f745b42c5866c89bdc4"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_9195e99b25050f/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_9195e99b25050f/annotations.json",
+      "bytes": 138806,
+      "sha256": "ca3dd9dda2e07293d205a23d454e8266dea604d3ed782c7d2b814d128da67094"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_9195e99b25050f/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_9195e99b25050f/summary.json",
+      "bytes": 1027,
+      "sha256": "3876415a06f5005c7bbf7683b594efdf9979f2d892845a5fa833cfd89f30cff9"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_eaa1131e9f87ca/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_eaa1131e9f87ca/detections.csv",
+      "bytes": 205030,
+      "sha256": "daa966ebdcb32a6d6181575f1e5ed6d96a69e39ca7afd4a8006992c13823dc8d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_eaa1131e9f87ca/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_eaa1131e9f87ca/frames.csv",
+      "bytes": 183448,
+      "sha256": "c464419ff8c5484cc4318179b7d3b10369c4e6794cb74817251194605e2ee2df"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_eaa1131e9f87ca/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_eaa1131e9f87ca/annotations.json",
+      "bytes": 938376,
+      "sha256": "92f2f3d49c879134b2dc6c5fd37ef615d03a15dd530d409568fc9db5122ac3f5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_eaa1131e9f87ca/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_eaa1131e9f87ca/summary.json",
+      "bytes": 1060,
+      "sha256": "2704b2c712a81bca45586b3fd49fd2810c033c35cb631652561f3f5e5d79f293"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_39977a2c4c383c/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_39977a2c4c383c/detections.csv",
+      "bytes": 74986,
+      "sha256": "6065e73386992dd83d5c69ad9fbf92c0eaac56ceae4f5f71090ad6a0d2d5d72e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_39977a2c4c383c/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_39977a2c4c383c/frames.csv",
+      "bytes": 118538,
+      "sha256": "c292cfb3d82c0a0736154dfc19bafe4d4fea118d7c4dbde41343c8b69c2b0c4e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_39977a2c4c383c/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_39977a2c4c383c/annotations.json",
+      "bytes": 415111,
+      "sha256": "728b3e96b69608b06618697bef519c61b7f20e322114848cd83c640238679d49"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_39977a2c4c383c/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_39977a2c4c383c/summary.json",
+      "bytes": 1042,
+      "sha256": "c1127f9315b0bdd69fb9714665c0bdd4baaded8d040d86ce4aefd0a3c30bddab"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_29ea1b483de81f/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_29ea1b483de81f/detections.csv",
+      "bytes": 2889,
+      "sha256": "b307142f64cd0eddacbaeecdc37b9152b5cbb6897d513092c6ed1ef6620c2fc9"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_29ea1b483de81f/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_29ea1b483de81f/frames.csv",
+      "bytes": 11552,
+      "sha256": "7c2c24fc9136b16d5848bd18b285264c9729232fd1efa5d4100b593db2a3129d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_29ea1b483de81f/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_29ea1b483de81f/annotations.json",
+      "bytes": 27645,
+      "sha256": "7a4ca2efd8addb7b69e9c3447e5dbd0b8a5ec49026c00cf333243804f4556241"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_29ea1b483de81f/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_29ea1b483de81f/summary.json",
+      "bytes": 954,
+      "sha256": "ce102430a8ee1491a2f31c247fb350b5f1c45f0bb631f4c9e5c98beedfa57f67"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_858c9e3201a02c/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_858c9e3201a02c/detections.csv",
+      "bytes": 17571,
+      "sha256": "5e72acf5e22378c758e64da98f15c9bee7d5ddff888dec2fd06e02747d1fcad0"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_858c9e3201a02c/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_858c9e3201a02c/frames.csv",
+      "bytes": 30645,
+      "sha256": "edc5e19f4241033e9b26dda26fa09653c5c3fcf451553b750303f164d9b8e8ad"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_858c9e3201a02c/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_858c9e3201a02c/annotations.json",
+      "bytes": 106454,
+      "sha256": "fb2ae159ac374432e9a43954e0175b117fb4624b94f1312bc6203364f4be9fa8"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_858c9e3201a02c/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_858c9e3201a02c/summary.json",
+      "bytes": 1038,
+      "sha256": "97f82d1b51b0b5001bb5536214ccba806b2924793462a8373921fb5ee8b179f2"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_58947ee8d4e963/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_58947ee8d4e963/detections.csv",
+      "bytes": 83658,
+      "sha256": "52e3ad8224f653c0fd9b1c98e51585cb51b173b57489d89ae587fbee36d3d024"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_58947ee8d4e963/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_58947ee8d4e963/frames.csv",
+      "bytes": 85469,
+      "sha256": "82952e1a0dd48b39ec8802a96c5632a8e84f5df3f2c252e73ff1fdc3386c7f1e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_58947ee8d4e963/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_58947ee8d4e963/annotations.json",
+      "bytes": 392760,
+      "sha256": "7fdd8f97a41a83f9d2d5e779f060382f28ca4391b04ac89ca787d270d533413e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_58947ee8d4e963/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_58947ee8d4e963/summary.json",
+      "bytes": 1084,
+      "sha256": "e8260f0bde5aadae617d4046a398e110715d7a2e71250007f64270bf9eb3ad59"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ddaab4e8d1b94/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ddaab4e8d1b94/detections.csv",
+      "bytes": 51962,
+      "sha256": "ef186ec3b7fb39557f579c37bb607eed67107e4339c93ca54b304a7552911024"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ddaab4e8d1b94/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ddaab4e8d1b94/frames.csv",
+      "bytes": 86588,
+      "sha256": "921251374b85d4f210da58ffa12345415c8b363512aa40e9f94ec3f905499e02"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ddaab4e8d1b94/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ddaab4e8d1b94/annotations.json",
+      "bytes": 300225,
+      "sha256": "9b99ba9c61b11af09b8343adb3baeb2fd5c99d5f73c690d02ee6bf38e7786587"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ddaab4e8d1b94/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ddaab4e8d1b94/summary.json",
+      "bytes": 1078,
+      "sha256": "cf65158a30b8f06cf4b4d454628f6835679c6928b9912d6e7c2507e3e960366b"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cd7cf49feda0fe/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cd7cf49feda0fe/detections.csv",
+      "bytes": 13765,
+      "sha256": "4cc0fb3ef202c8094eede7f54289305fbd46d92014a5a4db23fc29931b6db9ab"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cd7cf49feda0fe/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cd7cf49feda0fe/frames.csv",
+      "bytes": 14595,
+      "sha256": "b58de4fda3afa1cbaf780795ecaab0ee1ef509b50911271d3259962169e690eb"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cd7cf49feda0fe/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cd7cf49feda0fe/annotations.json",
+      "bytes": 67593,
+      "sha256": "d460ff19f5764ef5a47fbf096e16a2454ee7b6a0d8cabe46f29a7a66bca0e2be"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_cd7cf49feda0fe/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_cd7cf49feda0fe/summary.json",
+      "bytes": 1041,
+      "sha256": "f7b7e77c9f596c3a3c3d77c3dc9c85ae5680a0a9c4c7314e071f63c2b8458b01"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8efa6f74a0fb76/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8efa6f74a0fb76/detections.csv",
+      "bytes": 29142,
+      "sha256": "59eb15b8dd15fbffee19cc5de8e198292666f42f3f4d7775a9382e93ccc81bdf"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8efa6f74a0fb76/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8efa6f74a0fb76/frames.csv",
+      "bytes": 17540,
+      "sha256": "82d0bf1cdca4eae18fe7aad78ebe133e87d707fe798f4cee6c87c153dce71a2e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8efa6f74a0fb76/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8efa6f74a0fb76/annotations.json",
+      "bytes": 120266,
+      "sha256": "c1682226f0b5fceff403be9969cca110b9629560bc3914ed08a0e882a4471dc0"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8efa6f74a0fb76/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8efa6f74a0fb76/summary.json",
+      "bytes": 1015,
+      "sha256": "a9f931e4ffc06533f25bbfb35b0250f215fad0f5d50df83b4317e13f8aa624e3"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_a9a2864fc828dd/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_a9a2864fc828dd/detections.csv",
+      "bytes": 51405,
+      "sha256": "25927f07e648e36a49720e80cb3c9d49f14daa20f18a1535fcbf0978fba7cb45"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_a9a2864fc828dd/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_a9a2864fc828dd/frames.csv",
+      "bytes": 117523,
+      "sha256": "079241568406d86e711a90716932e66015fe21e1ea89c6623b66be8a4c4a1e79"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_a9a2864fc828dd/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_a9a2864fc828dd/annotations.json",
+      "bytes": 349142,
+      "sha256": "dc49ece30b0d225abe1b505025c9fce2e710761e9c2d6563e79b18a86ae43e5a"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_a9a2864fc828dd/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_a9a2864fc828dd/summary.json",
+      "bytes": 1061,
+      "sha256": "90991b56be9afd29f20f1b64b772280ffece96b28fdfe1ee821f55a6ec38db81"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_0d2d27ea7961f1/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_0d2d27ea7961f1/detections.csv",
+      "bytes": 18382,
+      "sha256": "5347893724ed1c2f3b88a1f51a0f31d9303d89983750741ecc6c23a9721e3d23"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_0d2d27ea7961f1/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_0d2d27ea7961f1/frames.csv",
+      "bytes": 4488,
+      "sha256": "41c02cfe16548c842849da2474ac164386ef25e1ce983f8476054848a64d54a3"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_0d2d27ea7961f1/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_0d2d27ea7961f1/annotations.json",
+      "bytes": 65953,
+      "sha256": "9a2f10b95f2024281ffe8013c7b22f0aadd3c0616e0be269566e8ab1e8e023de"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_0d2d27ea7961f1/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_0d2d27ea7961f1/summary.json",
+      "bytes": 981,
+      "sha256": "08c4d5b5597cb9ccd31e5f9b26ac8873c583f6a7f8aef773ae4517845238c5df"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8c27cebf85c902/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8c27cebf85c902/detections.csv",
+      "bytes": 8571,
+      "sha256": "1def24f9edc8f50cb25f183856b7791d51e873158c26d2304d2f5e757da548b3"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8c27cebf85c902/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8c27cebf85c902/frames.csv",
+      "bytes": 28954,
+      "sha256": "7953b84304380d7e2c5800441dcf3481114f384d303529f65769d4951aa0778a"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8c27cebf85c902/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8c27cebf85c902/annotations.json",
+      "bytes": 73063,
+      "sha256": "1660340c76e5885e6a0857a61a0b7319b119dabbead53528b051dcf0118d363d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_8c27cebf85c902/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_8c27cebf85c902/summary.json",
+      "bytes": 1033,
+      "sha256": "47c455d59f09e7bfcc73c552c9ca7ac086e7080e4b4d3488965b2bba33c34781"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c7a52d3dd39511/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c7a52d3dd39511/detections.csv",
+      "bytes": 14065,
+      "sha256": "eb69f5b46e0f48cc22587b1fa241d233ce8b3c60e734cb645fe31a23b7690f47"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c7a52d3dd39511/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c7a52d3dd39511/frames.csv",
+      "bytes": 20311,
+      "sha256": "d37bee78c2af230811dd156b8ab52b84eb7f04b6e78edb1e3c282a673af22d2f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c7a52d3dd39511/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c7a52d3dd39511/annotations.json",
+      "bytes": 77544,
+      "sha256": "cdd27a2c16649754da989140b218656b360c5c99cd07e57a35f62bd348155449"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c7a52d3dd39511/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c7a52d3dd39511/summary.json",
+      "bytes": 1024,
+      "sha256": "3f6a27ed4b05fca24835bef2f95b4062a4439f515f1902a824bef059cb8c97f6"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_8a1acd9f17df82/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_8a1acd9f17df82/detections.csv",
+      "bytes": 168466,
+      "sha256": "e25cbd4d60807ed73cb4026b54613706aa211ea2b332326246ad1901ef63a1eb"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_8a1acd9f17df82/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_8a1acd9f17df82/frames.csv",
+      "bytes": 67418,
+      "sha256": "126bdb8ae4e21bd070c20a619250112c9635f179e2e9c34de31d861f3c6c3a1e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_8a1acd9f17df82/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_8a1acd9f17df82/annotations.json",
+      "bytes": 652549,
+      "sha256": "50537e7179f47e854032ef87601c95ed506189812fb04195b77d46199a036633"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_8a1acd9f17df82/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_8a1acd9f17df82/summary.json",
+      "bytes": 1028,
+      "sha256": "ab8f68ad47222fcffd37ad88701ba5b8faf36e98682c593c2f4f5172807734e9"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_cbab426a41ddfc/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_cbab426a41ddfc/detections.csv",
+      "bytes": 44856,
+      "sha256": "fdf403270065e7bdff9332621a2d10a85312745aeb44457c734a81cc6ccd039a"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_cbab426a41ddfc/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_cbab426a41ddfc/frames.csv",
+      "bytes": 100136,
+      "sha256": "bd76dfada7394fd4832ac50e2835e0104cc533b0c06dee70b435c32099e1ac68"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_cbab426a41ddfc/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_cbab426a41ddfc/annotations.json",
+      "bytes": 301749,
+      "sha256": "b52916b501b34db673f0b9f1b31952cf382973bed22163862cd16cf96dcc0a01"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_cbab426a41ddfc/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_cbab426a41ddfc/summary.json",
+      "bytes": 1059,
+      "sha256": "c4ddbea132fa1b98811ee15fc2b9404a1cf3f7bed95b9d83d6e68e81c3e41179"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_3feb21c19cc196/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_3feb21c19cc196/detections.csv",
+      "bytes": 28902,
+      "sha256": "c11f7330aa588648dc86259504bdb4d93ab3518f356f5bcfa8a4a3112ce16520"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_3feb21c19cc196/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_3feb21c19cc196/frames.csv",
+      "bytes": 14471,
+      "sha256": "08ca2ac5b4b10e1c4b34f1595ecde88b075dd8937fc83f7ae0ebc29f23a35b99"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_3feb21c19cc196/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_3feb21c19cc196/annotations.json",
+      "bytes": 114429,
+      "sha256": "7fb9a561326ebfafb2d50fb43dd7f4728717a44769ccf68c4e2f5bde63b85e02"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_3feb21c19cc196/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_3feb21c19cc196/summary.json",
+      "bytes": 1034,
+      "sha256": "7c7f85db66671523058f9e84d48f83704d3c6ab3e3e3bdd152b6b2c653a9fb95"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_08ca099236fcf0/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_08ca099236fcf0/detections.csv",
+      "bytes": 17689,
+      "sha256": "8c12d307afc7609dd6b029053c3172f386b4036e45265ff7a5a52d3aa691de69"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_08ca099236fcf0/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_08ca099236fcf0/frames.csv",
+      "bytes": 23231,
+      "sha256": "15a029d255134426f4fb1fbb9d0f8761379e3b1de08a29a6a924012b365e5540"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_08ca099236fcf0/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_08ca099236fcf0/annotations.json",
+      "bytes": 93350,
+      "sha256": "d212420305490c68fa419b3d73a8ffc26446fbbeda6430fb7523154fba6c8bd5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_08ca099236fcf0/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_08ca099236fcf0/summary.json",
+      "bytes": 1025,
+      "sha256": "c51ccb3b3d0d4a9005c0d3679c1752f12910d3066d2ab6da9d0adb0542cba063"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_276cd393a825ef/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_276cd393a825ef/detections.csv",
+      "bytes": 129487,
+      "sha256": "dfe72232578f3eedad93652fed97211fa4b85e2b99b5dca7941b1e04c072ec07"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_276cd393a825ef/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_276cd393a825ef/frames.csv",
+      "bytes": 100136,
+      "sha256": "3d6969cc4312f2bb641853348e637cbc88938d3c6f307e5bdd038160c508a961"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_276cd393a825ef/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_276cd393a825ef/annotations.json",
+      "bytes": 575622,
+      "sha256": "7e4552989fe08cc3ed0c158dc956cda4998ac7a8c7be74d25e2045cd53f4dc67"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_276cd393a825ef/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_276cd393a825ef/summary.json",
+      "bytes": 1065,
+      "sha256": "26348606621a1eeb54039512ae6d561df1208d5695e9adc419b30ad69787d0c4"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_919e9808bbe4f0/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_919e9808bbe4f0/detections.csv",
+      "bytes": 24484,
+      "sha256": "36e8cfed1634289868990085a5ab283a9f561239204baf441d5d4483c537b976"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_919e9808bbe4f0/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_919e9808bbe4f0/frames.csv",
+      "bytes": 5254,
+      "sha256": "a95f8123c1866dc810007fa9b25a2d84698da0ce811e36fdcbf33aeaf6099baa"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_919e9808bbe4f0/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_919e9808bbe4f0/annotations.json",
+      "bytes": 86546,
+      "sha256": "cab0d568d876df4594e2b215406bd14c35c24b066a323150194c6daa09ea9b62"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_919e9808bbe4f0/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_919e9808bbe4f0/summary.json",
+      "bytes": 998,
+      "sha256": "aaf5ed50d6f993c5c9f9f5ce7ab83b315070434b761c51bc666e4434e1b5fc8c"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_dcfe1ad63e66ab/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_dcfe1ad63e66ab/detections.csv",
+      "bytes": 151025,
+      "sha256": "1e22d1f0aa49fc7c3917abae05ae39348691556229157e7fdac3576e0ae52a4e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_dcfe1ad63e66ab/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_dcfe1ad63e66ab/frames.csv",
+      "bytes": 109748,
+      "sha256": "b79d78b1d43b9326cd10a514b8d1fb132d129dd86558d332afdb3e363567f539"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_dcfe1ad63e66ab/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_dcfe1ad63e66ab/annotations.json",
+      "bytes": 653813,
+      "sha256": "2c2581dbc4af6fc399175ad6a5bca41b4abb7bb939fee5b89b0095b4849cfeeb"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_dcfe1ad63e66ab/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_dcfe1ad63e66ab/summary.json",
+      "bytes": 1093,
+      "sha256": "89e9a82c70a9ffbb1f911cce5dbc39829465edd791b6febb9817616e9a3cb375"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c23efd66a4fe66/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c23efd66a4fe66/detections.csv",
+      "bytes": 16157,
+      "sha256": "6921917163d34dc7097d2114c3a4298aeb4509dd1517a657e79c9808cb3ca440"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c23efd66a4fe66/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c23efd66a4fe66/frames.csv",
+      "bytes": 14471,
+      "sha256": "cf1e178f5d7e9ecb36b40b5d0e51163111edecec04eb7c0605f64373559edb42"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c23efd66a4fe66/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c23efd66a4fe66/annotations.json",
+      "bytes": 74418,
+      "sha256": "f2aa77245c21181cdf25d9cdf6621fbb04f3570a6c35512dd3fa3d8b628c2829"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_c23efd66a4fe66/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_c23efd66a4fe66/summary.json",
+      "bytes": 1014,
+      "sha256": "8645c0ed0eb76ce08943199ba84e2684bb9557e1898db033ec08f9b0a1fba6b7"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_870495c2a2a4d6/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_870495c2a2a4d6/detections.csv",
+      "bytes": 62249,
+      "sha256": "a74f506b767c064d76bc7136c33d77c6c4f0287e62f4dba6d107bd714ae10e76"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_870495c2a2a4d6/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_870495c2a2a4d6/frames.csv",
+      "bytes": 94346,
+      "sha256": "7b878e2a90c9bae7588c8a8bbdc9bde511dd0570f93c89dcf91612d089dcb665"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_870495c2a2a4d6/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_870495c2a2a4d6/annotations.json",
+      "bytes": 346382,
+      "sha256": "4336872368cbfeed0aa7892eefb869e9be97d62ba1d7691ea032adacb741e45b"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_870495c2a2a4d6/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_870495c2a2a4d6/summary.json",
+      "bytes": 1092,
+      "sha256": "f6267764d915bb8b8801944baf8884d3db11e0ea6ab0421292a090e23f611d1c"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_27d3a0321d5b33/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_27d3a0321d5b33/detections.csv",
+      "bytes": 56991,
+      "sha256": "3c19e106fa5e4db2153aa1681db953fa803bf45f4b9ccfeac2d463eaba709efc"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_27d3a0321d5b33/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_27d3a0321d5b33/frames.csv",
+      "bytes": 61157,
+      "sha256": "91cc8e07378070f3b02e4f415058b4aeece7c2cf95f94fb4f95b946912502f87"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_27d3a0321d5b33/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_27d3a0321d5b33/annotations.json",
+      "bytes": 270744,
+      "sha256": "55657960985be18359f849f848cb86b0bae6774fea443980235ea7fca3504f8f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_27d3a0321d5b33/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_27d3a0321d5b33/summary.json",
+      "bytes": 1047,
+      "sha256": "cf355eed58e9249c46d6f336746b55a294a47c79ecbe8fec2ef6253b1acb56be"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_312ded1adf4e5a/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_312ded1adf4e5a/detections.csv",
+      "bytes": 38835,
+      "sha256": "c783e0512c37e72eaf26a92dbe8278f15e7580c7558a56c630440d70a8020569"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_312ded1adf4e5a/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_312ded1adf4e5a/frames.csv",
+      "bytes": 101870,
+      "sha256": "0a8eb200786bcbdc05d6189251de331e5a170ef442cd3dec8eef1ce6e17ef979"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_312ded1adf4e5a/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_312ded1adf4e5a/annotations.json",
+      "bytes": 280547,
+      "sha256": "4423c70745f76d7f56cb22eb8da96d2ea66ddbd9e98a19085b13622685d3a887"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_312ded1adf4e5a/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_312ded1adf4e5a/summary.json",
+      "bytes": 1090,
+      "sha256": "dd4ad2cc11b803e5cf41be2c3964f4868f4f53875e7f1c92d2f0574befb6818f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b02128b2388432/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b02128b2388432/detections.csv",
+      "bytes": 31353,
+      "sha256": "e91f02922b475f3c19e4690be89d61ef7fbd19abcf16722f6a6318581105f89e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b02128b2388432/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b02128b2388432/frames.csv",
+      "bytes": 17391,
+      "sha256": "3e5417e24d48ed5822e16b39354bdb8b3baaf8e7e2dbcabffbe6f1f6e1ab113b"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b02128b2388432/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b02128b2388432/annotations.json",
+      "bytes": 127211,
+      "sha256": "29aa7763f62b9d8d7f90d0274ad1e55b96ec02c556dab82768386715f29c5075"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b02128b2388432/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b02128b2388432/summary.json",
+      "bytes": 1014,
+      "sha256": "b833e4e98c0dcf111f6a9051a6cf1d02eebc1d78f8cd93314e55d1359dbfef95"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_9bf9106dc01e89/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_9bf9106dc01e89/detections.csv",
+      "bytes": 24130,
+      "sha256": "e889c4db948536acf6c3c2eca8c164485b71a421a52731bc40c4069ae8768e3d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_9bf9106dc01e89/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_9bf9106dc01e89/frames.csv",
+      "bytes": 4951,
+      "sha256": "d0c7f11dfc3000c36fe4d56e1c114b05eba48c520074ac2c514b2dd50cd2c198"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_9bf9106dc01e89/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_9bf9106dc01e89/annotations.json",
+      "bytes": 84486,
+      "sha256": "99767d711a204bb2a8ba241cb1e275fab2b2f27273601fd848923d120db6848f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_9bf9106dc01e89/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_9bf9106dc01e89/summary.json",
+      "bytes": 1000,
+      "sha256": "241877364e4f3fd9033657a726856f155f3d9b5519d4f6c1792785adbecbe3a6"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ef2dc376a6539/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ef2dc376a6539/detections.csv",
+      "bytes": 52327,
+      "sha256": "2df77e6a5be8d99967e5276197c374bda2e8947839a8591958593b9ef629ca79"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ef2dc376a6539/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ef2dc376a6539/frames.csv",
+      "bytes": 53198,
+      "sha256": "9fd6d594b9c3f2f1c05ba7949b727d004b38eb0f88ec310ee396323cf8f2f741"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ef2dc376a6539/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ef2dc376a6539/annotations.json",
+      "bytes": 245705,
+      "sha256": "7de0a295d4839e3155fc2f741736a5a8554bc8be73c025491c87a1aa97cad113"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_0ef2dc376a6539/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_0ef2dc376a6539/summary.json",
+      "bytes": 1054,
+      "sha256": "104b03731d8ab0d0ced51acebc544a42ddbe4e39b935ee94e087f0c877a95bad"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_54424a7bbff779/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_54424a7bbff779/detections.csv",
+      "bytes": 49822,
+      "sha256": "b36967d0f16924ffe38ab87fd9d38f123a3c0c8583c307c3d347fa365d306a9f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_54424a7bbff779/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_54424a7bbff779/frames.csv",
+      "bytes": 65078,
+      "sha256": "5e50f87472582ccfaecd9519dea6b16799e6118e27394003449369ca2cab7c0f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_54424a7bbff779/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_54424a7bbff779/annotations.json",
+      "bytes": 258017,
+      "sha256": "be062170bf21068954016e0ad2f540d6f39c4f4551a2bc83dae5938d46066884"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_54424a7bbff779/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_54424a7bbff779/summary.json",
+      "bytes": 1082,
+      "sha256": "36a77a4d3ce649b74980b3e4fed94cb9b1ef5c78d3ee208484d39e4172210321"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_a559ea15d28e22/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_a559ea15d28e22/detections.csv",
+      "bytes": 14032,
+      "sha256": "59f5c6d929e7b290daf0f25956c95c3836d57d8a18572d4a9307108237f712ea"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_a559ea15d28e22/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_a559ea15d28e22/frames.csv",
+      "bytes": 28822,
+      "sha256": "759a36e03a7234f35c9e7aee9478f6923d417dde1bfb40503f52fd3262166829"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_a559ea15d28e22/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_a559ea15d28e22/annotations.json",
+      "bytes": 90390,
+      "sha256": "8a033342c3355b647d29f21e08b3566f822cda0fd7c50fa84b4131afee0b97bf"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_a559ea15d28e22/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_a559ea15d28e22/summary.json",
+      "bytes": 1041,
+      "sha256": "00b315040d1ab8063f538b5323146551fc760ce36206fab29b3445b5f9932a0f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_f9395790653bd5/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_f9395790653bd5/detections.csv",
+      "bytes": 43271,
+      "sha256": "3b219099d621f0ebf1bdc89610824e064ebe3d6a408f1a6e1222be6a1b68da67"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_f9395790653bd5/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_f9395790653bd5/frames.csv",
+      "bytes": 51848,
+      "sha256": "1e7a805ef42b16bb5d27eb0c12b2b795dc8913383bc3a5330b583c7b9856639a"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_f9395790653bd5/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_f9395790653bd5/annotations.json",
+      "bytes": 217043,
+      "sha256": "ae18c70be6e8b33f323a60dd0ea7f7f6a146bc5709bf4c13dd9d096a61e95f90"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_f9395790653bd5/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_f9395790653bd5/summary.json",
+      "bytes": 1036,
+      "sha256": "4c9848be96c4d0dd3912450bc39384bdf6dcd0e7d958c8d09714667c32ad42e1"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3fcc6f4d0fb361/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3fcc6f4d0fb361/detections.csv",
+      "bytes": 51224,
+      "sha256": "106bc7eff9d7aa032768c8efe6b2f8a59843937a2eb988de2c676b4288ff8b2c"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3fcc6f4d0fb361/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3fcc6f4d0fb361/frames.csv",
+      "bytes": 10600,
+      "sha256": "e957e9f3574af1d69a31170b9741296030d9f9af3700efc9e18a806fddcd3ba7"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3fcc6f4d0fb361/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3fcc6f4d0fb361/annotations.json",
+      "bytes": 178767,
+      "sha256": "38a6acde25f1467f00c78530b7f7893e8678be012ac542523b8e87214778e8f5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_3fcc6f4d0fb361/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_3fcc6f4d0fb361/summary.json",
+      "bytes": 999,
+      "sha256": "61f84c19466d9095d7f14297b7f4747d5f3078ec80c9c8c3a319755665cf3146"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b498253126797c/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b498253126797c/detections.csv",
+      "bytes": 9238,
+      "sha256": "4c54a7cc13ad2719396f00f141dc4959d1f788f3b3d5c52135d447c26baff8bc"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b498253126797c/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b498253126797c/frames.csv",
+      "bytes": 17391,
+      "sha256": "cbe94eb399efa06daa91630dc310484e5601677ff6f35f49463395eae22f3d19"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b498253126797c/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b498253126797c/annotations.json",
+      "bytes": 56965,
+      "sha256": "79bc083204920fdffcd73458d66e40b068e006289cfd2d5c56863b65983f29af"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_b498253126797c/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_b498253126797c/summary.json",
+      "bytes": 1024,
+      "sha256": "914b95d43e3d4be141213f9ccf1232fdb50ebde74cd0ebe7201d3f74ca67df7f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_64d5096909a3e8/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_64d5096909a3e8/detections.csv",
+      "bytes": 20925,
+      "sha256": "3119772859891b5d79cc363fa2adaa06b7ab17107fd50288c35ccc1c2ceb9fec"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_64d5096909a3e8/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_64d5096909a3e8/frames.csv",
+      "bytes": 17093,
+      "sha256": "7a8c50b4c9b263079d95d60bfc00c914d6afa02cdc565a6fd9dd0f6ac9658e38"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_64d5096909a3e8/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_64d5096909a3e8/annotations.json",
+      "bytes": 94451,
+      "sha256": "cc5df92276f204420ab8a1996599a6631ccc25b004c7bb4f49db50e28cbafa85"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_64d5096909a3e8/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_64d5096909a3e8/summary.json",
+      "bytes": 1011,
+      "sha256": "ab6e9fadfc94d95f5047ae56889207fb91f93fbac7f69d8e3fd2e6dc18a700a0"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_09b4907dbc38fd/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_09b4907dbc38fd/detections.csv",
+      "bytes": 145525,
+      "sha256": "70423d8d04de09d6d2cc07be66e3095cf94c388b8805438a9315236d677b48fb"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_09b4907dbc38fd/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_09b4907dbc38fd/frames.csv",
+      "bytes": 63978,
+      "sha256": "8e5d1e18b57afd4c3fb1c651aa6bff473869a5851529614af09805b92c94e17b"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_09b4907dbc38fd/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_09b4907dbc38fd/annotations.json",
+      "bytes": 563661,
+      "sha256": "286d3b56fe34eb0701ee605d3abccb8d70eb15ea93e84214ead505da86bd45bd"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_09b4907dbc38fd/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_09b4907dbc38fd/summary.json",
+      "bytes": 1050,
+      "sha256": "6281b4bc80da2db855350d191c5e13bf3a7534f3588c31a13a7a67c9eb7c9c35"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_acb71ffaf36753/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_acb71ffaf36753/detections.csv",
+      "bytes": 100264,
+      "sha256": "7ab92f1dced08c23da12902c434c4eca80d4074ea1cd82314e2e816ec576caa5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_acb71ffaf36753/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_acb71ffaf36753/frames.csv",
+      "bytes": 104757,
+      "sha256": "ce80d40b539a4d421691ec3e9d27105a6fe4f63e911b4f129fbb34f54c4bda98"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_acb71ffaf36753/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_acb71ffaf36753/annotations.json",
+      "bytes": 468356,
+      "sha256": "a61531f1b1a8ff92e820f480d4181deff7030a84d2ef1cf2ef9756997b0b7486"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_acb71ffaf36753/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_acb71ffaf36753/summary.json",
+      "bytes": 1101,
+      "sha256": "d37c3f2bf9dcf79a9f06209ef56138e1aaff5e96bb276c33cc78a5265a2c4b76"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_651b5d47951659/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_651b5d47951659/detections.csv",
+      "bytes": 112969,
+      "sha256": "02b4406e5d2680f8f02586239673895632dc109cf505ad79a627ef985ce56884"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_651b5d47951659/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_651b5d47951659/frames.csv",
+      "bytes": 143573,
+      "sha256": "74fcfe5678bd5e3a3e7d6abdaa0f0f8d3baca152fdb455c220551385e4b12b0d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_651b5d47951659/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_651b5d47951659/annotations.json",
+      "bytes": 591705,
+      "sha256": "6fcba7d2f660f7ff73f75b3329ad150775bbc7e72e8f5b74b152c8ff8941f6ff"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_651b5d47951659/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_651b5d47951659/summary.json",
+      "bytes": 1096,
+      "sha256": "4461aa32639dec89ea94e21ace87b69026fca1a6c8a7db34bf925b3eb47fe2c5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_bfaab766602490/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_bfaab766602490/detections.csv",
+      "bytes": 56225,
+      "sha256": "8d93357e3631ee8e1c950197c08bc7ed70d054e769074c1e46be9630d899c779"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_bfaab766602490/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_bfaab766602490/frames.csv",
+      "bytes": 136359,
+      "sha256": "cadcb1f700d0aef5a2954663cbab539571974b90b79cf4ecf72dfbcae0363238"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_bfaab766602490/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_bfaab766602490/annotations.json",
+      "bytes": 391550,
+      "sha256": "1b05fe290ed870ecd04a5b6f3b0dd329d58163179cebcc1765100c2c76db41b6"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_bfaab766602490/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_bfaab766602490/summary.json",
+      "bytes": 1119,
+      "sha256": "4afe404eaa22d29ac4d4becee790e0b8d0e044ef2bff3d5d76c7696c36b25e2a"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_b8a6d6f3b4a9ca/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_b8a6d6f3b4a9ca/detections.csv",
+      "bytes": 70233,
+      "sha256": "45cb6d3f043cda9570fe558651ce5b1a17b165930d56aa12b58b185f675f54a8"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_b8a6d6f3b4a9ca/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_b8a6d6f3b4a9ca/frames.csv",
+      "bytes": 120543,
+      "sha256": "84ab91e8822a8bbde83fd0e698e58939faa002a4b63ebe759f441ba7c1521976"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_b8a6d6f3b4a9ca/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_b8a6d6f3b4a9ca/annotations.json",
+      "bytes": 408892,
+      "sha256": "0e4dcc59ab6ae998f3b27e0197f913e186a514c1c439d35275c8eac19f3c74c6"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_b8a6d6f3b4a9ca/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_b8a6d6f3b4a9ca/summary.json",
+      "bytes": 1083,
+      "sha256": "59cf7b52f199c5843b029ff5ccfc76acd185bdb579f935c2dc972fbeb8068ffa"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_7346b9e5a94a45/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_7346b9e5a94a45/detections.csv",
+      "bytes": 39896,
+      "sha256": "7e1c4abe6295ab38d1c40f366c57de9c54919985cb3bac2925b14308dad722ab"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_7346b9e5a94a45/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_7346b9e5a94a45/frames.csv",
+      "bytes": 7962,
+      "sha256": "9690b9ec0806f1ad0de55bd1982ffe1c82a32064f74c8e74391581d235e329d6"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_7346b9e5a94a45/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_7346b9e5a94a45/annotations.json",
+      "bytes": 139225,
+      "sha256": "f020600c0cda87b2c62f4816a4c90e9ce59b1e245257768c988a4f9079b15bff"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/kg_7346b9e5a94a45/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/kg_7346b9e5a94a45/summary.json",
+      "bytes": 999,
+      "sha256": "412bb5c1c4816726effba642769a30e95e67aa394888f8251460127dff5a6612"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_5d3951d2e41bfb/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_5d3951d2e41bfb/detections.csv",
+      "bytes": 6152,
+      "sha256": "c8ecffb8191031dcf18513ce90d0e58cc83d8258fa0407320dd4b3e7b77b5396"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_5d3951d2e41bfb/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_5d3951d2e41bfb/frames.csv",
+      "bytes": 14347,
+      "sha256": "6a75384eaf30ccfa8c056b008bca142563f2b614ec4127d4cb80cca0b698bcc8"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_5d3951d2e41bfb/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_5d3951d2e41bfb/annotations.json",
+      "bytes": 42932,
+      "sha256": "f503d3e58026208146007b99a031c259d7c036a818769a5b075a18e98dc94639"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_5d3951d2e41bfb/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_5d3951d2e41bfb/summary.json",
+      "bytes": 988,
+      "sha256": "5c02d96e9876adecc99326da0db889562ebf1b830991067e4b0ed8a15fa24425"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_03f2115728312b/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_03f2115728312b/detections.csv",
+      "bytes": 69677,
+      "sha256": "5c59f96cbd453c5878546da1e7dde25122c6e41a17cf79ec8b1a98f85d31088d"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_03f2115728312b/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_03f2115728312b/frames.csv",
+      "bytes": 171116,
+      "sha256": "9bf4bb139fc613036d1262ec42f3bcb24f754fac46d6ce4b47e6425cba34e5c4"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_03f2115728312b/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_03f2115728312b/annotations.json",
+      "bytes": 484155,
+      "sha256": "965815378fe297bbd3e0c833e4497c6bc532003ee5c55bec1e91e7b8079537f4"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_03f2115728312b/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_03f2115728312b/summary.json",
+      "bytes": 1102,
+      "sha256": "a6118c26501130490dc626154826b801b247ca052b8a57504929a5bfe019d645"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_21496d4e51394c/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_21496d4e51394c/detections.csv",
+      "bytes": 71207,
+      "sha256": "2a05ce76008122515042da6ef1edb94caaca297ab6329b05fc638c3d67d0ce31"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_21496d4e51394c/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_21496d4e51394c/frames.csv",
+      "bytes": 23751,
+      "sha256": "81c0d7e45c864ae26b80cc076cb447d2482dd02200181c042669026c82bd70ab"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_21496d4e51394c/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_21496d4e51394c/annotations.json",
+      "bytes": 260792,
+      "sha256": "e88dc6a3955a0309ba572c98959c60f6b0205950d61edd9bcd516a3ccc113bd5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_21496d4e51394c/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_21496d4e51394c/summary.json",
+      "bytes": 993,
+      "sha256": "31481fef8ffa7d7fecce0269000f5860de7dd07d9f3a060210694366ca92321c"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_71be5a6fabab01/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_71be5a6fabab01/detections.csv",
+      "bytes": 101649,
+      "sha256": "7d8aaa9718a49c5b62ab135122a3f0ebe9d39d2f2a6363db55d7f1d067780b3e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_71be5a6fabab01/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_71be5a6fabab01/frames.csv",
+      "bytes": 92093,
+      "sha256": "4c036dfaaf00f8aa271329c8bd775d3ac1b84fb076e96175e68d6980d3a507a3"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_71be5a6fabab01/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_71be5a6fabab01/annotations.json",
+      "bytes": 465664,
+      "sha256": "a3119fc4d3fa0b6f004542f8f21ee9356d0aaf5440d24d05aac530ea66a8c754"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_71be5a6fabab01/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_71be5a6fabab01/summary.json",
+      "bytes": 1066,
+      "sha256": "e7b91df107cf1fcd729718f7ea69cbe4235873af209b79c100d43256daf3868e"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_340e43cfdcbe91/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_340e43cfdcbe91/detections.csv",
+      "bytes": 50948,
+      "sha256": "e3c53fc1e2445542fa52ddd28f34045adf96df0db8a69b7706a7bb8efed8f888"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_340e43cfdcbe91/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_340e43cfdcbe91/frames.csv",
+      "bytes": 16944,
+      "sha256": "3cd49363ce75f5e49d2ed83429087a1c826dfaae5f3628f5b9744e2611094805"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_340e43cfdcbe91/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_340e43cfdcbe91/annotations.json",
+      "bytes": 190957,
+      "sha256": "6f65cb82cc8891ceaccb0dd1681c4a281fde5badc8b9ed579748b503646610a5"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cd_340e43cfdcbe91/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cd_340e43cfdcbe91/summary.json",
+      "bytes": 1033,
+      "sha256": "55da608af7dc5dc7b36adcd3395bb1a07b12f57b6539867a2bd9216c6ef9e8fc"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_e594bab4553cb9/detections.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_e594bab4553cb9/detections.csv",
+      "bytes": 67347,
+      "sha256": "bc53d0d7bb1b4cb9a64301474b04523364b82367d3a5d094e459e18f915e602f"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_e594bab4553cb9/frames.csv",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_e594bab4553cb9/frames.csv",
+      "bytes": 121494,
+      "sha256": "557ed289556b08ba9202bf510dcab87c3322119c1be0aa7d229a24a798fb9348"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_e594bab4553cb9/annotations.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_e594bab4553cb9/annotations.json",
+      "bytes": 405171,
+      "sha256": "79f54c5d2859c0206860d38f8f87f9802555048787244728ebc0c5792b1ec914"
+    },
+    {
+      "destination": "outputs/metrics/extended/per_clip/cb_e594bab4553cb9/summary.json",
+      "source": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase6b/render_cached_v1/cb_e594bab4553cb9/summary.json",
+      "bytes": 1090,
+      "sha256": "8f8020b31295117f3b805fd37264145d0b1be6dbf5035d8a1ca4724f783061d6"
+    }
+  ],
+  "missing": []
+}

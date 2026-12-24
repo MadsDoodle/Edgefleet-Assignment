@@ -1,0 +1,14 @@
+# Recorded training configuration; the scripts use the same fixed settings.
+classes: [normal, wide, four, six]
+reserved_class: legbye
+frames: 24
+views: 6
+short_views: 2
+feature_dim: 2316
+model: gated
+epochs: 60
+batch_size: 16
+ensemble: 3
+seed: 0
+development_folds: [1, 2, 3, 4]
+test_fold: 0

@@ -1,0 +1,7 @@
+source,n,accuracy,macro_f1_present_classes,classes_present,model
+CricBench,109,0.22018348623853212,0.1665040232836843,"normal,wide,four,six",Phase 4
+Cricket Delivery Videos,58,0.8275862068965517,0.5689248399056286,"normal,four,six",Phase 4
+Kaggle,21,0.9047619047619048,0.9,"normal,wide",Phase 4
+CricBench,109,0.2018348623853211,0.15812512995611588,"normal,wide,four,six",Phase 4B
+Cricket Delivery Videos,58,0.8448275862068966,0.5837627390358411,"normal,four,six",Phase 4B
+Kaggle,21,1.0,1.0,"normal,wide",Phase 4B

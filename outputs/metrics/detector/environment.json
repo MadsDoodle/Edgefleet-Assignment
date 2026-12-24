@@ -1,0 +1,7 @@
+{
+  "ultralytics": "8.4.235",
+  "roboflow": "1.7.5",
+  "lap": "0.5.14",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA A100-SXM4-40GB"
+}

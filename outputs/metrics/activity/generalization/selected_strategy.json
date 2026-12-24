@@ -1,0 +1,24 @@
+{
+  "strategy": "source_group",
+  "selection_metric": "development_oof_macro_f1",
+  "scores": [
+    {
+      "strategy": "source_group",
+      "n_dev": 209,
+      "accuracy": 0.8755980861244019,
+      "macro_f1": 0.882111495932634
+    },
+    {
+      "strategy": "reference",
+      "n_dev": 209,
+      "accuracy": 0.8660287081339713,
+      "macro_f1": 0.8701384486130794
+    },
+    {
+      "strategy": "tempered_class",
+      "n_dev": 209,
+      "accuracy": 0.861244019138756,
+      "macro_f1": 0.8598162290772353
+    }
+  ]
+}

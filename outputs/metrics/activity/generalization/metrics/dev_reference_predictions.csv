@@ -1,0 +1,210 @@
+clip_id,label,original_label,source,match_id,fold,split,force_test,predicted,confidence,p_normal,p_wide,p_four,p_six
+cd_81539e852445b7,normal,normal,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.4813896,0.3028717,0.17804185,0.4813896,0.03769682
+kg_aa6d9e1fd2f63a,normal,normal,Kaggle,kg_legalballs18,2,train,0,normal,0.909678,0.909678,0.03216927,0.012591882,0.04556088
+kg_9d4670e7b846fc,normal,normal,Kaggle,kg_legalballs44,1,val,0,normal,0.9087981,0.9087981,0.040920004,0.015386523,0.034895446
+cd_28889df87e7874,normal,normal,Cricket Delivery Videos,cd_teams_newzealand_newzealand,3,train,0,normal,0.6460374,0.6460374,0.109903194,0.21070099,0.03335848
+kg_d5d4e19b407d8e,normal,normal,Kaggle,kg_legalballs15,3,train,0,normal,0.9123504,0.9123504,0.050208777,0.012411011,0.025029745
+cd_821a6bacd4024b,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.8172561,0.8172561,0.037642594,0.10672658,0.038374763
+kg_a9f927ab519ca1,normal,normal,Kaggle,kg_v1_lb,4,train,0,normal,0.9250634,0.9250634,0.044599194,0.008601886,0.021735592
+cd_58fe3d28435de6,normal,normal,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.599331,0.2638835,0.081386715,0.599331,0.055398736
+kg_f9be0f886607bc,normal,normal,Kaggle,kg_legalballs28,3,train,0,normal,0.9091221,0.9091221,0.051387433,0.011661726,0.027828647
+kg_49bba6cba35fe7,normal,normal,Kaggle,kg_v2_lb,4,train,0,normal,0.91845405,0.91845405,0.051137064,0.0075632543,0.022845715
+cd_f90bc969aede0c,normal,normal,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.7586369,0.032359492,0.14956966,0.7586369,0.05943392
+kg_2a3551b5c426a1,normal,normal,Kaggle,kg_legalballs14,1,val,0,normal,0.91611737,0.91611737,0.035896588,0.016287468,0.031698626
+cd_725ddde04794d7,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.61444086,0.12228679,0.07048928,0.19278309,0.61444086
+kg_12c393c6051a3e,normal,normal,Kaggle,kg_v7_lb,3,train,0,normal,0.9096735,0.9096735,0.052069344,0.011588716,0.026668416
+cd_ea4cdc25a87d02,normal,normal,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.62735,0.06151423,0.17736205,0.62735,0.13377371
+kg_09449242a13797,normal,normal,Kaggle,kg_legalballs17,2,train,0,normal,0.91047585,0.91047585,0.030984549,0.012697207,0.04584238
+kg_9cb92fff6e0483,normal,normal,Kaggle,kg_legalballs21,2,train,0,normal,0.918671,0.918671,0.028758397,0.0148378275,0.037732802
+cd_2e6e3b161279c9,normal,normal,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.9255058,0.023631223,0.03985565,0.011007279,0.9255058
+kg_4f46b75385e1dc,normal,normal,Kaggle,kg_legalballs16,4,train,0,normal,0.92497486,0.92497486,0.04893422,0.006563039,0.019527948
+cd_8628d610870ef5,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.88498425,0.88498425,0.03393082,0.051593933,0.029491
+kg_a96d9b67ac36b1,normal,normal,Kaggle,kg_legalballs51,4,train,0,normal,0.93124723,0.93124723,0.044328336,0.006154546,0.018269874
+cd_e849ac0f1ce12c,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.80507046,0.80507046,0.047268685,0.107030906,0.04062997
+kg_86092164ab8a46,normal,normal,Kaggle,kg_v5_lb,1,val,0,normal,0.9156025,0.9156025,0.036555838,0.014223705,0.033618
+cd_902c418bdea66a,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.75471205,0.13653496,0.049870033,0.75471205,0.05888298
+kg_3f942d88275c10,normal,normal,Kaggle,kg_legalballs24,4,train,0,normal,0.92370707,0.92370707,0.050094154,0.007806216,0.018392516
+cd_a5951da81034a1,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.9113007,0.9113007,0.03198692,0.035304345,0.021407953
+kg_6b170b2622b13e,normal,normal,Kaggle,kg_legalballs52,4,train,0,normal,0.92013454,0.92013454,0.053586274,0.006226131,0.020053023
+cd_c67882e6c0d91b,normal,normal,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.5621586,0.30881873,0.091459446,0.5621586,0.037563182
+kg_21755055606a16,normal,normal,Kaggle,kg_legalballs30,4,train,0,normal,0.92280424,0.92280424,0.04955789,0.005678867,0.02195898
+cd_5c078f4b3eed40,normal,normal,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,normal,0.42650086,0.42650086,0.14120817,0.35176045,0.08053061
+kg_5493e0da8787b2,normal,normal,Kaggle,kg_legalballs53t,3,train,0,normal,0.90477276,0.90477276,0.051952463,0.011105728,0.032168992
+kg_ef9aa3cd14ee50,normal,normal,Kaggle,kg_legalballs22,3,train,0,normal,0.9117445,0.9117445,0.05181396,0.012218753,0.024222808
+cd_db66b40965131f,normal,normal,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.91078436,0.91078436,0.029908704,0.034248512,0.02505848
+kg_4cebef0d0b2d2a,normal,normal,Kaggle,kg_v6_lb,4,train,0,normal,0.9323447,0.9323447,0.044423223,0.0065834317,0.01664869
+kg_12d03e7a82bfda,normal,normal,Kaggle,kg_legalballs29,4,train,0,normal,0.9171737,0.9171737,0.053427916,0.0062375357,0.02316096
+kg_e5cd3ebac29901,normal,normal,Kaggle,kg_legalballs20,4,train,0,normal,0.92319036,0.92319036,0.049593817,0.006921224,0.020294616
+kg_8ef581a113b325,normal,normal,Kaggle,kg_legalballs40,4,train,0,normal,0.9265507,0.9265507,0.045850933,0.008848744,0.018749624
+kg_3f634070834127,normal,normal,Kaggle,kg_legalballs55,2,train,0,normal,0.9216793,0.9216793,0.029150143,0.015661113,0.03350935
+kg_41adf69c9223ed,normal,normal,Kaggle,kg_legalballs43,4,train,0,normal,0.77946675,0.77946675,0.19011724,0.01277429,0.017641664
+kg_699d7a825f1c0c,normal,normal,Kaggle,kg_legalballs46,4,train,0,normal,0.9225781,0.9225781,0.05002614,0.0077960356,0.019599713
+kg_25248dfdd7c8ad,normal,normal,Kaggle,kg_legalballs26,4,train,0,normal,0.9207665,0.9207665,0.050906263,0.006544772,0.021782447
+kg_62bec7eb971c8f,normal,normal,Kaggle,kg_legalballs47,3,train,0,normal,0.8877637,0.8877637,0.05518967,0.010383539,0.046663
+kg_c14a518b31f887,normal,normal,Kaggle,kg_legalballs58,4,train,0,normal,0.9196997,0.9196997,0.051220253,0.006250454,0.022829557
+kg_422a69a88bc419,normal,normal,Kaggle,kg_legalballs42,3,train,0,normal,0.91470116,0.91470116,0.04963725,0.012900067,0.022761509
+kg_fd80c046974bcc,normal,normal,Kaggle,kg_legalballs54,3,train,0,normal,0.91196305,0.91196305,0.05269174,0.010885739,0.0244595
+kg_de4d59f483b365,normal,normal,Kaggle,kg_legalballs50,4,train,0,normal,0.92356205,0.92356205,0.05037754,0.006682848,0.01937748
+kg_09cd6dfd7181ca,normal,normal,Kaggle,kg_legalballs23,3,train,0,normal,0.9153556,0.9153556,0.048688345,0.012228502,0.023727555
+kg_137af7ee804c5f,normal,normal,Kaggle,kg_legalballs25,2,train,0,normal,0.9164827,0.9164827,0.032683577,0.012337739,0.038495988
+kg_ada40beaeae92c,normal,normal,Kaggle,kg_legalballs48,4,train,0,normal,0.92241204,0.92241204,0.05047662,0.0071409205,0.019970374
+kg_c19ef2194e0d60,normal,normal,Kaggle,kg_legalballs49,4,train,0,normal,0.9218195,0.9218195,0.05003209,0.0065721516,0.021576265
+kg_0500e41fe5e1ce,normal,normal,Kaggle,kg_legalballs19,4,train,0,normal,0.91411227,0.91411227,0.05669748,0.009993287,0.019196995
+kg_044a24d2ce0d90,normal,normal,Kaggle,kg_legalballs41,3,train,0,normal,0.9151528,0.9151528,0.049145162,0.01150951,0.024192572
+kg_ab4f831a35904f,normal,normal,Kaggle,kg_legalballs27,3,train,0,normal,0.9102989,0.9102989,0.050991468,0.012346008,0.026363725
+kg_c84c572c6990d8,wide,wide,Kaggle,kg_v15,3,train,0,wide,0.8411677,0.017729487,0.8411677,0.0056736814,0.1354291
+kg_f9b82e9c206bce,wide,wide,Kaggle,kg_wideballs7,3,train,0,wide,0.9767333,0.007211402,0.9767333,0.005233526,0.010821726
+kg_4f092b46dde221,wide,wide,Kaggle,kg_v7,4,train,0,wide,0.9591076,0.020171072,0.9591076,0.004744645,0.015976729
+kg_678a3f6704f9ba,wide,wide,Kaggle,kg_v10,4,train,0,wide,0.900806,0.03848581,0.900806,0.0135388095,0.047169346
+kg_5f20999a1bce83,wide,wide,Kaggle,kg_v14,3,train,0,wide,0.967694,0.011512321,0.967694,0.0061211716,0.014672464
+kg_377c8996ab6aa7,wide,wide,Kaggle,kg_wideballs8,4,train,0,wide,0.98093385,0.0076013915,0.98093385,0.0040300465,0.0074347192
+kg_f4604376339688,wide,wide,Kaggle,kg_v1,3,train,0,wide,0.9606434,0.009529971,0.9606434,0.009929103,0.019897552
+kg_9559bfc2a3a4c0,wide,wide,Kaggle,kg_wideballs4,3,train,0,wide,0.97651917,0.007447231,0.97651917,0.005114211,0.010919337
+kg_f74b71da757eba,wide,wide,Kaggle,kg_v17,4,train,0,wide,0.8428895,0.026121931,0.8428895,0.05182934,0.07915928
+kg_355b06bef503b1,wide,wide,Kaggle,kg_w1,3,train,0,wide,0.9744631,0.011285238,0.9744631,0.0058353026,0.008416357
+kg_247a15201b5fa4,wide,wide,Kaggle,kg_v2,1,val,0,wide,0.934875,0.018450873,0.934875,0.020028932,0.026645193
+kg_2ba948f8c5af80,wide,wide,Kaggle,kg_v9,4,train,0,wide,0.97298133,0.011774528,0.97298133,0.00404188,0.011202284
+kg_9b9529302d62cc,wide,wide,Kaggle,kg_w4,4,train,0,wide,0.9819218,0.008823131,0.9819218,0.0033482444,0.0059067765
+kg_52a82cdfa417df,wide,wide,Kaggle,kg_w2,4,train,0,wide,0.981089,0.0076378067,0.981089,0.0051358244,0.0061375014
+kg_66da90cb71467a,wide,wide,Kaggle,kg_v13,4,train,0,wide,0.97452253,0.009017553,0.97452253,0.0040874174,0.012372601
+kg_fb79e33fb8c5ed,wide,wide,Kaggle,kg_v12,4,train,0,wide,0.9785905,0.007867099,0.9785905,0.005934246,0.0076081436
+kg_a16dde81150cde,wide,wide,Kaggle,kg_w3,3,train,0,wide,0.97077036,0.0153073855,0.97077036,0.0052823275,0.008639947
+kg_8e30216959db5e,wide,wide,Kaggle,kg_wideballs1,4,train,0,wide,0.971573,0.014874673,0.971573,0.0046474976,0.008904837
+kg_f26e308e093fa5,wide,wide,Kaggle,kg_wideballs3,3,train,0,wide,0.9746947,0.0075652665,0.9746947,0.005420625,0.012319333
+kg_255e7ccd8a5668,wide,wide,Kaggle,kg_w6,3,train,0,wide,0.9768734,0.007617386,0.9768734,0.003916202,0.011593103
+kg_dd39e7e8a1ff6e,wide,wide,Kaggle,kg_wideballs10,4,train,0,wide,0.9754596,0.011302662,0.9754596,0.003849915,0.009387821
+kg_d66b79a3912566,wide,wide,Kaggle,kg_v4,3,train,0,wide,0.95149046,0.023029814,0.95149046,0.0058866283,0.019593056
+kg_22b2b61c9747f4,wide,wide,Kaggle,kg_wideballs5,4,train,0,wide,0.9796515,0.008318258,0.9796515,0.0036709683,0.008359297
+kg_5a3ee853ed8cc0,wide,wide,Kaggle,kg_v3,3,train,0,wide,0.9796581,0.006399768,0.9796581,0.0043290607,0.009612959
+kg_9236619765c75b,wide,wide,Kaggle,kg_wideballs9,2,train,0,wide,0.96012247,0.0105963135,0.96012247,0.008558272,0.020722946
+kg_a48e4600986711,wide,wide,Kaggle,kg_w5,4,train,0,wide,0.979163,0.0077652126,0.979163,0.004982882,0.008088915
+kg_2a0e74c7dba1f9,wide,wide,Kaggle,kg_wideballs2,3,train,0,wide,0.97432715,0.007968643,0.97432715,0.0059958813,0.011708238
+kg_212221f95c5ada,wide,wide,Kaggle,kg_v11,4,train,0,wide,0.9589604,0.022534227,0.9589604,0.005339236,0.013166148
+kg_20973c1abd1740,wide,wide,Kaggle,kg_v16,3,train,0,wide,0.8318556,0.020248855,0.8318556,0.0057180827,0.1421775
+kg_4edccc0daa5fb1,wide,wide,Kaggle,kg_wideballs6,4,train,0,wide,0.9809497,0.0076099606,0.9809497,0.0043142564,0.007126124
+cd_1370217dc4469e,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8400473,0.0290958,0.08671562,0.8400473,0.04414129
+cd_ff107c708460ce,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.8294642,0.04192933,0.089824304,0.8294642,0.038782194
+cd_fab9c63ccfb6ed,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.6327303,0.0772145,0.13521302,0.6327303,0.1548422
+cd_1c1b55799e8c05,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8603688,0.029461605,0.03815472,0.8603688,0.07201484
+cd_3a1b59caf88c52,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.56042266,0.027813684,0.063105494,0.56042266,0.3486582
+cd_29e92f371ed452,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.88400143,0.01741166,0.044338655,0.88400143,0.05424823
+cd_968dcfc8a2dbe9,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8341784,0.037860468,0.08289785,0.8341784,0.04506329
+cd_5e78fdacd81cc2,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.8106972,0.051815342,0.102597356,0.8106972,0.034890085
+cd_b440680caedd88,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.5976931,0.15355721,0.057112813,0.5976931,0.19163689
+cd_5c4bf7503f2449,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,normal,0.7473492,0.7473492,0.19972378,0.01981151,0.033115476
+cd_369970be92122b,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.6629406,0.1937741,0.06345954,0.6629406,0.079825826
+cd_016233ffa3e809,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.5480884,0.19332775,0.18061425,0.5480884,0.07796964
+cd_c8a5a930744784,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8183308,0.03225891,0.09723686,0.8183308,0.052173402
+cd_3b300f2df55392,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.79703754,0.056217954,0.10696656,0.79703754,0.039777976
+cd_8f3c9320b63a1c,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8007823,0.03046801,0.07779008,0.8007823,0.090959616
+cd_01af25772eef0a,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.7104406,0.09402527,0.13705945,0.7104406,0.058474675
+cd_eca49fc6d404c6,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.50555176,0.2563549,0.12167031,0.50555176,0.11642303
+cd_a8073342dd0f45,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8859005,0.031084467,0.038954232,0.8859005,0.044060815
+cd_c351348b0a85a4,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.84089035,0.028927475,0.09115847,0.84089035,0.039023668
+cd_bf25b7b9ea1100,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.81139416,0.045969285,0.08991491,0.81139416,0.052721653
+cd_9b9698c1c578f4,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.46083394,0.42785513,0.062229477,0.46083394,0.049081407
+cd_58aa9abaf9899c,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8271513,0.04792707,0.09191501,0.8271513,0.033006668
+cd_572f354be2c1be,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.9396659,0.01340134,0.036790363,0.010142339,0.9396659
+cd_99a9a3afd53352,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.88071865,0.016729169,0.04734351,0.88071865,0.055208653
+cd_a10491ad5efdec,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.8918741,0.8918741,0.045914162,0.032518927,0.029692825
+cd_3488439ea1e81c,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.6500835,0.028763268,0.15799585,0.6500835,0.16315737
+cd_be169242389ab2,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8811311,0.016488224,0.04200827,0.8811311,0.060372476
+cd_0ddc850a98ec20,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.7906133,0.079750836,0.09776029,0.7906133,0.031875573
+cd_6b5f391585dcdc,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8341648,0.04893167,0.09047279,0.8341648,0.026430743
+cd_a4be5057dac0c5,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8521084,0.02870557,0.08893589,0.8521084,0.030250113
+cd_fd7b270efa1e3f,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.84414107,0.028507115,0.07600484,0.84414107,0.05134702
+cd_4a798f55149542,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.5032477,0.045509066,0.0766477,0.37459558,0.5032477
+cd_f5ce3157fd9a1d,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.8309855,0.03846368,0.090989344,0.8309855,0.039561555
+cd_c37293035aab29,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.78915775,0.031660907,0.12108956,0.78915775,0.05809173
+cd_48c4dcb9ffd486,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8190469,0.031326976,0.102898404,0.8190469,0.046727672
+cd_75a64429679155,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.6806512,0.013841705,0.093688935,0.6806512,0.21181817
+cd_ffe97016e88e2f,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.56763285,0.043592185,0.066725,0.56763285,0.32204995
+cd_68b1f68d1e0813,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.52382606,0.10979119,0.1373103,0.52382606,0.2290725
+cd_a3bca8c3edf971,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8807351,0.028524036,0.044000346,0.8807351,0.046740495
+cd_70472b849ddc00,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.87936544,0.018031385,0.045970302,0.87936544,0.056632873
+cd_335eb281cd958f,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,wide,0.6605095,0.043593317,0.6605095,0.18684229,0.109054945
+cd_7482f8d9556065,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.5297184,0.018277977,0.0848388,0.36716488,0.5297184
+cd_7c6a37988f8b3a,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.8224654,0.04653987,0.094162695,0.8224654,0.036832057
+cd_7a994f36921ed3,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.8278414,0.054502442,0.081934035,0.8278414,0.03572213
+cd_9675c59d054b8f,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.40122828,0.3836011,0.12165329,0.09351737,0.40122828
+cd_e03387dd639b7c,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.3989623,0.34692684,0.12814623,0.3989623,0.12596458
+cd_aba32282cbf044,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8344333,0.021515833,0.067745544,0.8344333,0.076305315
+cd_2724346e4408ca,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8376714,0.07513198,0.051557332,0.8376714,0.035639256
+cd_92c8522e5bb640,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.84188646,0.027875967,0.087467544,0.84188646,0.042770058
+cd_7704aa552fea8e,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8920093,0.02886547,0.043266196,0.8920093,0.035859045
+cd_97c5a7c6f09a79,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.89125746,0.033888496,0.040027536,0.89125746,0.034826517
+cd_1619ec6e86f9dd,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.7170879,0.1051804,0.11924027,0.7170879,0.05849134
+cd_1af257e2f95709,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.78718555,0.022358064,0.17910379,0.011352597,0.78718555
+cd_05bdb31dd9f0e3,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.95485353,0.013875392,0.024950722,0.006320345,0.95485353
+cd_c9cec48d2b35ac,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,normal,0.5914315,0.5914315,0.104558714,0.018312521,0.28569722
+cd_e48295da25977e,six,six,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.93685395,0.011706134,0.036621526,0.014818417,0.93685395
+cd_f8cd2129dedbdf,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.8843475,0.023226496,0.085139036,0.007286997,0.8843475
+cd_35807974f39279,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.93169737,0.01484695,0.044026453,0.009429141,0.93169737
+cd_fe86c18f2d1ab9,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.9593984,0.011787399,0.020583635,0.008230677,0.9593984
+cd_505540e3e81957,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.9548342,0.012454033,0.01984668,0.012865117,0.9548342
+cd_4de2de45cec9c3,six,six,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.7937164,0.026668793,0.0967361,0.7937164,0.082878776
+cd_b4fff117d63d68,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.41671106,0.09292797,0.17400835,0.41671106,0.31635258
+cd_769b12448daa48,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,six,0.8773006,0.05111729,0.06312384,0.008458222,0.8773006
+cd_7af6d687d250e0,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.9567751,0.012857307,0.022560682,0.007806848,0.9567751
+cd_eb0701644a1c09,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.84237796,0.030069694,0.038327638,0.089224696,0.84237796
+cd_b307c84cb167a5,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.9068834,0.010842086,0.07345738,0.008817118,0.9068834
+cd_eca99c234234e4,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.8620549,0.023632446,0.10293166,0.011380991,0.8620549
+cd_a3ee9bbb74a56b,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.9609984,0.012926,0.019675886,0.006399739,0.9609984
+cd_26cbfab5ada06d,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.92940265,0.0066779633,0.053535882,0.010383563,0.92940265
+cd_15215fce3e0f22,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,six,0.7623143,0.106831476,0.076568134,0.054286096,0.7623143
+cd_9766b8fb0d611d,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.9373915,0.0105395075,0.04433588,0.007733041,0.9373915
+cd_71fb27f58eeb02,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.9499967,0.008599665,0.03626578,0.005137796,0.9499967
+cd_a0ec117f341019,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.9610989,0.009874736,0.017485002,0.011541313,0.9610989
+cd_7940c836491a24,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.93770826,0.009525476,0.045081846,0.007684391,0.93770826
+cd_877c366c34020c,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,six,0.9269352,0.030718785,0.03675566,0.0055903285,0.9269352
+cd_15374250f52ae0,six,six,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.93368655,0.0142642,0.04098299,0.011066298,0.93368655
+cd_d2f3a013b3530d,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,wide,0.69650155,0.025466107,0.69650155,0.124951355,0.15308098
+cd_ef970e6b040f00,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.9609876,0.00884044,0.025596127,0.004575796,0.9609876
+cd_5514207d42f87c,six,six,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.8788284,0.017743234,0.052531682,0.05089665,0.8788284
+cd_93e451f7e271bd,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.6641984,0.02137191,0.26958862,0.04484105,0.6641984
+cd_54ea0f2cddb0bc,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,normal,0.6984429,0.6984429,0.10495115,0.031657696,0.16494825
+cd_7fb15618013623,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.9568059,0.015877318,0.02128609,0.0060306787,0.9568059
+cd_355ad5558e4ed6,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.76357096,0.012789552,0.18285075,0.040788826,0.76357096
+cd_1d076271be83b5,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,wide,0.5925718,0.03646243,0.5925718,0.08828561,0.28268024
+cd_ebd3cd2452f474,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.95245737,0.014339036,0.027030101,0.006173589,0.95245737
+cd_716c19a45459d6,six,six,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.8759217,0.027612794,0.062040396,0.03442513,0.8759217
+cd_1f396121b7944a,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.96074617,0.0123652695,0.020477071,0.006411589,0.96074617
+cd_b8d7bfbc275163,six,six,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,six,0.92174786,0.033079263,0.041486695,0.003686086,0.92174786
+cd_0ccf4d1c53379a,six,six,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.9344614,0.0139775025,0.035515897,0.016045226,0.9344614
+cd_fade8fc123f1de,six,six,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.9462401,0.01422711,0.034791537,0.004741185,0.9462401
+cd_5039cf1cdc06da,six,six,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.94897985,0.016543163,0.02650205,0.007974952,0.94897985
+cd_edc9567a8c245e,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8641256,0.024945103,0.061261915,0.8641256,0.049667366
+kg_f5b1b4ff3a1b6e,normal,normal,Kaggle,kg_legalballs45,2,train,0,normal,0.91942513,0.91942513,0.02903617,0.013187175,0.038351458
+kg_8e8e86644154fc,normal,normal,Kaggle,kg_legalballs57,2,train,0,normal,0.91662365,0.91662365,0.031202376,0.011277514,0.0408964
+cd_20161c92c0f1d8,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8783954,0.03595866,0.042085942,0.8783954,0.043560114
+cd_1df3f15ccd2af6,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8612366,0.030547207,0.073592454,0.8612366,0.034623697
+cd_8d06d4382c27ee,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.75939167,0.015157569,0.047589272,0.75939167,0.17786145
+cd_50a01072aabc03,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.8737133,0.8737133,0.042919755,0.043326035,0.040040873
+cd_2cc19c6d29eaba,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.84576076,0.01723569,0.068066046,0.84576076,0.068937466
+cd_d4a2c7e9339559,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.7479036,0.019232113,0.062123418,0.7479036,0.17074089
+cd_bcff3b82d550f3,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.78440577,0.02483956,0.12340794,0.78440577,0.06734664
+cd_f575a9b6dd1908,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8541532,0.031146163,0.08533571,0.8541532,0.02936492
+cd_1c3f0b098cf0b2,four,four,Cricket Delivery Videos,cd_teams_newzealand_pakistan,4,train,0,four,0.4287433,0.3172478,0.15571211,0.4287433,0.09829682
+cd_908ec31085c52a,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.62338746,0.049438607,0.08804387,0.62338746,0.23913008
+cd_4205cd3fb32f54,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.76878035,0.043037977,0.03471393,0.76878035,0.15346783
+cd_cff64a7b330361,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8740456,0.039395083,0.04376192,0.8740456,0.042797428
+cd_c1544b3b4f0ece,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8663338,0.035615202,0.037850574,0.8663338,0.060200393
+cd_c7fac478d40f0b,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8643199,0.047562934,0.039280992,0.8643199,0.04883615
+cd_defb69068c6f26,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8444768,0.033119805,0.08737135,0.8444768,0.035032026
+cd_a346378406cac5,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8820791,0.02832724,0.049058273,0.8820791,0.04053532
+cd_7e864d62463f90,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8776106,0.015570476,0.044661794,0.8776106,0.062157046
+cd_f61e720d3df02c,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.67660195,0.054152157,0.09188066,0.67660195,0.17736533
+cd_0f733907502f7b,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.86672497,0.028036332,0.03807809,0.86672497,0.06716064
+cd_331f6c8011b829,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.884081,0.030136652,0.037121236,0.884081,0.048661064
+cd_de84a2e3125faa,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.88621134,0.031746414,0.03763721,0.88621134,0.044405073
+cd_e448068b08e653,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,four,0.8787056,0.030482413,0.06653855,0.8787056,0.024273433
+cd_a51c2d41819302,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.82986164,0.020717595,0.08512743,0.82986164,0.06429329
+cd_f91fdf3aaecb4d,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,six,0.54102445,0.030741572,0.09551467,0.3327193,0.54102445
+cd_e0b9d5763623c4,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,four,0.8290792,0.023215966,0.07626023,0.8290792,0.07144452
+cd_553d918ec0087d,four,four,Cricket Delivery Videos,cd_teams_pakistan_zimbabwe,3,train,0,six,0.6688579,0.06255521,0.112370394,0.15621647,0.6688579
+cd_68ead01457b31f,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.8925343,0.027734712,0.036064666,0.8925343,0.04366625
+cd_6ca9ec5a9d2a52,four,four,Cricket Delivery Videos,cd_teams_australia_england,2,train,0,wide,0.47359115,0.04092484,0.47359115,0.41616374,0.069320336
+cd_77e50051cc6b35,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,six,0.5234072,0.056984726,0.053050913,0.36655715,0.5234072
+cd_751b75e09c7644,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,four,0.89980495,0.026425289,0.03609118,0.89980495,0.03767852
+cd_d58fe0eea87eb0,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.89695436,0.89695436,0.03335073,0.0442194,0.025475541
+cd_0b025f6cb306c7,four,four,Cricket Delivery Videos,cd_teams_srilanka_westindies,1,val,0,normal,0.47039688,0.47039688,0.05822058,0.3987556,0.07262695

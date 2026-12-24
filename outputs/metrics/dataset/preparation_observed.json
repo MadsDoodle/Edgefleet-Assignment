@@ -1,0 +1,22 @@
+{
+  "target_clips": 400,
+  "public_candidate_clips": 526,
+  "additional_candidates": 0,
+  "pending_manual_reviews": 0,
+  "selected_clips": 400,
+  "prepared_clips": 400,
+  "frames": 28727,
+  "group_count": 98,
+  "group_disjoint": true,
+  "actual_match_ids_confirmed_for_all": false,
+  "all_classes_each_split": false,
+  "ready_for_phase4": false,
+  "target_shortfall": 0,
+  "class_shortfalls": {
+    "normal": 0,
+    "wide": 47,
+    "legbye": 47,
+    "four": 0,
+    "six": 0
+  }
+}

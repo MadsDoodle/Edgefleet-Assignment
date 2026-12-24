@@ -1,0 +1,12 @@
+{
+  "experiment": "four_class_video_baseline",
+  "classes": [
+    "normal",
+    "wide",
+    "four",
+    "six"
+  ],
+  "total_clips": 397,
+  "reserved_legbye_clips": 3,
+  "ready_for_phase4": true
+}

@@ -1,0 +1,45 @@
+{
+  "selected_views": 1,
+  "threshold": 0.7,
+  "selection": "development OOF macro F1; confidence threshold at >=80% OOF coverage",
+  "options": [
+    1,
+    3,
+    6
+  ],
+  "seed": 42,
+  "checkpoint_sha256": "d111776bac70b1ab61299da7ad66415afe4491fc7b714b38b18d6f4e6ec9b932",
+  "detector_sha256": "133a411d0beb1a604079919a1b6962a36a3ea0bc1d507da093dfcb0b3cbe55d6",
+  "feature_config_sha256": "f2effc0dfbde04bf324e338de3dda12bd6f151c7fbbb905384c68ba2dbbbc329",
+  "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+  "selection_sha256": "0af6ee1f876f0b9a86b2f65e35aea086caf9a1f2d09a3ae12ef8c316c62a3fea",
+  "development_scores": [
+    {
+      "views": 1,
+      "n": 209,
+      "accuracy": 0.8755980861244019,
+      "balanced_accuracy": 0.8967605923488275,
+      "macro_precision": 0.8706898721433605,
+      "macro_recall": 0.8967605923488275,
+      "macro_f1": 0.882111495932634
+    },
+    {
+      "views": 6,
+      "n": 209,
+      "accuracy": 0.8660287081339713,
+      "balanced_accuracy": 0.8892739613327849,
+      "macro_precision": 0.8617424242424242,
+      "macro_recall": 0.8892739613327849,
+      "macro_f1": 0.8736451336852943
+    },
+    {
+      "views": 3,
+      "n": 209,
+      "accuracy": 0.861244019138756,
+      "balanced_accuracy": 0.8828637049225285,
+      "macro_precision": 0.8543558015172242,
+      "macro_recall": 0.8828637049225285,
+      "macro_f1": 0.8666695323834551
+    }
+  ]
+}

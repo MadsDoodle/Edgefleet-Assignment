@@ -1,0 +1,46 @@
+{
+  "video": "cd_5d3951d2e41bfb.mp4",
+  "fps": 25.0,
+  "frames": 124,
+  "width": 1280,
+  "height": 720,
+  "camera_cuts": 0,
+  "cut_frames": [],
+  "detections": 54,
+  "unique_tracks": 5,
+  "detection_coverage": 0.24193548387096775,
+  "roles": {
+    "striker": 30,
+    "other": 11,
+    "non_striker": 10,
+    "umpire": 3
+  },
+  "framewise_end_flips": 0,
+  "shotwise_end_flips": 0,
+  "activity": "four",
+  "activity_confidence": 0.9032276272773743,
+  "probabilities": {
+    "normal": 0.02445833943784237,
+    "wide": 0.04333094134926796,
+    "four": 0.9032276272773743,
+    "six": 0.02898308075964451
+  },
+  "sampled_indices": [],
+  "scope": "whole_delivery_clip",
+  "supported_classes": [
+    "normal",
+    "wide",
+    "four",
+    "six"
+  ],
+  "unsupported_classes": [
+    "legbye"
+  ],
+  "activity_feature_mode": "cached",
+  "views": 1,
+  "below_confidence_threshold": false,
+  "clip_id": "cd_5d3951d2e41bfb",
+  "dataset_label": "four",
+  "source": "cd",
+  "elapsed_s": 5.253871535000144
+}

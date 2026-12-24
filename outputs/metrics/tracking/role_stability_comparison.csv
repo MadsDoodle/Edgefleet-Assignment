@@ -1,0 +1,4 @@
+metric,framewise,shotwise,reduction_pct
+All role flips,38,0,100.0
+Striker/non-striker flips,4,0,100.0
+Role-cap violation frames,5,3,40.0

@@ -1,0 +1,4 @@
+clip_id,path,label,match_id,duration_s,is_replay,n_frames,force_test
+cb_185ccf6665204d,clips/legbye/cb_185ccf6665204d.mp4,legbye,cricbench_single_match,201.51,0,1008,1
+cb_7946baacbe9ae7,clips/legbye/cb_7946baacbe9ae7.mp4,legbye,cricbench_single_match,34.01,0,170,1
+cb_3bb441b720f755,clips/legbye/cb_3bb441b720f755.mp4,legbye,cricbench_single_match,50.7,0,253,1

@@ -1,0 +1,13 @@
+{
+  "attempted": 52,
+  "completed": 52,
+  "expected": 52,
+  "failures": 0,
+  "complete": true,
+  "feature_mode": "cached",
+  "total_frames": 24270,
+  "total_detections": 24288,
+  "frame_weighted_detection_coverage": 0.3557478368355995,
+  "total_striker_non_striker_flips": 0,
+  "recorded_processing_seconds": 631.42609464
+}

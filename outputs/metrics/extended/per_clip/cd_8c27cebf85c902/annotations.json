@@ -1,0 +1,3134 @@
+{
+  "summary": {
+    "video": "cd_8c27cebf85c902.mp4",
+    "fps": 25.0,
+    "frames": 248,
+    "width": 1280,
+    "height": 720,
+    "camera_cuts": 2,
+    "cut_frames": [
+      163,
+      239
+    ],
+    "detections": 75,
+    "unique_tracks": 7,
+    "detection_coverage": 0.18548387096774194,
+    "roles": {
+      "other": 12,
+      "non_striker": 15,
+      "striker": 20,
+      "umpire": 23,
+      "wicketkeeper": 5
+    },
+    "framewise_end_flips": 0,
+    "shotwise_end_flips": 0,
+    "activity": "four",
+    "activity_confidence": 0.7670814394950867,
+    "probabilities": {
+      "normal": 0.018445702269673347,
+      "wide": 0.08703743666410446,
+      "four": 0.7670814394950867,
+      "six": 0.12743543088436127
+    },
+    "sampled_indices": [],
+    "scope": "whole_delivery_clip",
+    "supported_classes": [
+      "normal",
+      "wide",
+      "four",
+      "six"
+    ],
+    "unsupported_classes": [
+      "legbye"
+    ],
+    "activity_feature_mode": "cached",
+    "views": 1,
+    "below_confidence_threshold": false,
+    "clip_id": "cd_8c27cebf85c902",
+    "dataset_label": "four",
+    "source": "cd",
+    "elapsed_s": 9.607014339999978
+  },
+  "frames": [
+    {
+      "frame_id": 0,
+      "timestamp_s": 0.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.929,
+          "detector_class": "other",
+          "detection_confidence": 0.9286561012268066,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            457.89,
+            366.81,
+            563.84,
+            562.58
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.895,
+          "detector_class": "batter",
+          "detection_confidence": 0.9268001317977905,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            689.85,
+            303.9,
+            797.06,
+            541.39
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.922,
+          "detector_class": "batter",
+          "detection_confidence": 0.9224287867546082,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            568.57,
+            64.09,
+            668.6,
+            229.8
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "umpire",
+          "role_confidence": 0.907,
+          "detector_class": "umpire",
+          "detection_confidence": 0.9072657227516174,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            590.03,
+            467.97,
+            673.09,
+            622.93
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 1,
+      "timestamp_s": 0.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.924,
+          "detector_class": "other",
+          "detection_confidence": 0.9240652322769165,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            454.78,
+            371.66,
+            565.34,
+            575.62
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.899,
+          "detector_class": "batter",
+          "detection_confidence": 0.9311675429344177,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            685.44,
+            309.9,
+            794.78,
+            551.96
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.924,
+          "detector_class": "batter",
+          "detection_confidence": 0.9243165254592896,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            567.2,
+            66.76,
+            668.88,
+            235.21
+          ]
+        },
+        {
+          "track_id": 4,
+          "role": "umpire",
+          "role_confidence": 0.664,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6636860966682434,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            592.92,
+            478.33,
+            671.19,
+            624.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "timestamp_s": 0.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.926,
+          "detector_class": "other",
+          "detection_confidence": 0.9259166717529297,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            450.46,
+            380.45,
+            565.52,
+            592.17
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.895,
+          "detector_class": "batter",
+          "detection_confidence": 0.9268034100532532,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            680.64,
+            316.45,
+            794.1,
+            567.22
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.934,
+          "detector_class": "batter",
+          "detection_confidence": 0.9344874620437622,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            563.2,
+            69.86,
+            667.1,
+            241.64
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "timestamp_s": 0.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.93,
+          "detector_class": "other",
+          "detection_confidence": 0.9297959804534912,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            440.0,
+            379.14,
+            566.56,
+            611.88
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.88,
+          "detector_class": "batter",
+          "detection_confidence": 0.9119203686714172,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            678.05,
+            325.98,
+            795.04,
+            583.62
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.933,
+          "detector_class": "batter",
+          "detection_confidence": 0.933133065700531,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            560.3,
+            74.81,
+            665.06,
+            246.85
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "timestamp_s": 0.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.926,
+          "detector_class": "other",
+          "detection_confidence": 0.9256690144538879,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            426.91,
+            355.91,
+            570.55,
+            621.35
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.865,
+          "detector_class": "batter",
+          "detection_confidence": 0.896414577960968,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            678.43,
+            337.9,
+            799.32,
+            602.59
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.931,
+          "detector_class": "batter",
+          "detection_confidence": 0.930996298789978,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            559.39,
+            81.39,
+            665.89,
+            254.63
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "timestamp_s": 0.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.916,
+          "detector_class": "other",
+          "detection_confidence": 0.9161591529846191,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            418.53,
+            338.19,
+            572.88,
+            625.09
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.847,
+          "detector_class": "batter",
+          "detection_confidence": 0.8773072957992554,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            682.08,
+            353.83,
+            803.98,
+            618.3
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.931,
+          "detector_class": "batter",
+          "detection_confidence": 0.9312358498573303,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            557.83,
+            73.88,
+            676.5,
+            266.9
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 6,
+      "timestamp_s": 0.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.899,
+          "detector_class": "other",
+          "detection_confidence": 0.8987603187561035,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            417.39,
+            333.61,
+            576.11,
+            628.11
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.844,
+          "detector_class": "batter",
+          "detection_confidence": 0.8745065331459045,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            686.77,
+            371.05,
+            806.2,
+            625.97
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.922,
+          "detector_class": "batter",
+          "detection_confidence": 0.9217357039451599,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            560.67,
+            63.74,
+            694.03,
+            283.61
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 7,
+      "timestamp_s": 0.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.851,
+          "detector_class": "other",
+          "detection_confidence": 0.8509804606437683,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            415.33,
+            341.93,
+            572.64,
+            628.37
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.888,
+          "detector_class": "batter",
+          "detection_confidence": 0.9198072552680969,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            696.08,
+            388.81,
+            810.88,
+            627.67
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.922,
+          "detector_class": "batter",
+          "detection_confidence": 0.9216002225875854,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            563.87,
+            67.95,
+            703.34,
+            301.01
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 8,
+      "timestamp_s": 0.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.876,
+          "detector_class": "other",
+          "detection_confidence": 0.8763813376426697,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            402.35,
+            367.32,
+            548.7,
+            627.09
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.898,
+          "detector_class": "batter",
+          "detection_confidence": 0.9306397438049316,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            715.62,
+            408.06,
+            823.57,
+            627.42
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.914,
+          "detector_class": "batter",
+          "detection_confidence": 0.9140552878379822,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            568.36,
+            89.95,
+            704.83,
+            318.76
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 9,
+      "timestamp_s": 0.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.883,
+          "detector_class": "other",
+          "detection_confidence": 0.8828464150428772,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            398.33,
+            408.16,
+            527.68,
+            626.41
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.891,
+          "detector_class": "batter",
+          "detection_confidence": 0.9232007265090942,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            736.72,
+            428.61,
+            837.49,
+            627.25
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.918,
+          "detector_class": "batter",
+          "detection_confidence": 0.918358325958252,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            571.28,
+            121.87,
+            702.43,
+            338.74
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 10,
+      "timestamp_s": 0.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.803,
+          "detector_class": "other",
+          "detection_confidence": 0.8030404448509216,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            397.68,
+            453.18,
+            509.73,
+            625.61
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.904,
+          "detector_class": "batter",
+          "detection_confidence": 0.9368723630905151,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            755.38,
+            451.5,
+            848.98,
+            626.93
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.911,
+          "detector_class": "batter",
+          "detection_confidence": 0.9110540747642517,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            573.95,
+            138.92,
+            707.77,
+            358.47
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 11,
+      "timestamp_s": 0.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 1,
+          "role": "other",
+          "role_confidence": 0.818,
+          "detector_class": "other",
+          "detection_confidence": 0.8180950880050659,
+          "framewise_role": "other",
+          "bbox_xyxy": [
+            390.67,
+            497.32,
+            488.95,
+            626.15
+          ]
+        },
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.849,
+          "detector_class": "other",
+          "detection_confidence": 0.8799498677253723,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            775.39,
+            472.58,
+            862.94,
+            626.34
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.884,
+          "detector_class": "batter",
+          "detection_confidence": 0.8843220472335815,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            548.35,
+            147.62,
+            692.92,
+            373.51
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 12,
+      "timestamp_s": 0.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.675,
+          "detector_class": "batter",
+          "detection_confidence": 0.6998113393783569,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            791.77,
+            489.06,
+            879.4,
+            631.28
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.864,
+          "detector_class": "batter",
+          "detection_confidence": 0.8636960983276367,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            540.45,
+            155.34,
+            697.36,
+            393.11
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 13,
+      "timestamp_s": 0.52,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.737,
+          "detector_class": "batter",
+          "detection_confidence": 0.7635433673858643,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            798.7,
+            502.01,
+            910.29,
+            677.84
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.923,
+          "detector_class": "batter",
+          "detection_confidence": 0.923168420791626,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            547.04,
+            159.41,
+            714.7,
+            411.15
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 14,
+      "timestamp_s": 0.56,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 2,
+          "role": "non_striker",
+          "role_confidence": 0.455,
+          "detector_class": "batter",
+          "detection_confidence": 0.4711151123046875,
+          "framewise_role": "non_striker",
+          "bbox_xyxy": [
+            814.02,
+            515.33,
+            929.59,
+            694.01
+          ]
+        },
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.929,
+          "detector_class": "batter",
+          "detection_confidence": 0.9288903474807739,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            559.32,
+            160.17,
+            737.48,
+            430.61
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 15,
+      "timestamp_s": 0.6,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.928,
+          "detector_class": "batter",
+          "detection_confidence": 0.9278236627578735,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            560.9,
+            153.05,
+            754.68,
+            451.76
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 16,
+      "timestamp_s": 0.64,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.873,
+          "detector_class": "batter",
+          "detection_confidence": 0.8726098537445068,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            553.39,
+            118.05,
+            777.98,
+            473.37
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 17,
+      "timestamp_s": 0.68,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.894,
+          "detector_class": "batter",
+          "detection_confidence": 0.8939294219017029,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            545.01,
+            78.06,
+            802.77,
+            499.71
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 18,
+      "timestamp_s": 0.72,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.889,
+          "detector_class": "batter",
+          "detection_confidence": 0.8887067437171936,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            541.56,
+            52.16,
+            820.19,
+            523.88
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 19,
+      "timestamp_s": 0.76,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 3,
+          "role": "striker",
+          "role_confidence": 0.871,
+          "detector_class": "batter",
+          "detection_confidence": 0.8714364171028137,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            539.76,
+            34.99,
+            830.11,
+            544.94
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 20,
+      "timestamp_s": 0.8,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 21,
+      "timestamp_s": 0.84,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 22,
+      "timestamp_s": 0.88,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 23,
+      "timestamp_s": 0.92,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 24,
+      "timestamp_s": 0.96,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 25,
+      "timestamp_s": 1.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 26,
+      "timestamp_s": 1.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 27,
+      "timestamp_s": 1.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 28,
+      "timestamp_s": 1.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 29,
+      "timestamp_s": 1.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 30,
+      "timestamp_s": 1.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 31,
+      "timestamp_s": 1.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 32,
+      "timestamp_s": 1.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 33,
+      "timestamp_s": 1.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 34,
+      "timestamp_s": 1.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 35,
+      "timestamp_s": 1.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 36,
+      "timestamp_s": 1.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 37,
+      "timestamp_s": 1.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 38,
+      "timestamp_s": 1.52,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 39,
+      "timestamp_s": 1.56,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 40,
+      "timestamp_s": 1.6,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 41,
+      "timestamp_s": 1.64,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 42,
+      "timestamp_s": 1.68,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 43,
+      "timestamp_s": 1.72,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 44,
+      "timestamp_s": 1.76,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 45,
+      "timestamp_s": 1.8,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 46,
+      "timestamp_s": 1.84,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 47,
+      "timestamp_s": 1.88,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 48,
+      "timestamp_s": 1.92,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 49,
+      "timestamp_s": 1.96,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 50,
+      "timestamp_s": 2.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 51,
+      "timestamp_s": 2.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 52,
+      "timestamp_s": 2.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 53,
+      "timestamp_s": 2.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 54,
+      "timestamp_s": 2.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 55,
+      "timestamp_s": 2.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 56,
+      "timestamp_s": 2.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 57,
+      "timestamp_s": 2.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 58,
+      "timestamp_s": 2.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 59,
+      "timestamp_s": 2.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 60,
+      "timestamp_s": 2.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 61,
+      "timestamp_s": 2.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 62,
+      "timestamp_s": 2.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 63,
+      "timestamp_s": 2.52,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 64,
+      "timestamp_s": 2.56,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 65,
+      "timestamp_s": 2.6,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 66,
+      "timestamp_s": 2.64,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 67,
+      "timestamp_s": 2.68,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 68,
+      "timestamp_s": 2.72,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 69,
+      "timestamp_s": 2.76,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 70,
+      "timestamp_s": 2.8,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 71,
+      "timestamp_s": 2.84,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 72,
+      "timestamp_s": 2.88,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 73,
+      "timestamp_s": 2.92,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 74,
+      "timestamp_s": 2.96,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 75,
+      "timestamp_s": 3.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 76,
+      "timestamp_s": 3.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 77,
+      "timestamp_s": 3.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 78,
+      "timestamp_s": 3.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 79,
+      "timestamp_s": 3.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 80,
+      "timestamp_s": 3.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 81,
+      "timestamp_s": 3.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 82,
+      "timestamp_s": 3.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 83,
+      "timestamp_s": 3.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 84,
+      "timestamp_s": 3.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 85,
+      "timestamp_s": 3.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 86,
+      "timestamp_s": 3.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 87,
+      "timestamp_s": 3.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 88,
+      "timestamp_s": 3.52,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 89,
+      "timestamp_s": 3.56,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 90,
+      "timestamp_s": 3.6,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 91,
+      "timestamp_s": 3.64,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 92,
+      "timestamp_s": 3.68,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 93,
+      "timestamp_s": 3.72,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 94,
+      "timestamp_s": 3.76,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 95,
+      "timestamp_s": 3.8,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 96,
+      "timestamp_s": 3.84,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 97,
+      "timestamp_s": 3.88,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 98,
+      "timestamp_s": 3.92,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 99,
+      "timestamp_s": 3.96,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 100,
+      "timestamp_s": 4.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 101,
+      "timestamp_s": 4.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 102,
+      "timestamp_s": 4.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 103,
+      "timestamp_s": 4.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 104,
+      "timestamp_s": 4.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 105,
+      "timestamp_s": 4.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 106,
+      "timestamp_s": 4.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 107,
+      "timestamp_s": 4.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 108,
+      "timestamp_s": 4.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 109,
+      "timestamp_s": 4.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 110,
+      "timestamp_s": 4.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 111,
+      "timestamp_s": 4.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 112,
+      "timestamp_s": 4.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 113,
+      "timestamp_s": 4.52,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 114,
+      "timestamp_s": 4.56,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 115,
+      "timestamp_s": 4.6,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 116,
+      "timestamp_s": 4.64,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 117,
+      "timestamp_s": 4.68,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 118,
+      "timestamp_s": 4.72,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 119,
+      "timestamp_s": 4.76,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 120,
+      "timestamp_s": 4.8,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 121,
+      "timestamp_s": 4.84,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 122,
+      "timestamp_s": 4.88,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 123,
+      "timestamp_s": 4.92,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 124,
+      "timestamp_s": 4.96,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 125,
+      "timestamp_s": 5.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 126,
+      "timestamp_s": 5.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 127,
+      "timestamp_s": 5.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 128,
+      "timestamp_s": 5.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 129,
+      "timestamp_s": 5.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 130,
+      "timestamp_s": 5.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 131,
+      "timestamp_s": 5.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 132,
+      "timestamp_s": 5.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 133,
+      "timestamp_s": 5.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 134,
+      "timestamp_s": 5.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 135,
+      "timestamp_s": 5.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 136,
+      "timestamp_s": 5.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 137,
+      "timestamp_s": 5.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 138,
+      "timestamp_s": 5.52,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 139,
+      "timestamp_s": 5.56,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 140,
+      "timestamp_s": 5.6,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 141,
+      "timestamp_s": 5.64,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 142,
+      "timestamp_s": 5.68,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 143,
+      "timestamp_s": 5.72,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 144,
+      "timestamp_s": 5.76,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 145,
+      "timestamp_s": 5.8,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 109,
+          "role": "wicketkeeper",
+          "role_confidence": 0.384,
+          "detector_class": "batter",
+          "detection_confidence": 0.4882230758666992,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            895.69,
+            49.04,
+            1275.33,
+            459.93
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 146,
+      "timestamp_s": 5.84,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 109,
+          "role": "wicketkeeper",
+          "role_confidence": 0.21,
+          "detector_class": "batter",
+          "detection_confidence": 0.2673693299293518,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            903.23,
+            52.8,
+            1280.0,
+            463.02
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 147,
+      "timestamp_s": 5.88,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 109,
+          "role": "wicketkeeper",
+          "role_confidence": 0.245,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.3113401532173157,
+          "framewise_role": "striker",
+          "bbox_xyxy": [
+            902.31,
+            48.25,
+            1277.0,
+            454.35
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 148,
+      "timestamp_s": 5.92,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 149,
+      "timestamp_s": 5.96,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 150,
+      "timestamp_s": 6.0,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 151,
+      "timestamp_s": 6.04,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 152,
+      "timestamp_s": 6.08,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 153,
+      "timestamp_s": 6.12,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 154,
+      "timestamp_s": 6.16,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 155,
+      "timestamp_s": 6.2,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 109,
+          "role": "wicketkeeper",
+          "role_confidence": 0.433,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.5505814552307129,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            907.25,
+            37.13,
+            1280.0,
+            450.16
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 156,
+      "timestamp_s": 6.24,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 109,
+          "role": "wicketkeeper",
+          "role_confidence": 0.287,
+          "detector_class": "wicketkeeper",
+          "detection_confidence": 0.3650246560573578,
+          "framewise_role": "wicketkeeper",
+          "bbox_xyxy": [
+            926.21,
+            36.44,
+            1280.0,
+            452.25
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 157,
+      "timestamp_s": 6.28,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 158,
+      "timestamp_s": 6.32,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 159,
+      "timestamp_s": 6.36,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 160,
+      "timestamp_s": 6.4,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 161,
+      "timestamp_s": 6.44,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 162,
+      "timestamp_s": 6.48,
+      "shot_id": 0,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 163,
+      "timestamp_s": 6.52,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 164,
+      "timestamp_s": 6.56,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 165,
+      "timestamp_s": 6.6,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 166,
+      "timestamp_s": 6.64,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 167,
+      "timestamp_s": 6.68,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 168,
+      "timestamp_s": 6.72,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 169,
+      "timestamp_s": 6.76,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 170,
+      "timestamp_s": 6.8,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 171,
+      "timestamp_s": 6.84,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 172,
+      "timestamp_s": 6.88,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 173,
+      "timestamp_s": 6.92,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 174,
+      "timestamp_s": 6.96,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 175,
+      "timestamp_s": 7.0,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 176,
+      "timestamp_s": 7.04,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 177,
+      "timestamp_s": 7.08,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 110,
+          "role": "umpire",
+          "role_confidence": 0.745,
+          "detector_class": "umpire",
+          "detection_confidence": 0.7448827028274536,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            722.51,
+            76.57,
+            1013.43,
+            614.86
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 178,
+      "timestamp_s": 7.12,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 110,
+          "role": "umpire",
+          "role_confidence": 0.612,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6123934388160706,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            723.85,
+            79.34,
+            1012.05,
+            611.55
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 179,
+      "timestamp_s": 7.16,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 180,
+      "timestamp_s": 7.2,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 181,
+      "timestamp_s": 7.24,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 182,
+      "timestamp_s": 7.28,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 183,
+      "timestamp_s": 7.32,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 184,
+      "timestamp_s": 7.36,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 185,
+      "timestamp_s": 7.4,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 186,
+      "timestamp_s": 7.44,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 187,
+      "timestamp_s": 7.48,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 188,
+      "timestamp_s": 7.52,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 189,
+      "timestamp_s": 7.56,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 190,
+      "timestamp_s": 7.6,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 191,
+      "timestamp_s": 7.64,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 192,
+      "timestamp_s": 7.68,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 193,
+      "timestamp_s": 7.72,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 194,
+      "timestamp_s": 7.76,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 195,
+      "timestamp_s": 7.8,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 196,
+      "timestamp_s": 7.84,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 197,
+      "timestamp_s": 7.88,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 198,
+      "timestamp_s": 7.92,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 199,
+      "timestamp_s": 7.96,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 200,
+      "timestamp_s": 8.0,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 201,
+      "timestamp_s": 8.04,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 202,
+      "timestamp_s": 8.08,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 203,
+      "timestamp_s": 8.12,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 204,
+      "timestamp_s": 8.16,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 205,
+      "timestamp_s": 8.2,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 206,
+      "timestamp_s": 8.24,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 207,
+      "timestamp_s": 8.28,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 208,
+      "timestamp_s": 8.32,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 209,
+      "timestamp_s": 8.36,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 210,
+      "timestamp_s": 8.4,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 211,
+      "timestamp_s": 8.44,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 212,
+      "timestamp_s": 8.48,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 213,
+      "timestamp_s": 8.52,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 214,
+      "timestamp_s": 8.56,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 215,
+      "timestamp_s": 8.6,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 216,
+      "timestamp_s": 8.64,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 217,
+      "timestamp_s": 8.68,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 218,
+      "timestamp_s": 8.72,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 219,
+      "timestamp_s": 8.76,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 220,
+      "timestamp_s": 8.8,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.556,
+          "detector_class": "umpire",
+          "detection_confidence": 0.556194543838501,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            388.65,
+            38.82,
+            820.97,
+            624.28
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 221,
+      "timestamp_s": 8.84,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.6,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6002160310745239,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            402.51,
+            38.46,
+            836.63,
+            625.73
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 222,
+      "timestamp_s": 8.88,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.703,
+          "detector_class": "umpire",
+          "detection_confidence": 0.7028483152389526,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            430.58,
+            39.67,
+            863.75,
+            624.97
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 223,
+      "timestamp_s": 8.92,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.708,
+          "detector_class": "umpire",
+          "detection_confidence": 0.7082638740539551,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            446.63,
+            43.17,
+            879.75,
+            626.01
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 224,
+      "timestamp_s": 8.96,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.699,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6989371180534363,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            471.2,
+            43.77,
+            907.24,
+            626.78
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 225,
+      "timestamp_s": 9.0,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.607,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6072462201118469,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            481.63,
+            57.76,
+            908.33,
+            625.94
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 226,
+      "timestamp_s": 9.04,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.631,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6309385299682617,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            491.62,
+            67.07,
+            913.5,
+            624.65
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 227,
+      "timestamp_s": 9.08,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.656,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6561958193778992,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            499.0,
+            70.03,
+            922.13,
+            625.11
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 228,
+      "timestamp_s": 9.12,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.729,
+          "detector_class": "umpire",
+          "detection_confidence": 0.7292298078536987,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            500.65,
+            61.81,
+            935.46,
+            626.1
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 229,
+      "timestamp_s": 9.16,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.661,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6614351868629456,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            500.32,
+            61.84,
+            939.64,
+            626.53
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 230,
+      "timestamp_s": 9.2,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.675,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6749228239059448,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            508.61,
+            58.89,
+            954.45,
+            626.33
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 231,
+      "timestamp_s": 9.24,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.751,
+          "detector_class": "umpire",
+          "detection_confidence": 0.7513316869735718,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            515.67,
+            56.37,
+            966.96,
+            626.19
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 232,
+      "timestamp_s": 9.28,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.668,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6682717800140381,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            518.48,
+            50.18,
+            977.14,
+            625.24
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 233,
+      "timestamp_s": 9.32,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.565,
+          "detector_class": "umpire",
+          "detection_confidence": 0.5654965043067932,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            515.33,
+            42.02,
+            983.82,
+            625.35
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 234,
+      "timestamp_s": 9.36,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.683,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6827474236488342,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            513.68,
+            38.23,
+            988.45,
+            625.37
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 235,
+      "timestamp_s": 9.4,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.661,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6607538461685181,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            509.32,
+            30.24,
+            991.7,
+            624.41
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 236,
+      "timestamp_s": 9.44,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.686,
+          "detector_class": "umpire",
+          "detection_confidence": 0.6855678558349609,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            500.87,
+            27.43,
+            984.82,
+            622.51
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 237,
+      "timestamp_s": 9.48,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.457,
+          "detector_class": "umpire",
+          "detection_confidence": 0.4568924903869629,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            506.75,
+            26.02,
+            988.63,
+            620.37
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 238,
+      "timestamp_s": 9.52,
+      "shot_id": 1,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": [
+        {
+          "track_id": 113,
+          "role": "umpire",
+          "role_confidence": 0.41,
+          "detector_class": "umpire",
+          "detection_confidence": 0.4100111424922943,
+          "framewise_role": "umpire",
+          "bbox_xyxy": [
+            513.83,
+            23.32,
+            994.32,
+            622.82
+          ]
+        }
+      ]
+    },
+    {
+      "frame_id": 239,
+      "timestamp_s": 9.56,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 240,
+      "timestamp_s": 9.6,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 241,
+      "timestamp_s": 9.64,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 242,
+      "timestamp_s": 9.68,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 243,
+      "timestamp_s": 9.72,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 244,
+      "timestamp_s": 9.76,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 245,
+      "timestamp_s": 9.8,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 246,
+      "timestamp_s": 9.84,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    },
+    {
+      "frame_id": 247,
+      "timestamp_s": 9.88,
+      "shot_id": 2,
+      "activity": "four",
+      "activity_confidence": 0.7670814394950867,
+      "detections": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "video": "cb_58947ee8d4e963.mp4",
+  "fps": 25.0,
+  "frames": 734,
+  "width": 640,
+  "height": 360,
+  "camera_cuts": 7,
+  "cut_frames": [
+    211,
+    335,
+    388,
+    467,
+    495,
+    655,
+    684
+  ],
+  "detections": 709,
+  "unique_tracks": 16,
+  "detection_coverage": 0.33787465940054495,
+  "roles": {
+    "striker": 153,
+    "umpire": 45,
+    "non_striker": 98,
+    "other": 181,
+    "wicketkeeper": 232
+  },
+  "framewise_end_flips": 0,
+  "shotwise_end_flips": 0,
+  "activity": "four",
+  "activity_confidence": 0.5912156701087952,
+  "probabilities": {
+    "normal": 0.0512031726539135,
+    "wide": 0.039606962352991104,
+    "four": 0.5912156701087952,
+    "six": 0.31797417998313904
+  },
+  "sampled_indices": [],
+  "scope": "whole_delivery_clip",
+  "supported_classes": [
+    "normal",
+    "wide",
+    "four",
+    "six"
+  ],
+  "unsupported_classes": [
+    "legbye"
+  ],
+  "activity_feature_mode": "cached",
+  "views": 1,
+  "below_confidence_threshold": true,
+  "clip_id": "cb_58947ee8d4e963",
+  "dataset_label": "normal",
+  "source": "cb",
+  "elapsed_s": 17.796302789999913
+}

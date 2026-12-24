@@ -1,0 +1,15 @@
+flowchart TD
+    V["Input: one cricket delivery clip"] --> D["YOLO11m: four base roles"]
+    D --> T["ByteTrack + shot-cut reset"]
+    T --> R["Shot-level class voting and geometry"]
+    R --> P["Five contextual roles + track IDs"]
+    V --> S["24 uniform frames"]
+    S --> F["DINOv2 scene / umpire / striker crops + pose signals"]
+    F --> G["3 gated temporal classifiers"]
+    G --> O["Mean probabilities: normal / wide / four / six"]
+    O --> C["Confidence threshold 0.70 (evaluation only)"]
+    P --> X["Overlay and structured exporters"]
+    O --> X
+    X --> M["Annotated MP4"]
+    X --> J["Per-frame CSV / JSON"]
+    C --> E["Selective-accuracy diagnostics"]

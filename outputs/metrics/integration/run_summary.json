@@ -1,0 +1,24 @@
+{
+  "completed": 4,
+  "failed": 0,
+  "identity": {
+    "detector_sha256": "133a411d0beb1a604079919a1b6962a36a3ea0bc1d507da093dfcb0b3cbe55d6",
+    "classifier_sha256": "d111776bac70b1ab61299da7ad66415afe4491fc7b714b38b18d6f4e6ec9b932",
+    "reference_sha256": "a226eb7cf0846ee7458a459baab4a9599770211a39eaaaf3aa7fb83420028884",
+    "revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+    "config_sha256": "f2effc0dfbde04bf324e338de3dda12bd6f151c7fbbb905384c68ba2dbbbc329",
+    "script_sha256": "89575a408c3d37e4b58a689594ac90d627095e9d0b348f1b0eed92dfe4a00643",
+    "tracker": {
+      "tracker_type": "bytetrack",
+      "track_high_thresh": 0.4,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.5,
+      "track_buffer": 60,
+      "match_thresh": 0.8,
+      "fuse_score": true
+    }
+  },
+  "unsupported": [
+    "legbye"
+  ]
+}

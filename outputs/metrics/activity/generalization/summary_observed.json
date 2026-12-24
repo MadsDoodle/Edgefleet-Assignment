@@ -1,0 +1,28 @@
+{
+  "experiment": "phase4b_generalization",
+  "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+  "selected_strategy": "source_group",
+  "development_clips": 209,
+  "reviewed_development": 0,
+  "unreviewed_development": 209,
+  "dropped_development": 0,
+  "corrected_development": 0,
+  "fixed_test_clips": 188,
+  "forced_external_clips": 130,
+  "baseline_accuracy": 0.48404255319148937,
+  "phase4b_accuracy": 0.48936170212765956,
+  "baseline_macro_f1": 0.46738061033476996,
+  "phase4b_macro_f1": 0.5116660489251297,
+  "baseline_external_accuracy": 0.33076923076923076,
+  "phase4b_external_accuracy": 0.33076923076923076,
+  "checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4b/6a53a72b80a11b2d/weights/activity_classifier.pt",
+  "baseline_checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4/four_class_video_baseline/caff0ddbc5df9950/outputs/weights/activity_classifier.pt",
+  "evaluation": "reused benchmark; not a new untouched test",
+  "limitations": [
+    "four classes only",
+    "match IDs may be proxies",
+    "unreviewed labels may persist",
+    "no new cross-source data collected",
+    "test benchmark previously inspected"
+  ]
+}

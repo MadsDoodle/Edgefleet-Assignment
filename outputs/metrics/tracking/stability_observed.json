@@ -1,0 +1,19 @@
+{
+  "videos_evaluated": 40,
+  "videos_failed": 0,
+  "total_frames": 2803,
+  "total_detections": 11273,
+  "total_tracks": 275,
+  "total_camera_cuts": 3,
+  "detection_coverage": 0.9554049232964681,
+  "mean_detection_confidence": 0.8668460924332476,
+  "mean_role_confidence": 0.8494792867914486,
+  "mean_track_duration_s": 1.1112062904521023,
+  "track_continuity": 0.9833391486392185,
+  "framewise_role_flips": 38,
+  "shotwise_role_flips": 0,
+  "framewise_batter_flips": 4,
+  "shotwise_batter_flips": 0,
+  "framewise_cap_violation_frames": 5,
+  "shotwise_cap_violation_frames": 3
+}

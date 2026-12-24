@@ -1,0 +1,5 @@
+subset,task,n,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1
+all_188,four_class,188,0.4894,0.5964,0.6001,0.5964,0.5117
+all_188,boundary_3class,188,0.5372,0.5616,0.7462,0.5616,0.5303
+balanced_52,four_class,52,0.5577,0.5577,0.562,0.5577,0.5281
+balanced_52,boundary_3class,52,0.6538,0.5385,0.6638,0.5385,0.5371

@@ -1,0 +1,6 @@
+classes: [batter, wicketkeeper, umpire, other]
+aliases:
+  batter: [batsman, batter, batsmen, striker, non_striker, non-striker, nonstriker, stiker, non-stiker, runner]
+  wicketkeeper: [wicketkeeper, wicket_keeper, wicket-keeper, keeper]
+  umpire: [umpire, umpires]
+  other: [fielder, fielders, players, player, person, other, bowler, fast_bowler, spin_bowler]

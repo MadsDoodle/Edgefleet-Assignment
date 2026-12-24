@@ -1,0 +1,13 @@
+model,source,n,accuracy,macro_f1_present_labels
+Clip length only (shortcut check),CricBench,109,0.11926605504587157,0.05327868852459016
+Clip length only (shortcut check),Cricket Delivery Videos,58,0.43103448275862066,0.20833333333333334
+Clip length only (shortcut check),Kaggle,21,0.6666666666666666,0.4
+Scene only,CricBench,109,0.26605504587155965,0.23581638487298864
+Scene only,Cricket Delivery Videos,58,0.8103448275862069,0.5581129050727127
+Scene only,Kaggle,21,1.0,1.0
+Scene + pose,CricBench,109,0.22935779816513763,0.20725246975246975
+Scene + pose,Cricket Delivery Videos,58,0.8448275862068966,0.5844287158746209
+Scene + pose,Kaggle,21,1.0,1.0
+Scene + pose + gated close-ups,CricBench,109,0.22018348623853212,0.1665040232836843
+Scene + pose + gated close-ups,Cricket Delivery Videos,58,0.8275862068965517,0.5689248399056286
+Scene + pose + gated close-ups,Kaggle,21,0.9047619047619048,0.9

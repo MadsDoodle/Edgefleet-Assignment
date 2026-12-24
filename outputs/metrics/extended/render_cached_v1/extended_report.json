@@ -1,0 +1,47 @@
+{
+  "diagnostics": {
+    "attempted": 52,
+    "completed": 52,
+    "expected": 52,
+    "failures": 0,
+    "complete": true,
+    "feature_mode": "cached",
+    "total_frames": 24270,
+    "total_detections": 24288,
+    "frame_weighted_detection_coverage": 0.3557478368355995,
+    "total_striker_non_striker_flips": 0,
+    "recorded_processing_seconds": 631.42609464
+  },
+  "classification": [
+    {
+      "subset": "balanced_52",
+      "source": "cached",
+      "method": "selected_protocol",
+      "task": "four_class",
+      "n": 52,
+      "accuracy": 0.5576923076923077,
+      "balanced_accuracy": 0.5576923076923077,
+      "macro_precision": 0.5620300751879699,
+      "macro_recall": 0.5576923076923077,
+      "macro_f1": 0.528125
+    },
+    {
+      "subset": "balanced_52",
+      "source": "cached",
+      "method": "selected_protocol",
+      "task": "boundary_3class",
+      "n": 52,
+      "accuracy": 0.6538461538461539,
+      "balanced_accuracy": 0.5384615384615384,
+      "macro_precision": 0.6637630662020907,
+      "macro_recall": 0.5384615384615384,
+      "macro_f1": 0.5371378402107111
+    }
+  ],
+  "notes": [
+    "Previously used holdout; match IDs may be proxy groups.",
+    "Dataset labels may be noisy; legbye unsupported.",
+    "Coverage is not recall and zero flips are not role accuracy.",
+    "Cached timing excludes activity feature extraction; timings do not include initial model loading."
+  ]
+}

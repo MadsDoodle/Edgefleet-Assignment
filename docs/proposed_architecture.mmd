@@ -1,0 +1,12 @@
+flowchart TD
+    V["Permitted match footage"] --> W["Proposed: shot / delivery-window refinement"]
+    W --> A["Existing Phase 4B appearance stream"]
+    W --> P["Proposed: umpire track crops + pose keypoints"]
+    P --> G["Proposed: trained gesture classifier + temporal smoothing"]
+    A --> F["Proposed: development-calibrated fusion"]
+    G --> F
+    F --> L["Proposed: secondary leg-bye verification"]
+    L --> O["Five-class outcome / uncertainty"]
+    W --> R["Existing player detection / tracking / roles"]
+    R --> X["Video + CSV/JSON"]
+    O --> X

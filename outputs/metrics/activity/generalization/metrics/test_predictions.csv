@@ -1,0 +1,189 @@
+clip_id,label,original_label,source,match_id,fold,split,force_test,predicted,confidence,p_normal,p_wide,p_four,p_six
+cb_f9395790653bd5,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.6964254,0.08271926,0.06058292,0.6964254,0.16027246
+kg_f6fe09606cf209,normal,normal,Kaggle,kg_v11_lb,0,test,1,normal,0.9365737,0.9365737,0.026025312,0.016608806,0.020792238
+cd_ce1dd0ebdc36ea,normal,normal,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.5144673,0.04844755,0.040565886,0.5144673,0.3965193
+cb_889562a780e134,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.65304774,0.65304774,0.07235684,0.13360241,0.140993
+kg_b284a6e79a0b6d,normal,normal,Kaggle,kg_legalballs32,0,test,1,normal,0.93628734,0.93628734,0.024402598,0.018910604,0.020399446
+cb_92acedcb725c51,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.685129,0.16939546,0.0504819,0.685129,0.09499365
+kg_8e70ea08a2390b,normal,normal,Kaggle,kg_legalballs31,0,test,1,normal,0.94304377,0.94304377,0.023223333,0.017327694,0.016405225
+cb_6220e07a76581e,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.6678738,0.04953525,0.042903025,0.23968793,0.6678738
+kg_b2ba3b7f408e94,normal,normal,Kaggle,kg_v12_lb,0,test,1,normal,0.9315322,0.9315322,0.027009442,0.018879458,0.022578856
+cb_d93cf216c214eb,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.69604224,0.05988754,0.039499793,0.69604224,0.20457053
+kg_9bf9106dc01e89,normal,normal,Kaggle,kg_legalballs35,0,test,1,normal,0.9321494,0.9321494,0.024472393,0.022306748,0.021071479
+cd_7d2e780e494a55,normal,normal,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.4416875,0.0481922,0.080125235,0.4416875,0.42999503
+cb_b8584b4815b44f,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.54681045,0.1021597,0.0382827,0.31274718,0.54681045
+kg_d74d067811206c,normal,normal,Kaggle,kg_legalballs34,0,test,1,normal,0.9393652,0.9393652,0.023888046,0.018736053,0.018010685
+cb_4964bf9d358c6d,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.61496335,0.06156206,0.08795943,0.61496335,0.23551513
+kg_110f51be4815ed,normal,normal,Kaggle,kg_v10_lb,0,test,1,normal,0.93156457,0.93156457,0.028610744,0.017404234,0.02242051
+cb_6df56db00b4e6b,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.77754354,0.027095387,0.052786987,0.77754354,0.14257404
+kg_f1d4b4436cfaa0,normal,normal,Kaggle,kg_legalballs33,0,test,1,normal,0.9426033,0.9426033,0.021299563,0.017978664,0.018118555
+cb_09b4907dbc38fd,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.7586451,0.073579185,0.03340744,0.7586451,0.13436823
+kg_c17f563f70a29b,normal,normal,Kaggle,kg_legalballs36,0,test,1,normal,0.6835787,0.6835787,0.054296028,0.17380156,0.088323735
+cd_ae5872ad6a8459,normal,normal,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.82762915,0.041310586,0.045761988,0.82762915,0.08529825
+cb_ec59b2aa9f2b6e,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.40200257,0.0953292,0.32579193,0.40200257,0.1768763
+kg_ac3ad33eb50a64,normal,normal,Kaggle,kg_v13_lb,0,test,1,normal,0.92899805,0.92899805,0.029695705,0.016096521,0.025209712
+cb_ecb6807724c56a,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.8594172,0.024904758,0.02756311,0.8594172,0.08811494
+kg_66171672fa57a4,normal,normal,Kaggle,kg_v9_lb,0,test,1,normal,0.92803186,0.92803186,0.029409578,0.01676104,0.025797568
+cb_695fb4d92cb44a,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.53607076,0.2792062,0.050176796,0.53607076,0.13454627
+kg_9608971585529e,normal,normal,Kaggle,kg_legalballs37,0,test,1,normal,0.9328205,0.9328205,0.0266018,0.017802944,0.022774788
+cb_21fee0597b77bc,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.80796194,0.048708785,0.03582172,0.80796194,0.107507534
+kg_f4ab3de71c0307,normal,normal,Kaggle,kg_legalballs38,0,test,1,normal,0.938206,0.938206,0.024631554,0.017756278,0.019406134
+cb_6269b94b72928d,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.44680515,0.114857025,0.27857068,0.15976714,0.44680515
+kg_8d0afc379dca8d,normal,normal,Kaggle,kg_v8_lb,0,test,1,normal,0.92818713,0.92818713,0.029636512,0.01636488,0.025811493
+cb_b8a6d6f3b4a9ca,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.53580636,0.06498741,0.12831654,0.53580636,0.27088967
+kg_96d91ed1a69c2d,normal,normal,Kaggle,kg_legalballs39,0,test,1,normal,0.93222946,0.93222946,0.027652696,0.016260592,0.023857266
+cb_07725ccb12d0a7,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.6302446,0.043860983,0.04729721,0.2785972,0.6302446
+cb_8550ee4dc3288b,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.45148242,0.15162146,0.13450564,0.2623905,0.45148242
+cd_ad137d2c83a3da,normal,normal,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.82359916,0.035138473,0.07743496,0.82359916,0.06382739
+cb_8cef8f47b5bc3b,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.67847115,0.14139608,0.05383134,0.67847115,0.12630138
+cb_7f4412bb3da92d,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.6172134,0.09180072,0.03707565,0.2539102,0.6172134
+cb_51774bca057f61,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.5960693,0.03766182,0.03420357,0.33206537,0.5960693
+cb_0c567ed0a1fbf1,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.63088965,0.049841877,0.04068463,0.63088965,0.2785838
+cb_8a1acd9f17df82,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.44337347,0.11606556,0.045886163,0.39467475,0.44337347
+cb_5c7d1ac1e72160,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.53950244,0.05464007,0.1406397,0.26521775,0.53950244
+cb_a9a2864fc828dd,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.55701745,0.22505891,0.13075322,0.08717039,0.55701745
+cb_97ed9a54a4cbe1,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.65294427,0.07206493,0.16431081,0.65294427,0.11068007
+cb_b4f9dab81ae41a,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.7922209,0.07970122,0.039791457,0.7922209,0.08828641
+cb_870495c2a2a4d6,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.82178575,0.08578566,0.056684792,0.03574383,0.82178575
+cb_6d7e9b8d4e591b,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.48861912,0.22512603,0.076571584,0.48861912,0.20968324
+cb_58947ee8d4e963,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.59121656,0.05120318,0.039606825,0.59121656,0.31797343
+cb_89fd3f18e6b8e1,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.8266761,0.028195769,0.039177824,0.10595033,0.8266761
+cb_47f77e4314e027,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.6312893,0.6312893,0.051389486,0.24108778,0.076233484
+cb_354b3e86d25df1,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5334341,0.33145097,0.04548393,0.5334341,0.08963102
+cb_2bb2b3550c4d43,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.39894488,0.17888407,0.06453428,0.39894488,0.35763672
+cb_7cf8599fffc1d1,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5304396,0.29804283,0.09951475,0.5304396,0.07200279
+cb_cf9c249c474e84,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.4334049,0.110691905,0.30008876,0.15581445,0.4334049
+cb_452c5840ce9647,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.48630986,0.48630986,0.06774593,0.32700127,0.11894301
+cb_12b00d7c67dab6,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5321627,0.0724413,0.03578287,0.5321627,0.3596131
+cb_144f2b6351f221,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.47114787,0.21810071,0.06306785,0.47114787,0.24768357
+cb_39977a2c4c383c,wide,wide,CricBench,cricbench_single_match,0,test,1,normal,0.43875468,0.43875468,0.111513056,0.35034117,0.0993911
+kg_919e9808bbe4f0,wide,wide,Kaggle,kg_w11,0,test,1,wide,0.91669893,0.01918239,0.91669893,0.039962664,0.024155999
+cb_cbab426a41ddfc,wide,wide,CricBench,cricbench_single_match,0,test,1,six,0.54089046,0.04584974,0.03887452,0.37438533,0.54089046
+kg_7346b9e5a94a45,wide,wide,Kaggle,kg_w15,0,test,1,wide,0.9351334,0.016857812,0.9351334,0.028968764,0.019040054
+cb_0ef2dc376a6539,wide,wide,CricBench,cricbench_single_match,0,test,1,normal,0.78609157,0.78609157,0.0425747,0.096212804,0.07512087
+kg_0d2d27ea7961f1,wide,wide,Kaggle,kg_w7,0,test,1,wide,0.95748425,0.014839493,0.95748425,0.01142644,0.01624981
+cb_71be5a6fabab01,wide,wide,CricBench,cricbench_single_match,0,test,1,four,0.47365585,0.07505471,0.040469643,0.47365585,0.41081977
+kg_3fcc6f4d0fb361,wide,wide,Kaggle,kg_w16,0,test,1,wide,0.91689247,0.033184435,0.91689247,0.017474556,0.032448556
+cb_0ddaab4e8d1b94,wide,wide,CricBench,cricbench_single_match,0,test,1,six,0.49855265,0.10036447,0.2844856,0.11659724,0.49855265
+kg_3c12716cb2bc50,wide,wide,Kaggle,kg_w13,0,test,1,wide,0.6645591,0.02911334,0.6645591,0.25175792,0.05456957
+cb_acb71ffaf36753,wide,wide,CricBench,cricbench_single_match,0,test,1,normal,0.43409482,0.43409482,0.047758635,0.13830635,0.37984022
+kg_b3dc5b3059e4f9,wide,wide,Kaggle,kg_w12,0,test,1,wide,0.66864747,0.035890985,0.66864747,0.23640738,0.059054215
+cb_27d3a0321d5b33,wide,wide,CricBench,cricbench_single_match,0,test,1,normal,0.5845211,0.5845211,0.057340223,0.25189555,0.10624307
+cd_117696bee1e26d,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.87244576,0.014755656,0.054542556,0.87244576,0.05825594
+cb_f9415cdf6d6d3e,four,four,CricBench,cricbench_single_match,0,test,1,six,0.81891584,0.06975266,0.03930873,0.07202277,0.81891584
+cb_84e5f8e803aaa1,four,four,CricBench,cricbench_single_match,0,test,1,four,0.5585367,0.048290327,0.0900757,0.5585367,0.30309728
+cd_b498253126797c,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.89008397,0.016641315,0.059779223,0.89008397,0.033495445
+cb_dcfe1ad63e66ab,four,four,CricBench,cricbench_single_match,0,test,1,six,0.6451375,0.08291197,0.060619116,0.21133141,0.6451375
+cd_e150ee06639dc8,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.89055985,0.021599231,0.04892586,0.89055985,0.038915098
+cb_651b5d47951659,four,four,CricBench,cricbench_single_match,0,test,1,six,0.42531124,0.2736726,0.10914826,0.19186787,0.42531124
+cb_b7d38b87c7e460,four,four,CricBench,cricbench_single_match,0,test,1,four,0.47616902,0.062041115,0.06861222,0.47616902,0.39317766
+cb_54424a7bbff779,four,four,CricBench,cricbench_single_match,0,test,1,normal,0.34300032,0.34300032,0.12137724,0.32677838,0.20884399
+cd_4550aecbe4a970,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.88264495,0.024678988,0.048478026,0.88264495,0.04419805
+cb_3b0d3fd47a2086,four,four,CricBench,cricbench_single_match,0,test,1,four,0.5831826,0.02358064,0.047388464,0.5831826,0.34584832
+cb_6338f5be03e644,four,four,CricBench,cricbench_single_match,0,test,1,six,0.6637218,0.2286178,0.052975982,0.0546844,0.6637218
+cb_312ded1adf4e5a,four,four,CricBench,cricbench_single_match,0,test,1,four,0.61618185,0.058844414,0.061297286,0.61618185,0.26367643
+cd_b589fe4e71edfa,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9291291,0.010190103,0.030905837,0.02977494,0.9291291
+cb_5e94306fe27945,four,four,CricBench,cricbench_single_match,0,test,1,four,0.58342427,0.053817675,0.11712232,0.58342427,0.2456357
+cb_c133b45d7e29eb,four,four,CricBench,cricbench_single_match,0,test,1,four,0.6634919,0.10590886,0.05834205,0.6634919,0.17225723
+cb_0f3e367e972426,four,four,CricBench,cricbench_single_match,0,test,1,four,0.6640474,0.0895127,0.06703422,0.6640474,0.17940573
+cd_3fff4f5c8f2ad7,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.9168045,0.01715655,0.036066767,0.9168045,0.029972224
+cb_a2296ec5cc534f,four,four,CricBench,cricbench_single_match,0,test,1,four,0.5376945,0.08833345,0.15092309,0.5376945,0.22304891
+cd_7fbee1f927fe68,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.806232,0.029381564,0.06931641,0.806232,0.09507
+cd_5c7d4946ec4f29,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8505469,0.03360827,0.06650364,0.8505469,0.049341213
+cd_25bcdd56efbffe,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.9066641,0.029301276,0.03640122,0.9066641,0.027633429
+cd_a587b6647d8331,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.7772482,0.027563633,0.04757504,0.7772482,0.1476131
+cd_d13dfb75c5886a,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.72405845,0.09028634,0.0769772,0.72405845,0.10867793
+cd_5d3951d2e41bfb,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.9032276,0.024458349,0.04333095,0.9032276,0.028983107
+cd_cc7458be785f28,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8940365,0.026449954,0.04817644,0.8940365,0.031337116
+cd_29ea1b483de81f,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8926179,0.02539671,0.047015548,0.8926179,0.034969907
+cd_2ff7fd5360184b,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.85616726,0.018162325,0.067635685,0.85616726,0.058034763
+cd_e6c5573a960525,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.89762956,0.019363029,0.050808996,0.89762956,0.032198407
+cd_bd66826c1d9496,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8518913,0.039731693,0.056030016,0.8518913,0.05234699
+cd_ab7b19c1400375,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.84672874,0.023096062,0.06965946,0.84672874,0.060515743
+cd_36ed716062c465,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8866389,0.023613133,0.04770596,0.8866389,0.042041987
+cd_340e43cfdcbe91,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8563862,0.028833829,0.0559603,0.8563862,0.05881971
+cd_c7a52d3dd39511,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9546611,0.0118321,0.025498385,0.008008513,0.9546611
+cb_bfaab766602490,six,six,CricBench,cricbench_single_match,0,test,1,six,0.8438795,0.09734183,0.03689465,0.021884069,0.8438795
+cb_c7e1bc51b73c8d,six,six,CricBench,cricbench_single_match,0,test,1,six,0.73083305,0.048770268,0.067292795,0.15310393,0.73083305
+cb_735812465051c0,six,six,CricBench,cricbench_single_match,0,test,1,six,0.9122133,0.018124972,0.03455266,0.035109054,0.9122133
+cb_03f2115728312b,six,six,CricBench,cricbench_single_match,0,test,1,six,0.94747144,0.015473776,0.026377663,0.010677058,0.94747144
+cb_e594bab4553cb9,six,six,CricBench,cricbench_single_match,0,test,1,four,0.4005036,0.3685818,0.08500791,0.4005036,0.14590664
+cd_327d6371e43e66,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9500286,0.011926718,0.027377268,0.010667394,0.9500286
+cd_a84816f6744eea,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.94933605,0.012881011,0.028037542,0.009745444,0.94933605
+cd_e38c719d84ba35,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.53182364,0.033841956,0.083786845,0.35054755,0.53182364
+cd_858c9e3201a02c,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.95219487,0.011306911,0.027365506,0.009132706,0.95219487
+cd_d4bcfc47ea750c,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.93305475,0.013084929,0.035555582,0.018304719,0.93305475
+cd_08ca099236fcf0,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9383556,0.020774873,0.029924674,0.01094479,0.9383556
+cd_a559ea15d28e22,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9515357,0.0122081665,0.027817423,0.008438674,0.9515357
+cd_9195e99b25050f,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9254914,0.017426083,0.032061357,0.025021201,0.9254914
+cd_b2ce1c079e42a4,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9375716,0.019414233,0.028422939,0.014591274,0.9375716
+cd_012b3a69ea62d2,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.7688045,0.095170684,0.04766013,0.08836474,0.7688045
+cd_c23efd66a4fe66,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8724306,0.019548751,0.04543488,0.8724306,0.06258572
+cd_b02128b2388432,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9355338,0.012846933,0.03123262,0.020386646,0.9355338
+cd_2bb46ae61272c4,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.8894434,0.014574238,0.03959505,0.056387287,0.8894434
+cd_c4a5da494d2032,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8181506,0.017886171,0.109606735,0.8181506,0.054356482
+cd_4d16d571a22798,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.75857735,0.031160733,0.04883258,0.75857735,0.16142936
+cd_8efa6f74a0fb76,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9337681,0.021640992,0.034096062,0.010494913,0.9337681
+cd_d10698f879c364,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.94470835,0.013630283,0.028603116,0.013058213,0.94470835
+cd_3769a14850d710,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9217112,0.0133051425,0.036232688,0.028750988,0.9217112
+cd_64d5096909a3e8,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9457765,0.013290919,0.0256262,0.015306284,0.9457765
+cd_a47fc4ba0aee12,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,six,0.9418734,0.014330947,0.03348048,0.010315142,0.9418734
+cb_a458b127ba7513,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.6786118,0.19141851,0.056019906,0.6786118,0.07394972
+cd_47d27b075a4f63,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.54549617,0.032587267,0.10013487,0.54549617,0.32178175
+cb_d88921c1fbf842,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.85305256,0.042486224,0.043613587,0.85305256,0.06084765
+cb_6612941088a1f0,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.86361355,0.03575185,0.04038053,0.86361355,0.060254116
+cb_96dc8ca11125f3,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.71368355,0.21123713,0.04807953,0.71368355,0.026999822
+cd_ca6b6a3bcbfaa9,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.7172732,0.0408107,0.055410028,0.7172732,0.1865061
+cb_3f614dccda4478,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.3465046,0.3465046,0.079969764,0.32701,0.24651563
+cb_eaa1131e9f87ca,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.43018588,0.35275325,0.056919347,0.43018588,0.16014148
+cb_a6c9e8f54055f1,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.86958915,0.027310334,0.047161087,0.05593938,0.86958915
+cd_8c27cebf85c902,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.767082,0.018445758,0.0870372,0.767082,0.12743507
+cb_a7028a912e34ee,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.6251392,0.21172817,0.117663644,0.045469016,0.6251392
+cb_ce3397903c1791,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.7730599,0.09867435,0.039545882,0.7730599,0.088719875
+cd_4144a1fc61effe,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.89473534,0.019926863,0.04940148,0.89473534,0.03593639
+cb_5ed74d1444b24c,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.8186129,0.032662045,0.043073606,0.8186129,0.10565147
+cd_00fb3d88732910,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.87286425,0.022423739,0.04813583,0.87286425,0.05657624
+cb_17c9deaa66cd98,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.46850765,0.2861201,0.050754566,0.46850765,0.19461767
+cd_a2a9af24040e65,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.891418,0.023745352,0.04622367,0.891418,0.038612954
+cb_f998c0e7ba1501,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.6103844,0.034066465,0.04247893,0.6103844,0.31307018
+cd_52b5125425edc1,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8422692,0.02431716,0.0714674,0.8422692,0.061946247
+cb_6d878b92564eed,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.68161845,0.68161845,0.050836,0.16692966,0.10061583
+cd_573d451d9888e2,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.88452935,0.021142045,0.060146768,0.88452935,0.034181837
+cb_7a8052bbbb3892,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5800988,0.036074046,0.06039091,0.5800988,0.32343626
+cb_0dd5e5b4071a4b,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.5320321,0.054515395,0.069807865,0.34364465,0.5320321
+cd_3feb21c19cc196,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.89481574,0.023410127,0.04019328,0.89481574,0.041580897
+cb_3f28d900d86923,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.8657668,0.03326359,0.040996872,0.8657668,0.059972655
+cb_a0df9b67c3b9b0,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.46144938,0.03755119,0.04626317,0.45473623,0.46144938
+cb_a0ef7c64837d49,normal,normal,CricBench,cricbench_single_match,0,test,1,wide,0.4467756,0.05412473,0.4467756,0.25686848,0.24223119
+cd_ef4d8d66d180f7,six,six,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8866046,0.013682651,0.05325453,0.8866046,0.04645812
+cb_3f0d333e2d57ae,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.62137574,0.13749991,0.08270617,0.1584182,0.62137574
+cb_1d4f1468797605,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.65979666,0.04363389,0.056885406,0.65979666,0.23968406
+cb_15b4e221ed6b16,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.5316862,0.5316862,0.07561135,0.16359375,0.22910869
+cb_a4a74b8f8bc33e,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.4271884,0.4271884,0.053520497,0.4270709,0.092220165
+cb_dda18dc8054ba0,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.67215234,0.1361647,0.07091268,0.67215234,0.12077027
+cb_eae1d9a78d8cb9,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.43830034,0.090061404,0.03921243,0.43830034,0.43242583
+cb_f651aa82a9cfe1,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.6405681,0.043031152,0.037588652,0.6405681,0.27881205
+cb_f2d735a3ef9b8a,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.78582746,0.05175313,0.047371197,0.78582746,0.11504821
+cb_f56e1985f7bcd8,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.5339194,0.11325308,0.26205632,0.09077128,0.5339194
+cd_24d4628efeaffc,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.8558955,0.03297329,0.054929364,0.8558955,0.056201857
+cb_e9ef67a8ec9186,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.4250373,0.061967056,0.2382315,0.4250373,0.27476415
+cb_f2752948b764da,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.57261765,0.57261765,0.0673318,0.27721354,0.082837045
+cb_d70b921d0f8d25,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.3857695,0.2885628,0.07115727,0.25451043,0.3857695
+cb_6f67e1e81b2199,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5149258,0.06016131,0.18153377,0.5149258,0.24337912
+cd_cd7cf49feda0fe,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.90214914,0.024523525,0.041833293,0.90214914,0.031494085
+cb_8cd4c0152b1cbe,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5994495,0.045941498,0.055285048,0.5994495,0.29932395
+cb_3713d06d139f82,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.5579388,0.5579388,0.047862742,0.31618586,0.078012645
+cb_276cd393a825ef,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.55161935,0.11608257,0.03771509,0.29458302,0.55161935
+cb_736a0d007d6bdd,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.82935023,0.0750566,0.036877017,0.82935023,0.05871613
+cb_8837e215ce033f,normal,normal,CricBench,cricbench_single_match,0,test,1,normal,0.5010267,0.5010267,0.07703162,0.2983541,0.12358754
+cd_61f8512381d2f1,four,four,Cricket Delivery Videos,cd_teams_india_southafrica,0,test,0,four,0.86940295,0.02737689,0.05798875,0.86940295,0.045231473
+cb_d055617c3d8ce0,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.8679591,0.038730513,0.029119143,0.8679591,0.064191215
+cb_be6e93e04e272e,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.8810141,0.06772009,0.034515496,0.016750338,0.8810141
+cb_6a7ef24ca06d27,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.85608244,0.031520884,0.03097082,0.85608244,0.08142586
+cb_41609ce155ec8e,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.4816594,0.102329016,0.048640955,0.36737064,0.4816594
+cb_21496d4e51394c,normal,normal,CricBench,cricbench_single_match,0,test,1,wide,0.54617006,0.2577584,0.54617006,0.050941896,0.14512962
+cb_b7c554130601bf,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.5169967,0.36086702,0.046079695,0.5169967,0.076056555
+cb_0d8e7ccb1a0228,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.40260085,0.20760043,0.17455925,0.40260085,0.21523947
+cb_b856a61b138cee,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.4639268,0.054165453,0.03875176,0.4639268,0.443156
+cb_858e91b68b2e9d,normal,normal,CricBench,cricbench_single_match,0,test,1,six,0.570634,0.051758546,0.042677533,0.33492994,0.570634
+cb_66e3f3d5e84152,normal,normal,CricBench,cricbench_single_match,0,test,1,four,0.75225925,0.07223133,0.07459424,0.75225925,0.10091511

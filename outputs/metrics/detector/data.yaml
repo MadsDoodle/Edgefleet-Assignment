@@ -1,0 +1,9 @@
+path: /content/edgefleet_phase1/roles
+train: train/images
+val: val/images
+names:
+  0: batter
+  1: wicketkeeper
+  2: umpire
+  3: other
+test: test/images

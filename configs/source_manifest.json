@@ -1,0 +1,50 @@
+[
+  {
+    "path": "src/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "src/activity/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "src/activity/features.py",
+    "sha": "e45bc347cec913aa079a27b799aab8d811196d4e"
+  },
+  {
+    "path": "src/activity/model.py",
+    "sha": "6615cfcefafd42cf1eff5fc6446b3c8af848ff4a"
+  },
+  {
+    "path": "src/detect/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "src/detect/roles.py",
+    "sha": "60e78d5cf090dc3e71d455d2fae8d37842fe8be9"
+  },
+  {
+    "path": "src/detect/shot_roles.py",
+    "sha": "f59cca57b5c9e92b661d66e73474d28ada0effdd"
+  },
+  {
+    "path": "src/detect/shots.py",
+    "sha": "0321472db023756354a900f7fd85855568ef79e0"
+  },
+  {
+    "path": "src/detect/tracker.py",
+    "sha": "eb6cdd536b910f588fc937533e108d00aa2c713f"
+  },
+  {
+    "path": "src/pipeline/__init__.py",
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "src/pipeline/activity_infer.py",
+    "sha": "d0b23062137d242fc68985453341f8702048eb55"
+  },
+  {
+    "path": "src/pipeline/run.py",
+    "sha": "afc2f63f460a37be6d669b49d5da129f505260ce"
+  }
+]

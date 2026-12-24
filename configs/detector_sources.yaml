@@ -1,0 +1,7 @@
+# Versions used for the trained Round 1 checkpoint.
+sources:
+  - {workspace: cricket-jjknd, project: cricket-oftm6, version: 3}
+  - {workspace: adrian-charan, project: cricket-player-detection-vpvg4, version: 5}
+  - {workspace: university-vzscu, project: bowling-speed-r3pce, version: 2}
+  - {workspace: richa, project: cricket_player_detection-uvr6z, version: 1}
+  - {workspace: admin-xy1st, project: cricket_players_detection, version: 1}

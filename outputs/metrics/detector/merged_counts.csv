@@ -1,0 +1,4 @@
+split,images,batter,wicketkeeper,umpire,other
+train,3911,5326,1937,2119,3814
+val,627,991,346,344,826
+test,424,642,226,235,499
