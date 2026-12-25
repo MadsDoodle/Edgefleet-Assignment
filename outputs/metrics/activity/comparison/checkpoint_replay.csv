@@ -1,0 +1,3 @@
+model,max_abs_probability_difference,matching_predictions,probability_match,prediction_match,n,correct,accuracy,macro_precision,macro_recall,macro_f1
+scene_only,7.327783126842569e-06,188,True,True,188,97,0.5159574468085106,0.5989025516199429,0.6122852875280059,0.5396540184163996
+deployed_gated,4.9398685455503966e-06,188,True,True,188,92,0.48936170212765956,0.6001223821565195,0.5964345974054712,0.5116660489251297

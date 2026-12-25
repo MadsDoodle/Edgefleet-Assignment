@@ -1,6 +1,6 @@
 # Cricket broadcast activity recognition and contextual player identification
 **EdgeFleet.AI Computer Vision Assessment | Technical report**  
-Madhav Sukla Baidya | 24 December 2026
+Madhav Sukla Baidya | 24 December 2026; checkpoint follow-up 25 December 2026
 
 ## Executive summary
 This project combines a fine-tuned cricket-specific player detector, identity tracking, contextual role assignment and a temporal activity classifier. A single-delivery video is processed into an annotated MP4 and frame-level CSV and JSON files. The development process reproduced an existing public cricket-activity methodology, adapted it to independently assembled public datasets, and measured multiple generalisation and ablation experiments.
@@ -8,6 +8,8 @@ This project combines a fine-tuned cricket-specific player detector, identity tr
 The four-class YOLO11m detector obtained 97.97% mAP@50 and 84.25% mAP@50–95 on 424 source test images. The contextual role assignment supports striker, non-striker, umpire, wicketkeeper and other person. In a 40-video diagnostic, shot-level optimisation eliminated four observed striker/non-striker flips, with 98.33% track continuity. These are consistency diagnostics rather than ground-truth role classification or identity accuracy.
 
 The final activity ensemble obtained 48.94% accuracy and 0.5117 macro-F1 on a 188-clip previously held-out benchmark. On a balanced 52-clip subset, its accuracy was 55.77%. A development-selected confidence threshold yielded 86.21% accuracy on 29 accepted predictions, at 55.77% coverage. All 52 videos rendered successfully. The baseline is incomplete for the full assessment because leg-bye was not trained or evaluated as an outcome. A proposed explicit gesture stream and delivery-window refinement are discussed separately; they were not implemented.
+
+A follow-up paired ablation recovered the existing scene-only checkpoint, obtaining 51.60% test accuracy and .5397 macro-F1 on the same previously inspected holdout (97/188). Its predictions were reproduced from cached features. The default gated model and its original results are unchanged; the alternative has not yet completed a fresh live inference test.
 
 ## 1. Problem and scope
 The assessment requires delivery-level outcomes (wide, leg-bye and boundary), five contextual player roles, stable tracking identities where possible, video overlays, confidence scores and structured frame annotations. The implemented outcome vocabulary is normal, wide, four, six. There is no separate bowler class because the brief includes fielding players under other person. Boundary is also evaluated as the sum of four and six probabilities. Inputs must be individual delivery clips; automatic full-match segmentation and exact event localisation are not implemented. The renderer repeats the clip-level activity prediction on every frame.
@@ -188,6 +190,38 @@ Scene only uses 768 dimensions (897,029 trainable parameters); scene plus pose u
 
 ![Measured feature ablation from Phase 4C.](docs/assets/activity_ablation.png)
 
+### Follow-up checkpoint comparison (25 December 2026)
+
+The four cached prediction tables were aligned by the exact 188 held-out clip IDs and their outcome labels, using the unchanged original manifest and splits. The Phase 4C scene-only `concat` head was exported with explicit feature-slice metadata, without changing trained tensors. All three original seed states (0, 100, 200) were verified. A cached-feature replay reproduced 188/188 predicted classes for each of the scene-only and Phase 4B gated ensembles; maximum absolute probability differences were approximately 0.000007 and 0.000005, respectively.
+
+| Variant | Correct | Accuracy | Macro precision | Macro recall | Macro-F1 |
+|---|---:|---:|---:|---:|---:|
+| Phase 4B gated | 92/188 | .4894 | .6001 | .5964 | .5117 |
+| Scene only | 97/188 | .5160 | .5989 | .6123 | .5397 |
+| Scene + pose | 95/188 | .5053 | .5925 | .6148 | .5320 |
+| Gated close-ups (Phase 4) | 91/188 | .4840 | .5692 | .5578 | .4674 |
+
+| Test subset | N | Phase 4B accuracy / F1 | Scene-only accuracy / F1 |
+|---|---:|---:|---:|
+| Forced external | 130 | .3308 / .3474 | .3846 / .3800 |
+| Non-forced | 58 | .8448 / .4378 | .8103 / .4186 |
+| Locked balanced | 52 | .5577 / .5281 | .6154 / .5947 |
+
+| Class | Gated recall | Scene-only recall |
+|---|---:|---:|
+| Normal | .2427 | .3107 |
+| Wide | .4615 | .5385 |
+| Four | .8667 | .8222 |
+| Six | .8148 | .7778 |
+
+Scene-only corrected 12 gated mistakes and made seven new errors, for a net gain of five clips (+2.66 percentage points accuracy, +.0280 macro-F1). CricBench accuracy increased from .2018 to .2661 (109 clips); Cricket Delivery Videos declined from .8448 to .8103 (58 clips); the small Kaggle subset remained at 1.0000 (21 clips). The additional streams may be noisy under broadcast shift, but architecture differences, source/class confounding and label quality also limit causal interpretation. The increase is modest, macro precision did not improve, and the external holdout remains challenging.
+
+The gated ensemble remains the default because it was selected through development-only strategy evaluation. Scene-only is an optional checkpoint, not a newly selected model with an independent test score. The full runtime extraction remains 2,316 dimensions; only the classifier input is sliced, so no inference-speed improvement is established. A live raw-video test of the alternative is still pending. Leg-bye remains unsupported.
+
+![Verified paired confusion matrices.](outputs/metrics/activity/comparison/confusion_comparison.png)
+
+The [executed notebook](notebooks/10_check_activity_variants.ipynb), [comparison tables](outputs/metrics/activity/comparison/) and `scripts/compare_variants.py` provide the evidence. The original PDF is the 24 December baseline snapshot; this Markdown report includes the follow-up.
+
 ## 8. Integration and extended evaluation
 Phase 6 ran a raw-video activity extraction and fresh detection/tracking pipeline on four fixed held-out example clips on an L4. Normal, four and six were predicted correctly; a wide was mistaken for four (confidence .474). Three of four is a smoke-test result, not overall accuracy. Output samples contained actual tracks, labels, confidence and annotations.
 
@@ -261,7 +295,7 @@ flowchart TD
 Implementation and validation were deferred due to the assessment timeline. The baseline is a functioning partial solution, not a complete implementation of all requested events.
 
 ## 11. Sources and acknowledgements
-- R1. Shivam, cricket-activity, https://github.com/shivam-git-acc/cricket-activity — pinned revision dd447f70ba68f49b2247576ea266b0a8116a7acb. Detection-data remapping, contextual role solver and activity architecture/feature extraction are based on this reference. Our independently assembled activity dataset, source/group-weight experiment, extended evaluation and integration are adaptations. Upstream license was not independently verified; source is retrieved as a dependency, not bundled for redistribution. Verify permission before public distribution of derivatives and weights.
+- R1. Shivam, cricket-activity, https://github.com/shivam-git-acc/cricket-activity — pinned revision dd447f70ba68f49b2247576ea266b0a8116a7acb. Detection-data remapping, contextual role solver and activity architecture/feature extraction are based on this reference. Our independently assembled activity dataset, source/group-weight experiment, extended evaluation and integration are adaptations. Upstream license not checked; source is retrieved as a dependency, not bundled for redistribution. Verify permission before public distribution of derivatives and weights.
 - R2. GojoSaturo0409, technical report, https://github.com/GojoSaturo0409/edgefleet-cricket-cv/blob/main/docs/technical_report.md — inspiration for the proposed delivery-window and gesture-fusion work, not a source of our scores or training clips.
 - R3. https://universe.roboflow.com/sowmiya-chlws/cricket-umpire-togby
 - R4. https://universe.roboflow.com/project3020/cricket-umpire
@@ -269,4 +303,4 @@ Implementation and validation were deferred due to the assessment timeline. The 
 - R6. https://cricsheet.org/downloads/ — proposed only.
 - Data: https://www.kaggle.com/datasets/shujaanazhar/cricket-videos-of-legal-wide-lbw-and-no-balls ; https://huggingface.co/datasets/cricverse/CricBench ; https://huggingface.co/datasets/taha1418/Cricket_Delivery_Videos ; five Roboflow Universe projects listed in Section 3. Check each source's license and footage rights before distributing raw data or processed videos.
 - Models: https://docs.ultralytics.com/ (YOLO11 detection, YOLO11 pose and ByteTrack integration); https://github.com/facebookresearch/dinov2 ; https://huggingface.co/facebook/dinov2-small ; https://github.com/ifzhang/ByteTrack .
-- Experiment evidence: supplied Phase 1, 2, 3, 4/4B/4C, 6 and 6B notebooks, plus the actual Drive JSON/CSV exports. Tables in this report transcribe recorded outputs or derive simple rates from reported counts. No numerical results are borrowed from another repository.
+- Experiment evidence: supplied Phase 1, 2, 3, 4/4B/4C, 6 and 6B notebooks, plus the Drive JSON/CSV exports. Tables in this report transcribe recorded outputs or derive simple rates from reported counts. No numerical results are borrowed from another repository.

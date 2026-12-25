@@ -1,0 +1,67 @@
+{
+  "scope": "exploratory comparison on previously inspected holdout",
+  "original_manifest_sha256": "50f07f29ab46bdd0fb37c5334ad59664a66b648fcd44009828fa2f029d382381",
+  "original_splits_sha256": "821e891b2bff230a955eeae1d7dfe1b59cf83c1727f20e1f1e09c6935de361f3",
+  "reference_revision": "dd447f70ba68f49b2247576ea266b0a8116a7acb",
+  "test_clips": 188,
+  "source_checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/phase4c/eb6eb2bf6e770a13/weights/scene_only/activity_classifier.pt",
+  "verified_seed_count": 3,
+  "export_checkpoint": "/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/submission_exports/scene_only_check/activity_scene_only.pt",
+  "export_sha256": "e0c15272fb3581289f33412980a8679230c19110a1e6361101f34dd443fb9cbc",
+  "feature_slice": "first 768 of 2316; verified from executed Phase 4C feature-bank code",
+  "model": "concat",
+  "in_dim": 768,
+  "t": 24,
+  "ensemble_size": 3,
+  "classes": [
+    "normal",
+    "wide",
+    "four",
+    "six"
+  ],
+  "replay_passed": true,
+  "fresh_video_inference_tested": false,
+  "training_performed": false,
+  "metrics": [
+    {
+      "model": "deployed_gated",
+      "n": 188,
+      "correct": 92,
+      "accuracy": 0.48936170212765956,
+      "macro_precision": 0.6001223821565195,
+      "macro_recall": 0.5964345974054712,
+      "macro_f1": 0.5116660489251297,
+      "normal_recall": 0.24271844660194175
+    },
+    {
+      "model": "scene_only",
+      "n": 188,
+      "correct": 97,
+      "accuracy": 0.5159574468085106,
+      "macro_precision": 0.5989025516199429,
+      "macro_recall": 0.6122852875280059,
+      "macro_f1": 0.5396540184163996,
+      "normal_recall": 0.3106796116504854
+    },
+    {
+      "model": "scene_pose",
+      "n": 188,
+      "correct": 95,
+      "accuracy": 0.5053191489361702,
+      "macro_precision": 0.5925389983579639,
+      "macro_recall": 0.6148383260033745,
+      "macro_f1": 0.5319995396606187,
+      "normal_recall": 0.2912621359223301
+    },
+    {
+      "model": "gated_closeups",
+      "n": 188,
+      "correct": 91,
+      "accuracy": 0.48404255319148937,
+      "macro_precision": 0.5691940412528648,
+      "macro_recall": 0.5578472049345835,
+      "macro_f1": 0.46738061033476996,
+      "normal_recall": 0.27184466019417475
+    }
+  ]
+}

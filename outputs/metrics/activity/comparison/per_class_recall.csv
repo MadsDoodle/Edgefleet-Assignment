@@ -1,0 +1,17 @@
+model,class,support,correct,recall
+deployed_gated,normal,103,25,0.24271844660194175
+deployed_gated,wide,13,6,0.46153846153846156
+deployed_gated,four,45,39,0.8666666666666667
+deployed_gated,six,27,22,0.8148148148148148
+scene_only,normal,103,32,0.3106796116504854
+scene_only,wide,13,7,0.5384615384615384
+scene_only,four,45,37,0.8222222222222222
+scene_only,six,27,21,0.7777777777777778
+scene_pose,normal,103,30,0.2912621359223301
+scene_pose,wide,13,7,0.5384615384615384
+scene_pose,four,45,35,0.7777777777777778
+scene_pose,six,27,23,0.8518518518518519
+gated_closeups,normal,103,28,0.27184466019417475
+gated_closeups,wide,13,4,0.3076923076923077
+gated_closeups,four,45,36,0.8
+gated_closeups,six,27,23,0.8518518518518519

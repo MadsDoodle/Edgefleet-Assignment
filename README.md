@@ -8,7 +8,7 @@ Player detection, tracking, contextual role assignment and delivery outcome clas
 | :---: | :---: | :---: | :---: |
 | **97.97%** | **98.33%** | **0.8821** | **48.94%** |
 
-The figures measure different tasks and splits. Leg-bye is not supported by the current checkpoint; bowler is included under `other`.
+The four figures come from different tasks and splits. Leg-bye is not supported by the current checkpoint; bowler is included under `other`.
 
 ## Demo
 
@@ -18,7 +18,7 @@ The figures measure different tasks and splits. Leg-bye is not supported by the 
 | **Four · 84.2%** | **Six · 53.2%** |
 | [![Four](docs/assets/demo_four.jpg)](outputs/demo/four/annotated.mp4) | [![Six](docs/assets/demo_six.jpg)](outputs/demo/six/annotated.mp4) |
 
-The four previews are the first example for each class in the locked balanced evaluation, recovered from the executed notebook. Confidence is the model's clip-level probability, not an accuracy measurement. These renders use cached activity features with fresh detection/tracking. See [demo files](outputs/demo/) for the full videos; matching CSV/JSON files are available through the [artifact export](docs/drive_export.md).
+The previews show the first example of each class in the balanced evaluation. Confidence is the model's clip-level probability. These renders use cached activity features with fresh detection/tracking. See [demo files](outputs/demo/) for the full videos; matching CSV/JSON files are available through the [artifact export](docs/drive_export.md).
 
 Role colours: yellow — striker; orange — non-striker; white — umpire; blue — wicketkeeper; grey — other.
 
@@ -52,13 +52,25 @@ Each video gets:
 
 The pipeline expects one delivery per clip. It does not locate events within an entire innings or infer leg-bye from uncertain predictions.
 
+To use the optional scene-only classifier, first import the checkpoint exported by notebook 10:
+
+```bash
+python scripts/import_scene_only.py ~/Downloads/scene_only_check.zip
+python -m cricket_cv.pipeline.run \
+    --video path/to/delivery.mp4 \
+    --activity weights/activity_scene_only.pt \
+    --out outputs/runs_scene
+```
+
+Both classifiers use the same exported feature configuration and full runtime featurizer. The scene-only head uses the first 768 scene features; the other dimensions are not passed to it. The default checkpoint remains `weights/activity_classifier.pt`.
+
 ## Method
 
 ![System architecture](docs/assets/architecture.svg)
 
 - **Detection** — YOLO11m fine-tuned on 4,962 images from five Roboflow datasets.
 - **Tracking and roles** — ByteTrack, camera-cut detection, class votes and shot-level role optimisation. Batter ends are determined using relative depth, the umpire and wicketkeeper.
-- **Activity** — 24 sampled frames; DINOv2 scene and player-crop features, pose/signal features and a three-member gated temporal ensemble. Development-only strategy selection addresses source/group imbalance.
+- **Activity** — 24 sampled frames; DINOv2 scene and player-crop features, pose/signal features and a three-member gated temporal ensemble. Development-only strategy selection addresses source/group imbalance. The optional three-member scene-only head uses the 768-dimensional scene slice.
 - **Integration** — Roles and delivery predictions are combined in per-frame annotations.
 
 ## Results
@@ -100,13 +112,30 @@ Track continuity: 98.33%; frame detection coverage: 95.54%. These are consistenc
 
 Selecting source/group weights on development folds alone improved the gated model's held-out macro-F1 from .4674 to .5117. The final ensemble obtained 48.94% exact accuracy and 60.01% macro precision on the full 188-clip test. Grouping four/six as boundary gives 53.72% accuracy and 74.62% macro precision. On a balanced 52-clip subset, exact accuracy was 55.77%. At a confidence threshold of .70, 25 of 29 accepted predictions were correct (86.21% selective accuracy, 55.77% coverage).
 
-The full tables, protocol distinctions, source-specific failures and proposal are in [the report](REPORT.md) ([PDF](report.pdf)). The observed metrics are also in [machine-readable form](outputs/metrics/observed_metrics.json).
+The full tables, protocol distinctions, source-specific failures and proposal are in [the report](REPORT.md) ([PDF version](Edgefleet_Report.pdf)). The original observed metrics are also in [machine-readable form](outputs/metrics/observed_metrics.json).
+
+### Verified held-out variant comparison
+
+The follow-up [checkpoint check](notebooks/10_check_activity_variants.ipynb) compared all four ensembles on identical clip IDs and labels. No training or feature re-extraction was performed.
+
+| Model | Correct / 188 | Accuracy | Macro precision | Macro-F1 | Normal recall |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Gated (Phase 4B, default) | 92 | 48.94% | .6001 | .5117 | .2427 |
+| Scene only | 97 | 51.60% | .5989 | .5397 | .3107 |
+| Scene + pose | 95 | 50.53% | .5925 | .5320 | .2913 |
+| Gated close-ups (Phase 4) | 91 | 48.40% | .5692 | .4674 | .2718 |
+
+Scene-only had the highest observed test macro-F1 and accuracy. It corrected 12 gated mistakes and regressed on seven previously correct predictions (net +5). On the locked balanced subset it scored 32/52 (61.54%, macro-F1 .5947); on the forced external subset it scored 50/130 (38.46%, macro-F1 .3800). Macro precision on all 188 clips was marginally lower, and CricBench performance remained weak (26.61%). Both checkpoints reproduced all 188 cached predictions within tolerance.
+
+![Paired test confusion matrices](outputs/metrics/activity/comparison/confusion_comparison.png)
+
+The scene-only model is available as an alternative, not a post-hoc replacement of the development-selected gated baseline. This is a retrospective comparison on a test set that had already been inspected. The alternate CLI path still requires a fresh raw-video smoke test. See [comparison files](outputs/metrics/activity/comparison/) and [the report](REPORT.md).
 
 ### Limitations
 
 - The test set contains substantial external footage; CricBench generalisation was poor.
-- Group identifiers can be proxies rather than confirmed match IDs, and labels were not independently verified.
-- A consistent track role can still be wrong. No annotated MOTA, IDF1 or contextual role accuracy is claimed.
+- Group identifiers can be proxies rather than confirmed match IDs, and labels come from source metadata without a manual audit.
+- A consistent track role can still be wrong. MOTA, IDF1 and role accuracy were not measured because there are no annotations.
 - Only three leg-bye clips were collected, so they were excluded from training. The proposed signal-specific extension is not implemented.
 
 ## Reproduce
@@ -131,7 +160,9 @@ python scripts/extract_activity_features.py --data data/prepared --crop-detector
 python scripts/train_activity.py --data data/prepared
 ```
 
-The actual experiments and ablations are retained as Colab notebooks. The standalone scripts are refactored from them; they have not been rerun through full CUDA training. See [reproduction notes](docs/reproduce.md) for exact data/checkpoint handling and the original run sequence. Use the export path for the existing trained models, not retraining, if the aim is to reproduce the submission's inference.
+To recompute the four-model comparison from the original exported prediction tables, run `python scripts/compare_variants.py`.
+
+All reported results come from the Colab notebooks in `notebooks/`, which are the reference for reproducing them. `scripts/` and `src/cricket_cv/` are a modular port of the same code, covered by the unit tests but not yet run end to end for GPU training. See [reproduction notes](docs/reproduce.md) for the run sequence. To reproduce inference, use the exported trained models instead of retraining.
 
 Run the CPU-safe geometry, dataset and metric checks with:
 
@@ -145,13 +176,13 @@ python -m unittest discover -s tests -v
 configs/                 detector sources, class mappings, tracker settings
 data/                    interval metadata, manifests and splits
 docs/                    diagrams, evaluation figures and reproduction notes
-notebooks/               original Colab experiments
+notebooks/               Colab experiments that produced the reported results
 outputs/demo/            fixed rendered examples and annotations
 outputs/metrics/         experiment metrics and tables
 scripts/                 dataset preparation, training and evaluation commands
 src/cricket_cv/
   detect/                tracking, camera cuts and role geometry
-  activity/              features, gated ensemble and training
+  activity/              features, gated/scene ensembles and training
   data/                  clip preparation and group splits
   pipeline/              video inference, overlays and exports
   evaluation/            outcome and tracking diagnostics
@@ -163,4 +194,4 @@ weights/                 detector and classifier checkpoints
 
 This implementation adapts the publicly documented methodology and pinned feature/model code of [Shivam Patel's cricket-activity repository](https://github.com/shivam-git-acc/cricket-activity) (revision `dd447f70ba68f49b2247576ea266b0a8116a7acb`). The activity dataset and measured results here are independent of its reported scores. See the [dataset sources](docs/dataset_documentation.md) and [report](REPORT.md) for credits.
 
-Check upstream code, training data, model and broadcast media permissions before public redistribution. The demo media are supplied for private review; omit the videos and preview images from a public repository if their reuse is not permitted. Raw source data and cached upstream code are not included.
+Check upstream code, data and broadcast media permissions before public redistribution; omit the demo videos and preview images if reuse is not permitted. Raw source data and upstream code are not included.

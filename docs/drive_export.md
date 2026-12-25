@@ -9,7 +9,7 @@ No retraining is required. Open [09_export_artifacts.ipynb](../notebooks/09_expo
 
 Download the ZIP and extract it into the **same parent directory** as the source archive. Both have the top-level folder `edgefleet-cricket/`. Merge the folders, do not nest them. The source archive already contains notebooks and four demo videos extracted from the evaluation notebook; the export adds the real model and annotation files (and replaces demo videos with their original saved copies).
 
-The exporter writes `outputs/metrics/export_inventory.json` with the actual copied paths, sizes and SHA-256 hashes. Fix any missing mandatory files before submission. Optional absent files are reported rather than invented. Do not push raw footage/caches or credentials. Check the inventory and any absolute source paths before publishing.
+The exporter writes `outputs/metrics/export_inventory.json` with the copied paths, sizes and SHA-256 hashes. Fix any missing mandatory files before submission. Optional absent files are reported rather than invented. Do not push raw footage/caches or credentials. Check the inventory and any absolute source paths before publishing.
 
 ## Source paths and destinations
 
@@ -67,6 +67,28 @@ subprocess.check_call([
 Change `repo` only if you extracted the repository somewhere else. To test new videos, point `--video` to a permitted original delivery clip, not the already annotated demo.
 
 If the original source cache is unavailable, use `python scripts/fetch_reference.py` after merging the artifact ZIP. The fetcher verifies every source file against the hash manifest. The detector and manifest/split hashes are also checked during export.
+
+## Scene-only checkpoint export
+
+Notebook [10_check_activity_variants](../notebooks/10_check_activity_variants.ipynb)
+writes the verified alternative checkpoint and comparison to
+`/content/drive/MyDrive/EdgeFleet-Cricket-Final/reference_baseline/submission_exports/scene_only_check/`.
+Run its optional download cell to obtain `scene_only_check.zip`. In the repository root:
+
+```bash
+python scripts/import_scene_only.py ~/Downloads/scene_only_check.zip
+python scripts/compare_variants.py
+```
+
+The importer checks the exported checkpoint SHA-256 against the verified summary and copies the exact comparison CSVs, confusion plot and summary to `outputs/metrics/activity/comparison/`. The patch archive contains notebook-display copies of the metrics; the Colab export supplies exact full-precision files. The original trained checkpoint remains unchanged.
+
+For the Colab one-video test above, add these arguments to the inference command:
+
+```python
+'--activity', 'weights/activity_scene_only.pt',
+```
+
+Also use a new output directory such as `outputs/runs_scene/smoke_test`. Preserve the original detector, full feature configuration and reference code. Use a permitted original delivery, not an annotated demo. Inspect all five required output files and the failure CSV. This test is still pending for the alternative.
 
 ## Publish
 
